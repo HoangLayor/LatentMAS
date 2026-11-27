@@ -41,8 +41,9 @@
       "path": "scripts/SuperCon/ablation_kv/experiment.py",
       "source_bytes": 18752,
       "source_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12",
-      "export_bytes": 18752,
-      "export_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12"
+      "export_bytes": 18865,
+      "export_sha256": "ca65892d08ca390f1f146a6244b010eb1c25e20f0785c0239095f9cbbea5f51d",
+      "export_transformation": "Added configurable validation sample index for full benchmark harness; upstream inference engine and baseline remain unchanged."
     },
     {
       "source": "/home/hoangu/scripts/SuperCon/ablation_kv/finalize_subset.py",
@@ -2930,5 +2931,6 @@
     "step": "4902488.21",
     "completed": true
   },
-  "exported_at_utc": "2026-11-27T02:15:06.290598+00:00"
+  "exported_at_utc": "2026-11-27T02:15:06.290598+00:00",
+  "full_ablation_plan": "experiments/plans/ablation_full/README.md"
 }

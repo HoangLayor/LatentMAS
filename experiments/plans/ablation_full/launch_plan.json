@@ -1,0 +1,176 @@
+{
+  "jobs": [
+    {
+      "name": "validation",
+      "dependencies": [],
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--job-name=validation",
+        "--account=hpc",
+        "--partition=gpu",
+        "--qos=batch-short",
+        "--gres=gpu:v100:1",
+        "--cpus-per-task=4",
+        "--mem=24G",
+        "--output=/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/validation-%A_%a.out",
+        "--time=01:00:00",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/code/run_full_job.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/config.json",
+        "validate"
+      ]
+    },
+    {
+      "name": "quality_A",
+      "dependencies": [
+        "validation"
+      ],
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--job-name=quality_A",
+        "--account=hpc",
+        "--partition=gpu",
+        "--qos=batch-short",
+        "--gres=gpu:v100:1",
+        "--cpus-per-task=4",
+        "--mem=24G",
+        "--output=/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/quality_A-%A_%a.out",
+        "--time=48:00:00",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/code/run_full_job.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/config.json",
+        "quality",
+        "--mode",
+        "original"
+      ]
+    },
+    {
+      "name": "quality_B",
+      "dependencies": [
+        "quality_A"
+      ],
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--job-name=quality_B",
+        "--account=hpc",
+        "--partition=gpu",
+        "--qos=batch-short",
+        "--gres=gpu:v100:1",
+        "--cpus-per-task=4",
+        "--mem=24G",
+        "--output=/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/quality_B-%A_%a.out",
+        "--time=48:00:00",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/code/run_full_job.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/config.json",
+        "quality",
+        "--mode",
+        "rebuild_handoff"
+      ]
+    },
+    {
+      "name": "quality_D",
+      "dependencies": [
+        "quality_A"
+      ],
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--job-name=quality_D",
+        "--account=hpc",
+        "--partition=gpu",
+        "--qos=batch-short",
+        "--gres=gpu:v100:1",
+        "--cpus-per-task=4",
+        "--mem=24G",
+        "--output=/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/quality_D-%A_%a.out",
+        "--time=48:00:00",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/code/run_full_job.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/config.json",
+        "quality",
+        "--mode",
+        "no_communication"
+      ]
+    },
+    {
+      "name": "paired_replay",
+      "dependencies": [
+        "quality_A"
+      ],
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--job-name=paired_replay",
+        "--account=hpc",
+        "--partition=gpu",
+        "--qos=batch-short",
+        "--gres=gpu:v100:1",
+        "--cpus-per-task=4",
+        "--mem=24G",
+        "--output=/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/paired_replay-%A_%a.out",
+        "--time=36:00:00",
+        "--array=0-15%4",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/code/run_full_job.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/config.json",
+        "replay"
+      ]
+    },
+    {
+      "name": "report_after_A",
+      "dependencies": [
+        "quality_A"
+      ],
+      "dependency_type": "afterany",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--job-name=report_after_A",
+        "--partition=cpu",
+        "--qos=cpu",
+        "--account=hpc",
+        "--cpus-per-task=1",
+        "--mem=4G",
+        "--time=01:00:00",
+        "--kill-on-invalid-dep=yes",
+        "--output=/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/report_after_A-%j.out",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/code/run_full_report.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/config.json"
+      ]
+    },
+    {
+      "name": "final_report",
+      "dependencies": [
+        "validation",
+        "quality_A",
+        "quality_B",
+        "quality_D",
+        "paired_replay"
+      ],
+      "dependency_type": "afterany",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--job-name=final_report",
+        "--partition=cpu",
+        "--qos=cpu",
+        "--account=hpc",
+        "--cpus-per-task=1",
+        "--mem=4G",
+        "--time=01:00:00",
+        "--kill-on-invalid-dep=yes",
+        "--output=/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/final_report-%j.out",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/code/run_full_report.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/config.json"
+      ]
+    }
+  ],
+  "ordering": "afterok validation → A; B/D/replay depend on A; reports afterany",
+  "resume": "A/B/D commit each question atomically; replay commits all repeats/modes per question atomically."
+}

@@ -14,6 +14,7 @@ Qwen3-4B BF16, HF, seed 42, sequential, tối đa 2048 token; LatentMAS 40 laten
 
 - [Notebook 128 câu](../notebooks/LatentMAS_128_samples_analysis.ipynb): toàn bộ đáp án, lọc đúng/sai, trace từng agent và phân tích.
 - [KV ablation 128/256](reports/ablation_kv_256.md): original, rebuild handoff, no communication; full recompute chỉ replay. [Bảng ghép cặp 256](results/ablation256/report/paired_quality.csv).
+- [Ablation toàn bộ 1.172 câu — setting và cách chạy](../scripts/SuperCon/ablation_kv/FULL_BENCHMARK_VI.md): đã submit quality A/B/D và replay A/B/C toàn tập, 3 lần/câu. [Job IDs và config](plans/ablation_full/README.md). Đây là kế hoạch/lượt đang thực thi, chưa có kết quả toàn tập của ablation.
 - [Compression pilot 16 câu](results/compression16/REPORT_VI.md): INT8/INT4/mixed. [Khảo sát và hướng nghiên cứu](reports/kv_compression_research.md).
 - [Transfer P2P](results/transfer_p2p/results.json): đo payload thực giữa hai GPU cùng node, không phải mạng liên node; cache tổng hợp, không dùng để suy ra accuracy.
 - [Q-KVComm, PolyKV, OBF](paper_reproduction/README.md): kết quả, phạm vi tái lập và các sai khác với paper.

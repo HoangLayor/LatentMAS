@@ -1,0 +1,21 @@
+{
+  "validated_at_utc": "2026-11-27T18:02:38.822594+00:00",
+  "ablation_tests": {
+    "passed": 20,
+    "new_orchestration_tests": 8,
+    "legacy_tests": 12
+  },
+  "slurm_test_only_jobs_accepted": 7,
+  "inference_engine_sha256": "e818765456a5f6bc87bca1c5e67b9d0caf466eab7c173d1310957616f42ffa40",
+  "baseline_engine_unchanged": true,
+  "source_core_unchanged": true,
+  "run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z",
+  "scope": {
+    "quality_samples_per_mode": 1172,
+    "replay_samples": 1172,
+    "replay_repeats": 3,
+    "replay_modes": 3,
+    "expected_measurements": 10548
+  },
+  "not_a_completed_result": true
+}

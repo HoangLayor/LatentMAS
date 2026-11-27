@@ -1,0 +1,44 @@
+[
+  {
+    "name": "validation",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "sbatch: Job 4945755 to start at 2026-11-28T08:39:25 using 4 processors on nodes v100l-f-06 in partition gpu\n"
+  },
+  {
+    "name": "quality_A",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "sbatch: Job 4945756 to start at 2026-11-28T08:39:25 using 4 processors on nodes v100l-f-06 in partition gpu\n"
+  },
+  {
+    "name": "quality_B",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "sbatch: Job 4945757 to start at 2026-11-28T08:39:25 using 4 processors on nodes v100l-f-06 in partition gpu\n"
+  },
+  {
+    "name": "quality_D",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "sbatch: Job 4945758 to start at 2026-11-28T08:39:25 using 4 processors on nodes v100l-f-06 in partition gpu\n"
+  },
+  {
+    "name": "paired_replay",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "sbatch: Job 4945759 to start at 2026-11-28T08:39:25 using 4 processors on nodes v100l-f-06 in partition gpu\n"
+  },
+  {
+    "name": "report_after_A",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "sbatch: Job 4945760 to start at 2026-11-28T05:01:25 using 1 processors on nodes cpu-f-08 in partition cpu\n"
+  },
+  {
+    "name": "final_report",
+    "returncode": 0,
+    "stdout": "",
+    "stderr": "sbatch: Job 4945761 to start at 2026-11-28T05:01:25 using 1 processors on nodes cpu-f-08 in partition cpu\n"
+  }
+]

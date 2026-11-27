@@ -1,0 +1,111 @@
+{
+  "schema_version": 3,
+  "created_at_utc": "2026-11-27T18:00:06.566548+00:00",
+  "expected_samples": 1172,
+  "dataset_samples": 1172,
+  "scope": "explicit_full_benchmark",
+  "automatic_scope_expansion": false,
+  "reference_full_benchmark": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z",
+  "source_dir": "/home/hoangu/latentmas-repro-4868195/upstream",
+  "source_commit": "9a9e4d331eb11430bd9e64754c6b252b06d73031",
+  "source_file_sha256": {
+    "run.py": "c0f65eacaa3fa54c9ff5c957cf051b42cc15a86bc534fb98386ac1e72ea3ccea",
+    "models.py": "186024e9f0bdd25be9d96f3bcb943d1992d0c9ff2546df9b3a43118e858f33e1",
+    "data.py": "166de5ebb479ea1053ace0d7330b12ced1beb9cd07bb56061342cb9ad679a91b",
+    "prompts.py": "74e7e940f1cf21fcc21ed44fe75ef53741408b5ae95ba3b7d00f88d25ca55ff0",
+    "utils.py": "36a905981170d464e479b2f0b0c6efda874abc84788abc7ff13aa4e4a9560721",
+    "methods/__init__.py": "eb00b86252532810d444b2449aefd0b005903e23b8fc8df54610ced26b26c6ae",
+    "methods/baseline.py": "4701e5ee2d8147703b3cdb09efc933bcc05fc750bbe15bb8c385e594a6ea7b32",
+    "methods/latent_mas.py": "db200a7eaea1648c663e0f779adf79ab49690ebacbfe018295a977c5d167259a",
+    "methods/text_mas.py": "fecbea12eb74bdb3e59177fb06384702408b4d13c39a782165b1c9fb74ddf860"
+  },
+  "upstream_arguments": {
+    "method": "latent_mas",
+    "model_name": "Qwen/Qwen3-4B",
+    "max_samples": -1,
+    "task": "arc_challenge",
+    "prompt": "sequential",
+    "device": "cuda",
+    "split": "test",
+    "max_new_tokens": 2048,
+    "latent_steps": 40,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "generate_bs": 1,
+    "text_mas_context_length": -1,
+    "think": false,
+    "latent_space_realign": true,
+    "seed": 42,
+    "use_vllm": false,
+    "enable_prefix_caching": false,
+    "use_second_HF_model": false,
+    "device2": "cuda:1",
+    "tensor_parallel_size": 1,
+    "gpu_memory_utilization": 0.9
+  },
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "quality_modes": [
+    "original",
+    "rebuild_handoff",
+    "no_communication"
+  ],
+  "replay_modes": [
+    "original",
+    "rebuild_handoff",
+    "full_recompute"
+  ],
+  "replay_samples": 1172,
+  "replay_repeats": 3,
+  "replay_max_decode_steps": 128,
+  "replay_shards": 16,
+  "array_concurrency": 4,
+  "validation_indices": [
+    0,
+    585,
+    1171
+  ],
+  "validation_relative_l2_tolerance": 0.02,
+  "validation_top1_agreement_min": 0.85,
+  "validation_fp32_relative_l2_tolerance": 0.0001,
+  "validation_protocol_revision": "Same FP32 structural/BF16 diagnostic gates as subset; fresh validation at three fixed dataset positions.",
+  "sampling_protocol": "Seed42 original global stream; B/D restore original Torch CPU/CUDA RNG before each question.",
+  "replay_protocol": "Fresh A/B/C on all questions; same BF16 embeddings and original output IDs; rotate modes each question/repeat; same GPU within each paired triplet.",
+  "resources": {
+    "partition": "gpu",
+    "account": "hpc",
+    "qos": "batch-short",
+    "gres": "gpu:v100:1",
+    "cpus": 4,
+    "memory": "24G",
+    "quality_time": "48:00:00",
+    "replay_time": "36:00:00"
+  },
+  "run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z",
+  "code_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-full-20261127T180007Z/submission/code",
+  "imported": {
+    "original": {
+      "run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc-20261125T095343Z",
+      "rows": 787,
+      "predictions_sha256": "f345592c567fd23d067d976f8dbbee4db140ab45b64a19eb12c1a3aaa6f14dbb"
+    },
+    "rebuild_handoff": {
+      "run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z",
+      "rows": 256,
+      "predictions_sha256": "6e4573b2183ddbd284c0aa74e8713e74d33e6c228adcb446f6f7631e376fae03"
+    },
+    "no_communication": {
+      "run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z",
+      "rows": 256,
+      "predictions_sha256": "c6b61068a207b177d2cbcf501072a2c0968b08df9af1113022d67c58f73591f4"
+    }
+  },
+  "code_sha256": {
+    "engine.py": "e818765456a5f6bc87bca1c5e67b9d0caf466eab7c173d1310957616f42ffa40",
+    "experiment.py": "ca65892d08ca390f1f146a6244b010eb1c25e20f0785c0239095f9cbbea5f51d",
+    "summarize.py": "4e2a4d7cce102d85b91f11d67e393541a018359fc3617ebe52428c35c65f77ae",
+    "full_benchmark.py": "83433736e68858088866bc3046676d27201d622819f455c8f95e55cc382028a6",
+    "full_report.py": "7deadac02250fb0ca83c818a17e9ceff20ce610bd2bca2212a95714a5725a3ce",
+    "run_full_job.sh": "e3a2a794685164e9849c290bd69c781da466e8c9c6e4477989c86fe56c7cc008",
+    "run_full_report.sh": "d1408c705e666efe7410f7911282e274a7d08a2360d96415c13ba7bc0c395bdb"
+  }
+}

@@ -1,0 +1,7 @@
+......{"report": "/tmp/tmp2hg1g8xi/report/REPORT_VI.html", "all_complete": false, "quality_samples": {"original": 0, "rebuild_handoff": 0, "no_communication": 0}, "replay_measurements": 0}
+....{"report": "/tmp/tmpfzpzjund/report/REPORT_VI.html", "all_complete": true, "quality_samples": {"original": 2, "rebuild_handoff": 2, "no_communication": 2}, "replay_measurements": 3}
+..........
+----------------------------------------------------------------------
+Ran 20 tests in 1.313s
+
+OK

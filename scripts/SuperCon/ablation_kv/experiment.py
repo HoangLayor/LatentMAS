@@ -106,6 +106,8 @@ def compare_logits(torch, reference, candidate):
 
 def validation(config):
     torch, wrapper, engine, items, args, set_seed, info = load_environment(config)
+    sample_index = config.get('validation_sample_index', 0)
+    item = items[sample_index]
     from methods.latent_mas import LatentMASMethod
     from engine import replay
     root = Path(config['run_dir'])
@@ -119,7 +121,7 @@ def validation(config):
                              temperature=args.temperature, top_p=args.top_p,
                              generate_bs=1, args=args)
     set_seed(args.seed)
-    expected = native.run_batch([items[0]])[0]
+    expected = native.run_batch([item])[0]
     del native
     from engine import Engine
     from methods import default_agents
@@ -128,7 +130,7 @@ def validation(config):
     engine = Engine(wrapper, args, default_agents(), build_agent_message_sequential_latent_mas,
                     extract_gsm8k_answer, normalize_answer)
     set_seed(args.seed)
-    actual, tape = engine.run_sample(items[0], 'original', save_tape=True)
+    actual, tape = engine.run_sample(item, 'original', save_tape=True)
     fields = ('question', 'gold', 'solution', 'prediction', 'raw_prediction', 'agents', 'correct')
     equality = {key: expected[key] == actual[key] for key in fields}
     atomic(out/'native_comparison.json', {'fields_equal': equality, 'expected': expected, 'actual': actual})
@@ -162,7 +164,7 @@ def validation(config):
         comparison['passed'] = (comparison['max_relative_l2_error'] <= config['validation_fp32_relative_l2_tolerance']
                                 and comparison['top1_agreement'] >= config['validation_top1_agreement_min'])
         fp32_validations[mode] = comparison
-    report = {'checked_at_utc': now(), 'native_fields_equal': equality,
+    report = {'checked_at_utc': now(), 'sample_index': sample_index, 'native_fields_equal': equality,
               'numeric_replay_bf16': validations, 'numeric_replay_fp32': fp32_validations,
               'reference_forward_stats': reference_result['forward_stats'],
               'relative_l2_tolerance': config['validation_relative_l2_tolerance'],
