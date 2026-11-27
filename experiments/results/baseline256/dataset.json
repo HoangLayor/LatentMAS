@@ -1,0 +1,6 @@
+{
+  "task": "arc_challenge",
+  "requested_split": "test",
+  "requested_max_samples": 256,
+  "selection": "original upstream loader order; observed without changing the loader"
+}

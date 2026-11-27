@@ -1,0 +1,8 @@
+{
+  "cron_entry": "46 * * * * /bin/bash -l /home/hoangu/latentmas-repro-4803113/check_and_run.sh >> /home/hoangu/latentmas-repro-4803113/cron.log 2>&1 # latentmas-repro-4803113",
+  "installed_at": "2026-11-19T05:46:50.163069+11:00",
+  "next_check_asia_saigon": "2026-11-19T02:46:00+07:00",
+  "host": "login-f",
+  "interval": "hourly",
+  "jobid": "4803113"
+}

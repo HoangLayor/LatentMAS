@@ -1,0 +1,6 @@
+{
+  "samples": 256,
+  "expected_samples": 256,
+  "correct": 225,
+  "source_run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc-20261125T095343Z"
+}

@@ -1,0 +1,4 @@
+* text=auto eol=lf
+# Preserve exact bytes in historical results and frozen code for SHA256 audits.
+experiments/** -text -whitespace
+*.gz binary

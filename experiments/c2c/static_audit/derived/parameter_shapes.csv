@@ -1,0 +1,925 @@
+projector,name,shape,numel,kind
+0,key_in.weight,"[1024, 1152]",1179648,parameter
+0,key_in.bias,[1024],1024,parameter
+0,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+0,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+0,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+0,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+0,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+0,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+0,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+0,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+0,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+0,key_scalar_head.weight,"[8, 1024]",8192,parameter
+0,key_scalar_head.bias,[8],8,parameter
+0,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+0,key_proj_out.bias,[1024],1024,parameter
+0,key_gate_logit,[],1,parameter
+0,value_in.weight,"[1024, 1152]",1179648,parameter
+0,value_in.bias,[1024],1024,parameter
+0,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+0,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+0,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+0,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+0,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+0,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+0,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+0,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+0,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+0,value_scalar_head.weight,"[8, 1024]",8192,parameter
+0,value_scalar_head.bias,[8],8,parameter
+0,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+0,value_proj_out.bias,[1024],1024,parameter
+0,value_gate_logit,[],1,parameter
+0,gate_temperature,[],1,buffer
+1,key_in.weight,"[1024, 1152]",1179648,parameter
+1,key_in.bias,[1024],1024,parameter
+1,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+1,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+1,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+1,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+1,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+1,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+1,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+1,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+1,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+1,key_scalar_head.weight,"[8, 1024]",8192,parameter
+1,key_scalar_head.bias,[8],8,parameter
+1,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+1,key_proj_out.bias,[1024],1024,parameter
+1,key_gate_logit,[],1,parameter
+1,value_in.weight,"[1024, 1152]",1179648,parameter
+1,value_in.bias,[1024],1024,parameter
+1,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+1,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+1,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+1,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+1,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+1,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+1,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+1,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+1,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+1,value_scalar_head.weight,"[8, 1024]",8192,parameter
+1,value_scalar_head.bias,[8],8,parameter
+1,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+1,value_proj_out.bias,[1024],1024,parameter
+1,value_gate_logit,[],1,parameter
+1,gate_temperature,[],1,buffer
+2,key_in.weight,"[1024, 1152]",1179648,parameter
+2,key_in.bias,[1024],1024,parameter
+2,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+2,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+2,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+2,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+2,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+2,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+2,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+2,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+2,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+2,key_scalar_head.weight,"[8, 1024]",8192,parameter
+2,key_scalar_head.bias,[8],8,parameter
+2,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+2,key_proj_out.bias,[1024],1024,parameter
+2,key_gate_logit,[],1,parameter
+2,value_in.weight,"[1024, 1152]",1179648,parameter
+2,value_in.bias,[1024],1024,parameter
+2,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+2,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+2,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+2,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+2,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+2,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+2,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+2,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+2,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+2,value_scalar_head.weight,"[8, 1024]",8192,parameter
+2,value_scalar_head.bias,[8],8,parameter
+2,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+2,value_proj_out.bias,[1024],1024,parameter
+2,value_gate_logit,[],1,parameter
+2,gate_temperature,[],1,buffer
+3,key_in.weight,"[1024, 1152]",1179648,parameter
+3,key_in.bias,[1024],1024,parameter
+3,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+3,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+3,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+3,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+3,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+3,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+3,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+3,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+3,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+3,key_scalar_head.weight,"[8, 1024]",8192,parameter
+3,key_scalar_head.bias,[8],8,parameter
+3,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+3,key_proj_out.bias,[1024],1024,parameter
+3,key_gate_logit,[],1,parameter
+3,value_in.weight,"[1024, 1152]",1179648,parameter
+3,value_in.bias,[1024],1024,parameter
+3,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+3,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+3,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+3,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+3,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+3,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+3,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+3,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+3,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+3,value_scalar_head.weight,"[8, 1024]",8192,parameter
+3,value_scalar_head.bias,[8],8,parameter
+3,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+3,value_proj_out.bias,[1024],1024,parameter
+3,value_gate_logit,[],1,parameter
+3,gate_temperature,[],1,buffer
+4,key_in.weight,"[1024, 1152]",1179648,parameter
+4,key_in.bias,[1024],1024,parameter
+4,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+4,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+4,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+4,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+4,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+4,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+4,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+4,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+4,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+4,key_scalar_head.weight,"[8, 1024]",8192,parameter
+4,key_scalar_head.bias,[8],8,parameter
+4,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+4,key_proj_out.bias,[1024],1024,parameter
+4,key_gate_logit,[],1,parameter
+4,value_in.weight,"[1024, 1152]",1179648,parameter
+4,value_in.bias,[1024],1024,parameter
+4,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+4,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+4,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+4,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+4,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+4,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+4,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+4,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+4,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+4,value_scalar_head.weight,"[8, 1024]",8192,parameter
+4,value_scalar_head.bias,[8],8,parameter
+4,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+4,value_proj_out.bias,[1024],1024,parameter
+4,value_gate_logit,[],1,parameter
+4,gate_temperature,[],1,buffer
+5,key_in.weight,"[1024, 1152]",1179648,parameter
+5,key_in.bias,[1024],1024,parameter
+5,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+5,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+5,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+5,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+5,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+5,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+5,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+5,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+5,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+5,key_scalar_head.weight,"[8, 1024]",8192,parameter
+5,key_scalar_head.bias,[8],8,parameter
+5,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+5,key_proj_out.bias,[1024],1024,parameter
+5,key_gate_logit,[],1,parameter
+5,value_in.weight,"[1024, 1152]",1179648,parameter
+5,value_in.bias,[1024],1024,parameter
+5,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+5,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+5,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+5,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+5,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+5,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+5,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+5,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+5,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+5,value_scalar_head.weight,"[8, 1024]",8192,parameter
+5,value_scalar_head.bias,[8],8,parameter
+5,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+5,value_proj_out.bias,[1024],1024,parameter
+5,value_gate_logit,[],1,parameter
+5,gate_temperature,[],1,buffer
+6,key_in.weight,"[1024, 1152]",1179648,parameter
+6,key_in.bias,[1024],1024,parameter
+6,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+6,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+6,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+6,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+6,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+6,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+6,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+6,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+6,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+6,key_scalar_head.weight,"[8, 1024]",8192,parameter
+6,key_scalar_head.bias,[8],8,parameter
+6,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+6,key_proj_out.bias,[1024],1024,parameter
+6,key_gate_logit,[],1,parameter
+6,value_in.weight,"[1024, 1152]",1179648,parameter
+6,value_in.bias,[1024],1024,parameter
+6,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+6,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+6,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+6,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+6,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+6,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+6,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+6,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+6,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+6,value_scalar_head.weight,"[8, 1024]",8192,parameter
+6,value_scalar_head.bias,[8],8,parameter
+6,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+6,value_proj_out.bias,[1024],1024,parameter
+6,value_gate_logit,[],1,parameter
+6,gate_temperature,[],1,buffer
+7,key_in.weight,"[1024, 1152]",1179648,parameter
+7,key_in.bias,[1024],1024,parameter
+7,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+7,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+7,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+7,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+7,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+7,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+7,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+7,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+7,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+7,key_scalar_head.weight,"[8, 1024]",8192,parameter
+7,key_scalar_head.bias,[8],8,parameter
+7,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+7,key_proj_out.bias,[1024],1024,parameter
+7,key_gate_logit,[],1,parameter
+7,value_in.weight,"[1024, 1152]",1179648,parameter
+7,value_in.bias,[1024],1024,parameter
+7,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+7,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+7,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+7,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+7,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+7,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+7,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+7,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+7,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+7,value_scalar_head.weight,"[8, 1024]",8192,parameter
+7,value_scalar_head.bias,[8],8,parameter
+7,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+7,value_proj_out.bias,[1024],1024,parameter
+7,value_gate_logit,[],1,parameter
+7,gate_temperature,[],1,buffer
+8,key_in.weight,"[1024, 1152]",1179648,parameter
+8,key_in.bias,[1024],1024,parameter
+8,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+8,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+8,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+8,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+8,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+8,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+8,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+8,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+8,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+8,key_scalar_head.weight,"[8, 1024]",8192,parameter
+8,key_scalar_head.bias,[8],8,parameter
+8,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+8,key_proj_out.bias,[1024],1024,parameter
+8,key_gate_logit,[],1,parameter
+8,value_in.weight,"[1024, 1152]",1179648,parameter
+8,value_in.bias,[1024],1024,parameter
+8,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+8,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+8,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+8,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+8,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+8,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+8,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+8,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+8,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+8,value_scalar_head.weight,"[8, 1024]",8192,parameter
+8,value_scalar_head.bias,[8],8,parameter
+8,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+8,value_proj_out.bias,[1024],1024,parameter
+8,value_gate_logit,[],1,parameter
+8,gate_temperature,[],1,buffer
+9,key_in.weight,"[1024, 1152]",1179648,parameter
+9,key_in.bias,[1024],1024,parameter
+9,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+9,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+9,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+9,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+9,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+9,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+9,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+9,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+9,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+9,key_scalar_head.weight,"[8, 1024]",8192,parameter
+9,key_scalar_head.bias,[8],8,parameter
+9,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+9,key_proj_out.bias,[1024],1024,parameter
+9,key_gate_logit,[],1,parameter
+9,value_in.weight,"[1024, 1152]",1179648,parameter
+9,value_in.bias,[1024],1024,parameter
+9,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+9,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+9,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+9,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+9,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+9,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+9,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+9,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+9,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+9,value_scalar_head.weight,"[8, 1024]",8192,parameter
+9,value_scalar_head.bias,[8],8,parameter
+9,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+9,value_proj_out.bias,[1024],1024,parameter
+9,value_gate_logit,[],1,parameter
+9,gate_temperature,[],1,buffer
+10,key_in.weight,"[1024, 1152]",1179648,parameter
+10,key_in.bias,[1024],1024,parameter
+10,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+10,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+10,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+10,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+10,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+10,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+10,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+10,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+10,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+10,key_scalar_head.weight,"[8, 1024]",8192,parameter
+10,key_scalar_head.bias,[8],8,parameter
+10,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+10,key_proj_out.bias,[1024],1024,parameter
+10,key_gate_logit,[],1,parameter
+10,value_in.weight,"[1024, 1152]",1179648,parameter
+10,value_in.bias,[1024],1024,parameter
+10,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+10,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+10,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+10,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+10,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+10,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+10,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+10,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+10,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+10,value_scalar_head.weight,"[8, 1024]",8192,parameter
+10,value_scalar_head.bias,[8],8,parameter
+10,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+10,value_proj_out.bias,[1024],1024,parameter
+10,value_gate_logit,[],1,parameter
+10,gate_temperature,[],1,buffer
+11,key_in.weight,"[1024, 1152]",1179648,parameter
+11,key_in.bias,[1024],1024,parameter
+11,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+11,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+11,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+11,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+11,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+11,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+11,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+11,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+11,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+11,key_scalar_head.weight,"[8, 1024]",8192,parameter
+11,key_scalar_head.bias,[8],8,parameter
+11,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+11,key_proj_out.bias,[1024],1024,parameter
+11,key_gate_logit,[],1,parameter
+11,value_in.weight,"[1024, 1152]",1179648,parameter
+11,value_in.bias,[1024],1024,parameter
+11,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+11,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+11,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+11,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+11,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+11,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+11,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+11,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+11,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+11,value_scalar_head.weight,"[8, 1024]",8192,parameter
+11,value_scalar_head.bias,[8],8,parameter
+11,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+11,value_proj_out.bias,[1024],1024,parameter
+11,value_gate_logit,[],1,parameter
+11,gate_temperature,[],1,buffer
+12,key_in.weight,"[1024, 1152]",1179648,parameter
+12,key_in.bias,[1024],1024,parameter
+12,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+12,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+12,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+12,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+12,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+12,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+12,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+12,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+12,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+12,key_scalar_head.weight,"[8, 1024]",8192,parameter
+12,key_scalar_head.bias,[8],8,parameter
+12,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+12,key_proj_out.bias,[1024],1024,parameter
+12,key_gate_logit,[],1,parameter
+12,value_in.weight,"[1024, 1152]",1179648,parameter
+12,value_in.bias,[1024],1024,parameter
+12,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+12,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+12,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+12,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+12,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+12,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+12,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+12,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+12,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+12,value_scalar_head.weight,"[8, 1024]",8192,parameter
+12,value_scalar_head.bias,[8],8,parameter
+12,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+12,value_proj_out.bias,[1024],1024,parameter
+12,value_gate_logit,[],1,parameter
+12,gate_temperature,[],1,buffer
+13,key_in.weight,"[1024, 1152]",1179648,parameter
+13,key_in.bias,[1024],1024,parameter
+13,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+13,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+13,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+13,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+13,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+13,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+13,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+13,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+13,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+13,key_scalar_head.weight,"[8, 1024]",8192,parameter
+13,key_scalar_head.bias,[8],8,parameter
+13,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+13,key_proj_out.bias,[1024],1024,parameter
+13,key_gate_logit,[],1,parameter
+13,value_in.weight,"[1024, 1152]",1179648,parameter
+13,value_in.bias,[1024],1024,parameter
+13,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+13,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+13,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+13,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+13,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+13,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+13,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+13,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+13,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+13,value_scalar_head.weight,"[8, 1024]",8192,parameter
+13,value_scalar_head.bias,[8],8,parameter
+13,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+13,value_proj_out.bias,[1024],1024,parameter
+13,value_gate_logit,[],1,parameter
+13,gate_temperature,[],1,buffer
+14,key_in.weight,"[1024, 1152]",1179648,parameter
+14,key_in.bias,[1024],1024,parameter
+14,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+14,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+14,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+14,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+14,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+14,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+14,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+14,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+14,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+14,key_scalar_head.weight,"[8, 1024]",8192,parameter
+14,key_scalar_head.bias,[8],8,parameter
+14,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+14,key_proj_out.bias,[1024],1024,parameter
+14,key_gate_logit,[],1,parameter
+14,value_in.weight,"[1024, 1152]",1179648,parameter
+14,value_in.bias,[1024],1024,parameter
+14,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+14,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+14,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+14,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+14,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+14,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+14,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+14,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+14,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+14,value_scalar_head.weight,"[8, 1024]",8192,parameter
+14,value_scalar_head.bias,[8],8,parameter
+14,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+14,value_proj_out.bias,[1024],1024,parameter
+14,value_gate_logit,[],1,parameter
+14,gate_temperature,[],1,buffer
+15,key_in.weight,"[1024, 1152]",1179648,parameter
+15,key_in.bias,[1024],1024,parameter
+15,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+15,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+15,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+15,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+15,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+15,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+15,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+15,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+15,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+15,key_scalar_head.weight,"[8, 1024]",8192,parameter
+15,key_scalar_head.bias,[8],8,parameter
+15,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+15,key_proj_out.bias,[1024],1024,parameter
+15,key_gate_logit,[],1,parameter
+15,value_in.weight,"[1024, 1152]",1179648,parameter
+15,value_in.bias,[1024],1024,parameter
+15,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+15,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+15,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+15,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+15,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+15,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+15,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+15,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+15,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+15,value_scalar_head.weight,"[8, 1024]",8192,parameter
+15,value_scalar_head.bias,[8],8,parameter
+15,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+15,value_proj_out.bias,[1024],1024,parameter
+15,value_gate_logit,[],1,parameter
+15,gate_temperature,[],1,buffer
+16,key_in.weight,"[1024, 1152]",1179648,parameter
+16,key_in.bias,[1024],1024,parameter
+16,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+16,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+16,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+16,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+16,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+16,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+16,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+16,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+16,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+16,key_scalar_head.weight,"[8, 1024]",8192,parameter
+16,key_scalar_head.bias,[8],8,parameter
+16,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+16,key_proj_out.bias,[1024],1024,parameter
+16,key_gate_logit,[],1,parameter
+16,value_in.weight,"[1024, 1152]",1179648,parameter
+16,value_in.bias,[1024],1024,parameter
+16,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+16,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+16,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+16,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+16,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+16,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+16,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+16,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+16,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+16,value_scalar_head.weight,"[8, 1024]",8192,parameter
+16,value_scalar_head.bias,[8],8,parameter
+16,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+16,value_proj_out.bias,[1024],1024,parameter
+16,value_gate_logit,[],1,parameter
+16,gate_temperature,[],1,buffer
+17,key_in.weight,"[1024, 1152]",1179648,parameter
+17,key_in.bias,[1024],1024,parameter
+17,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+17,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+17,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+17,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+17,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+17,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+17,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+17,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+17,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+17,key_scalar_head.weight,"[8, 1024]",8192,parameter
+17,key_scalar_head.bias,[8],8,parameter
+17,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+17,key_proj_out.bias,[1024],1024,parameter
+17,key_gate_logit,[],1,parameter
+17,value_in.weight,"[1024, 1152]",1179648,parameter
+17,value_in.bias,[1024],1024,parameter
+17,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+17,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+17,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+17,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+17,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+17,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+17,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+17,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+17,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+17,value_scalar_head.weight,"[8, 1024]",8192,parameter
+17,value_scalar_head.bias,[8],8,parameter
+17,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+17,value_proj_out.bias,[1024],1024,parameter
+17,value_gate_logit,[],1,parameter
+17,gate_temperature,[],1,buffer
+18,key_in.weight,"[1024, 1152]",1179648,parameter
+18,key_in.bias,[1024],1024,parameter
+18,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+18,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+18,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+18,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+18,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+18,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+18,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+18,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+18,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+18,key_scalar_head.weight,"[8, 1024]",8192,parameter
+18,key_scalar_head.bias,[8],8,parameter
+18,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+18,key_proj_out.bias,[1024],1024,parameter
+18,key_gate_logit,[],1,parameter
+18,value_in.weight,"[1024, 1152]",1179648,parameter
+18,value_in.bias,[1024],1024,parameter
+18,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+18,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+18,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+18,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+18,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+18,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+18,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+18,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+18,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+18,value_scalar_head.weight,"[8, 1024]",8192,parameter
+18,value_scalar_head.bias,[8],8,parameter
+18,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+18,value_proj_out.bias,[1024],1024,parameter
+18,value_gate_logit,[],1,parameter
+18,gate_temperature,[],1,buffer
+19,key_in.weight,"[1024, 1152]",1179648,parameter
+19,key_in.bias,[1024],1024,parameter
+19,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+19,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+19,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+19,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+19,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+19,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+19,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+19,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+19,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+19,key_scalar_head.weight,"[8, 1024]",8192,parameter
+19,key_scalar_head.bias,[8],8,parameter
+19,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+19,key_proj_out.bias,[1024],1024,parameter
+19,key_gate_logit,[],1,parameter
+19,value_in.weight,"[1024, 1152]",1179648,parameter
+19,value_in.bias,[1024],1024,parameter
+19,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+19,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+19,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+19,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+19,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+19,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+19,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+19,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+19,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+19,value_scalar_head.weight,"[8, 1024]",8192,parameter
+19,value_scalar_head.bias,[8],8,parameter
+19,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+19,value_proj_out.bias,[1024],1024,parameter
+19,value_gate_logit,[],1,parameter
+19,gate_temperature,[],1,buffer
+20,key_in.weight,"[1024, 1152]",1179648,parameter
+20,key_in.bias,[1024],1024,parameter
+20,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+20,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+20,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+20,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+20,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+20,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+20,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+20,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+20,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+20,key_scalar_head.weight,"[8, 1024]",8192,parameter
+20,key_scalar_head.bias,[8],8,parameter
+20,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+20,key_proj_out.bias,[1024],1024,parameter
+20,key_gate_logit,[],1,parameter
+20,value_in.weight,"[1024, 1152]",1179648,parameter
+20,value_in.bias,[1024],1024,parameter
+20,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+20,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+20,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+20,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+20,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+20,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+20,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+20,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+20,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+20,value_scalar_head.weight,"[8, 1024]",8192,parameter
+20,value_scalar_head.bias,[8],8,parameter
+20,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+20,value_proj_out.bias,[1024],1024,parameter
+20,value_gate_logit,[],1,parameter
+20,gate_temperature,[],1,buffer
+21,key_in.weight,"[1024, 1152]",1179648,parameter
+21,key_in.bias,[1024],1024,parameter
+21,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+21,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+21,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+21,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+21,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+21,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+21,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+21,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+21,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+21,key_scalar_head.weight,"[8, 1024]",8192,parameter
+21,key_scalar_head.bias,[8],8,parameter
+21,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+21,key_proj_out.bias,[1024],1024,parameter
+21,key_gate_logit,[],1,parameter
+21,value_in.weight,"[1024, 1152]",1179648,parameter
+21,value_in.bias,[1024],1024,parameter
+21,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+21,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+21,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+21,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+21,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+21,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+21,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+21,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+21,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+21,value_scalar_head.weight,"[8, 1024]",8192,parameter
+21,value_scalar_head.bias,[8],8,parameter
+21,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+21,value_proj_out.bias,[1024],1024,parameter
+21,value_gate_logit,[],1,parameter
+21,gate_temperature,[],1,buffer
+22,key_in.weight,"[1024, 1152]",1179648,parameter
+22,key_in.bias,[1024],1024,parameter
+22,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+22,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+22,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+22,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+22,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+22,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+22,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+22,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+22,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+22,key_scalar_head.weight,"[8, 1024]",8192,parameter
+22,key_scalar_head.bias,[8],8,parameter
+22,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+22,key_proj_out.bias,[1024],1024,parameter
+22,key_gate_logit,[],1,parameter
+22,value_in.weight,"[1024, 1152]",1179648,parameter
+22,value_in.bias,[1024],1024,parameter
+22,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+22,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+22,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+22,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+22,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+22,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+22,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+22,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+22,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+22,value_scalar_head.weight,"[8, 1024]",8192,parameter
+22,value_scalar_head.bias,[8],8,parameter
+22,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+22,value_proj_out.bias,[1024],1024,parameter
+22,value_gate_logit,[],1,parameter
+22,gate_temperature,[],1,buffer
+23,key_in.weight,"[1024, 1152]",1179648,parameter
+23,key_in.bias,[1024],1024,parameter
+23,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+23,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+23,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+23,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+23,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+23,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+23,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+23,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+23,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+23,key_scalar_head.weight,"[8, 1024]",8192,parameter
+23,key_scalar_head.bias,[8],8,parameter
+23,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+23,key_proj_out.bias,[1024],1024,parameter
+23,key_gate_logit,[],1,parameter
+23,value_in.weight,"[1024, 1152]",1179648,parameter
+23,value_in.bias,[1024],1024,parameter
+23,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+23,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+23,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+23,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+23,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+23,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+23,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+23,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+23,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+23,value_scalar_head.weight,"[8, 1024]",8192,parameter
+23,value_scalar_head.bias,[8],8,parameter
+23,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+23,value_proj_out.bias,[1024],1024,parameter
+23,value_gate_logit,[],1,parameter
+23,gate_temperature,[],1,buffer
+24,key_in.weight,"[1024, 1152]",1179648,parameter
+24,key_in.bias,[1024],1024,parameter
+24,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+24,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+24,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+24,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+24,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+24,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+24,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+24,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+24,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+24,key_scalar_head.weight,"[8, 1024]",8192,parameter
+24,key_scalar_head.bias,[8],8,parameter
+24,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+24,key_proj_out.bias,[1024],1024,parameter
+24,key_gate_logit,[],1,parameter
+24,value_in.weight,"[1024, 1152]",1179648,parameter
+24,value_in.bias,[1024],1024,parameter
+24,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+24,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+24,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+24,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+24,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+24,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+24,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+24,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+24,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+24,value_scalar_head.weight,"[8, 1024]",8192,parameter
+24,value_scalar_head.bias,[8],8,parameter
+24,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+24,value_proj_out.bias,[1024],1024,parameter
+24,value_gate_logit,[],1,parameter
+24,gate_temperature,[],1,buffer
+25,key_in.weight,"[1024, 1152]",1179648,parameter
+25,key_in.bias,[1024],1024,parameter
+25,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+25,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+25,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+25,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+25,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+25,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+25,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+25,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+25,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+25,key_scalar_head.weight,"[8, 1024]",8192,parameter
+25,key_scalar_head.bias,[8],8,parameter
+25,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+25,key_proj_out.bias,[1024],1024,parameter
+25,key_gate_logit,[],1,parameter
+25,value_in.weight,"[1024, 1152]",1179648,parameter
+25,value_in.bias,[1024],1024,parameter
+25,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+25,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+25,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+25,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+25,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+25,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+25,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+25,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+25,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+25,value_scalar_head.weight,"[8, 1024]",8192,parameter
+25,value_scalar_head.bias,[8],8,parameter
+25,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+25,value_proj_out.bias,[1024],1024,parameter
+25,value_gate_logit,[],1,parameter
+25,gate_temperature,[],1,buffer
+26,key_in.weight,"[1024, 1152]",1179648,parameter
+26,key_in.bias,[1024],1024,parameter
+26,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+26,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+26,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+26,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+26,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+26,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+26,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+26,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+26,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+26,key_scalar_head.weight,"[8, 1024]",8192,parameter
+26,key_scalar_head.bias,[8],8,parameter
+26,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+26,key_proj_out.bias,[1024],1024,parameter
+26,key_gate_logit,[],1,parameter
+26,value_in.weight,"[1024, 1152]",1179648,parameter
+26,value_in.bias,[1024],1024,parameter
+26,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+26,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+26,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+26,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+26,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+26,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+26,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+26,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+26,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+26,value_scalar_head.weight,"[8, 1024]",8192,parameter
+26,value_scalar_head.bias,[8],8,parameter
+26,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+26,value_proj_out.bias,[1024],1024,parameter
+26,value_gate_logit,[],1,parameter
+26,gate_temperature,[],1,buffer
+27,key_in.weight,"[1024, 1152]",1179648,parameter
+27,key_in.bias,[1024],1024,parameter
+27,key_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+27,key_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+27,key_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+27,key_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+27,key_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+27,key_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+27,key_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+27,key_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+27,key_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+27,key_scalar_head.weight,"[8, 1024]",8192,parameter
+27,key_scalar_head.bias,[8],8,parameter
+27,key_proj_out.weight,"[1024, 1024]",1048576,parameter
+27,key_proj_out.bias,[1024],1024,parameter
+27,key_gate_logit,[],1,parameter
+27,value_in.weight,"[1024, 1152]",1179648,parameter
+27,value_in.bias,[1024],1024,parameter
+27,value_mlp1.blocks.0.norm.weight,[1024],1024,parameter
+27,value_mlp1.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+27,value_mlp1.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+27,value_scalar_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+27,value_scalar_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+27,value_scalar_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+27,value_proj_mlp2.blocks.0.norm.weight,[1024],1024,parameter
+27,value_proj_mlp2.blocks.0.w1.weight,"[1024, 1024]",1048576,parameter
+27,value_proj_mlp2.blocks.0.w2.weight,"[1024, 1024]",1048576,parameter
+27,value_scalar_head.weight,"[8, 1024]",8192,parameter
+27,value_scalar_head.bias,[8],8,parameter
+27,value_proj_out.weight,"[1024, 1024]",1048576,parameter
+27,value_proj_out.bias,[1024],1024,parameter
+27,value_gate_logit,[],1,parameter
+27,gate_temperature,[],1,buffer

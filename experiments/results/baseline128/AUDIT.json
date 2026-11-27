@@ -1,0 +1,32 @@
+{
+  "audited_at_utc": "2026-11-19T02:59:56.396570+00:00",
+  "source_tracked_files_unchanged": true,
+  "samples": 128,
+  "methods": {
+    "baseline": {
+      "correct": 113,
+      "accuracy": 0.8828125,
+      "output_tokens_including_eos": 112719,
+      "token_cap_samples": 7,
+      "parse_failure_samples": 5,
+      "inference_wall_sec": 5140.465498350561
+    },
+    "text_mas": {
+      "correct": 118,
+      "accuracy": 0.921875,
+      "output_tokens_including_eos": 255557,
+      "token_cap_samples": 0,
+      "parse_failure_samples": 0,
+      "inference_wall_sec": 12342.951948441565
+    },
+    "latent_mas": {
+      "correct": 116,
+      "accuracy": 0.90625,
+      "output_tokens_including_eos": 57409,
+      "token_cap_samples": 3,
+      "parse_failure_samples": 3,
+      "inference_wall_sec": 3294.602392204106
+    }
+  },
+  "all_checks_passed": true
+}

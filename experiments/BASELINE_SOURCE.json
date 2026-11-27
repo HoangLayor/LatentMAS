@@ -1,0 +1,42 @@
+{
+  "upstream_commit": "9a9e4d331eb11430bd9e64754c6b252b06d73031",
+  "core_unchanged": true,
+  "files": [
+    {
+      "path": "run.py",
+      "sha256": "c0f65eacaa3fa54c9ff5c957cf051b42cc15a86bc534fb98386ac1e72ea3ccea"
+    },
+    {
+      "path": "models.py",
+      "sha256": "186024e9f0bdd25be9d96f3bcb943d1992d0c9ff2546df9b3a43118e858f33e1"
+    },
+    {
+      "path": "data.py",
+      "sha256": "166de5ebb479ea1053ace0d7330b12ced1beb9cd07bb56061342cb9ad679a91b"
+    },
+    {
+      "path": "prompts.py",
+      "sha256": "74e7e940f1cf21fcc21ed44fe75ef53741408b5ae95ba3b7d00f88d25ca55ff0"
+    },
+    {
+      "path": "utils.py",
+      "sha256": "36a905981170d464e479b2f0b0c6efda874abc84788abc7ff13aa4e4a9560721"
+    },
+    {
+      "path": "methods/__init__.py",
+      "sha256": "eb00b86252532810d444b2449aefd0b005903e23b8fc8df54610ced26b26c6ae"
+    },
+    {
+      "path": "methods/baseline.py",
+      "sha256": "4701e5ee2d8147703b3cdb09efc933bcc05fc750bbe15bb8c385e594a6ea7b32"
+    },
+    {
+      "path": "methods/latent_mas.py",
+      "sha256": "db200a7eaea1648c663e0f779adf79ab49690ebacbfe018295a977c5d167259a"
+    },
+    {
+      "path": "methods/text_mas.py",
+      "sha256": "fecbea12eb74bdb3e59177fb06384702408b4d13c39a782165b1c9fb74ddf860"
+    }
+  ]
+}

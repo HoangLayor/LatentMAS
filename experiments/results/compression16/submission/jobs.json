@@ -1,0 +1,19 @@
+{
+  "gpu": "4902506",
+  "cpu_report": "4902507",
+  "report_command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=kv-compress-report",
+    "--account=hpc",
+    "--partition=cpu",
+    "--qos=cpu",
+    "--cpus-per-task=1",
+    "--mem=4G",
+    "--time=01:00:00",
+    "--dependency=afterany:4902506",
+    "--output=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/slurm-report-%j.out",
+    "--export=ALL,RUN_DIR=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z,SCRIPT_DIR=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code",
+    "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/report_job.sh"
+  ]
+}

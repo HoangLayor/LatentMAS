@@ -1,0 +1,7 @@
+mode,first_sample_1_based,last_sample_1_based,samples,correct,accuracy
+original,1,128,128,116,0.90625
+original,129,256,128,109,0.8515625
+rebuild_handoff,1,128,128,107,0.8359375
+rebuild_handoff,129,256,128,111,0.8671875
+no_communication,1,128,128,114,0.890625
+no_communication,129,256,128,118,0.921875

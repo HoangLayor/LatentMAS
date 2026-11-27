@@ -1,0 +1,15 @@
+{
+  "repo_id": "allenai/ai2_arc",
+  "revision_at_preparation": "210d026faf9955653af8916fad021475a3f00453",
+  "config": "ARC-Challenge",
+  "split": "test",
+  "total_rows": 1172,
+  "fingerprint": "a4361c3f3e560fcd",
+  "selection": "first 128 in original upstream loader order",
+  "manifest_sha256": "568371267a0d80acdaf9a6321bae8b970043f360d673083fddcaa02ff6b1530d",
+  "cache_files": [
+    {
+      "filename": "/scratch/hoangu/latentmas-repro-4803113/hf/datasets/allenai___ai2_arc/ARC-Challenge/0.0.0/210d026faf9955653af8916fad021475a3f00453/ai2_arc-test.arrow"
+    }
+  ]
+}

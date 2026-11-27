@@ -1,0 +1,3 @@
+mode,paired_cases,latency_ratio_vs_original,paired_case_bootstrap_95_ratio
+rebuild_handoff,16,1.052279423178051,"[1.0244355781748136, 1.0813516679920052]"
+full_recompute,16,7.036486604463405,"[6.5087491376191435, 7.626415488789415]"

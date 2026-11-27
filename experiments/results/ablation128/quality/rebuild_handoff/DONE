@@ -1,0 +1,6 @@
+{
+  "at_utc": "2026-11-26T05:18:15.785976+00:00",
+  "samples": 128,
+  "kind": "completed_pilot_subset",
+  "source_run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc-20261125T095343Z"
+}

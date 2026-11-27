@@ -1,0 +1,33 @@
+{
+  "created_at_utc": "2026-11-26T05:18:17.823008+00:00",
+  "source_run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc-20261125T095343Z",
+  "quality": [
+    {
+      "mode": "original",
+      "source_file": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc-20261125T095343Z/quality/original/predictions.jsonl",
+      "source_sha256": "f345592c567fd23d067d976f8dbbee4db140ab45b64a19eb12c1a3aaa6f14dbb",
+      "source_rows": 787,
+      "selected_rows": 128,
+      "selected_sha256": "ae17ac08ec149362b814e2a0ebaef019cc1c1ba551999703c0c98855c92e3ac6"
+    },
+    {
+      "mode": "rebuild_handoff",
+      "source_file": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc-20261125T095343Z/quality/rebuild_handoff/predictions.jsonl",
+      "source_sha256": "44e40d7c4a018accc7afe06a5a25b93de8693252ea8bd508003ccd7d784c1b95",
+      "source_rows": 128,
+      "selected_rows": 128,
+      "selected_sha256": "44e40d7c4a018accc7afe06a5a25b93de8693252ea8bd508003ccd7d784c1b95"
+    },
+    {
+      "mode": "no_communication",
+      "source_file": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc-20261125T095343Z/quality/no_communication/predictions.jsonl",
+      "source_sha256": "f7357aff709271e2611f19f0d497ee47d0098e5ca4db7e4eb293a43ff91d0a38",
+      "source_rows": 128,
+      "selected_rows": 128,
+      "selected_sha256": "f7357aff709271e2611f19f0d497ee47d0098e5ca4db7e4eb293a43ff91d0a38"
+    }
+  ],
+  "replay_sha256": "af71c3cdd7c73022f40304165045f1798c8f1409b6ab74bbe8237c63705e0bc1",
+  "replay_records": 144,
+  "note": "Raw source files and all extra full-scope rows remain preserved in the source run."
+}

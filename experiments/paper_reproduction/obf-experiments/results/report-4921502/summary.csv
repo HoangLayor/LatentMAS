@@ -1,0 +1,6 @@
+method,status,n,correct,accuracy_percent,paper_full_3seed_percent,path
+full,complete,16,13,81.25,87.03,/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/seed-4/full/8a2f8c02_20261127-062746_p140529
+layerwise,complete,16,14,87.5,85.13,/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921546/seed-4/layerwise/822c523a_20261127-063138_p141237
+lobf,complete,16,12,75.0,85.3,/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/seed-4/lobf/c708464f_20261127-063444_p141891
+headwise,complete,16,13,81.25,85.69,/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921648/seed-4/headwise/8ca35ea5_20261127-063917_p1139280
+hobf,complete,16,13,81.25,85.75,/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/seed-4/hobf/c4684912_20261127-063924_p142392

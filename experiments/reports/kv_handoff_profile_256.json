@@ -1,0 +1,54 @@
+{
+  "samples": 256,
+  "data_sha256": "8043456eb4e2a229503c8c7e2bcc9418d276b9dc47a91e41e4bec917a0c4590b",
+  "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/original/predictions.jsonl",
+  "cache_layout": {
+    "layers": 36,
+    "tensors_per_layer": 2,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "bytes_per_element_bf16": 2,
+    "bytes_per_position": 147456
+  },
+  "handoffs": [
+    {
+      "handoff": 1,
+      "receiver_role": "critic",
+      "mean_positions": 191.36328125,
+      "median_positions": 187.0,
+      "min_positions": 153,
+      "max_positions": 323,
+      "mean_kv_mib": 26.91046142578125,
+      "median_kv_mib": 26.296875
+    },
+    {
+      "handoff": 2,
+      "receiver_role": "refiner",
+      "mean_positions": 423.7265625,
+      "median_positions": 415.0,
+      "min_positions": 347,
+      "max_positions": 687,
+      "mean_kv_mib": 59.5865478515625,
+      "median_kv_mib": 58.359375
+    },
+    {
+      "handoff": 3,
+      "receiver_role": "judger",
+      "mean_positions": 642.08984375,
+      "median_positions": 629.0,
+      "min_positions": 527,
+      "max_positions": 1037,
+      "mean_kv_mib": 90.29388427734375,
+      "median_kv_mib": 88.453125
+    }
+  ],
+  "hypothetical_send_full_3_times": {
+    "mean_mib": 176.7908935546875,
+    "median_mib": 173.109375
+  },
+  "hypothetical_prefix_already_synced_then_send_only_new": {
+    "mean_mib": 90.29388427734375,
+    "median_mib": 88.453125
+  },
+  "note": "Lengths observed in same-process original inference; byte sizes computed from BF16 KV layout. No network traffic was measured. Incremental scenario assumes receiver has exact synchronized prefix; excludes initial replication/sync costs."
+}

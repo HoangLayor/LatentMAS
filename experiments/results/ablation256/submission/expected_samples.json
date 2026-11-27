@@ -1,0 +1,5862 @@
+[
+  {
+    "sample_index": 0,
+    "question_sha256": "20f10d820d980d9a8de8e4e0109e8e2bff081f290173fcb204e7016a92c42dff",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1,
+    "question_sha256": "611814532e64f4b46125744e64523f49ce8f65ad87344501189711219fe202ac",
+    "gold": "b"
+  },
+  {
+    "sample_index": 2,
+    "question_sha256": "c4e4332013d2005f8244df1c646f3e8e2197072ddcc8a435d9555eba73787e84",
+    "gold": "c"
+  },
+  {
+    "sample_index": 3,
+    "question_sha256": "981a123c5e20b26f5f89b45798b0b27f4ff89794292e127876252ba0fbf0c3e7",
+    "gold": "d"
+  },
+  {
+    "sample_index": 4,
+    "question_sha256": "57754fc8ca336c98c97b8a6d402357e4a4541387e3fc4ec4b2e5ffc07b8a6cc8",
+    "gold": "d"
+  },
+  {
+    "sample_index": 5,
+    "question_sha256": "9c8109a0d32528fbfeeb9cd0562cb1684082b2b41a383db9395668f679b3931f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 6,
+    "question_sha256": "2f24f637a1d351a5a4d4d69c1a83a03447605b9a86e858c0866e38a85c508b6d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 7,
+    "question_sha256": "5d097deaef1fec03df8da6eae75c5457a40cdbbecb92320b5600d1162a750be0",
+    "gold": "c"
+  },
+  {
+    "sample_index": 8,
+    "question_sha256": "0d7834cda09d42df5588cc03cddf065c787336ce1cc299709764c5f5b619c212",
+    "gold": "b"
+  },
+  {
+    "sample_index": 9,
+    "question_sha256": "80af9ac91f9a1cf3d50b5067a69df63af8d105909639c9d21bf556f6f00f7e80",
+    "gold": "a"
+  },
+  {
+    "sample_index": 10,
+    "question_sha256": "09641a5068c669b9cb0aaeafa507129ff41d9bcf903acca940b10e991e06e30b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 11,
+    "question_sha256": "df9089a1c78dc6e5911ac6cc77055ae3500eca4d9dd0b83fa10bb27db7f219bb",
+    "gold": "a"
+  },
+  {
+    "sample_index": 12,
+    "question_sha256": "91e449cb1748550e0d309bfa590c0f9f298b8f271054fae8cb2dbf06cfa907b4",
+    "gold": "c"
+  },
+  {
+    "sample_index": 13,
+    "question_sha256": "61421531651213250904724d25b29848a728f44a5c6f6aafac29be7454e77ae9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 14,
+    "question_sha256": "74749282532aec57ef18bb128411230bb48efc769bde3ce826819a87c5616c7f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 15,
+    "question_sha256": "3f44df70d4d55eff49b8315f84c592a60a90be5157e245c251e38084ed655c15",
+    "gold": "a"
+  },
+  {
+    "sample_index": 16,
+    "question_sha256": "8b98a1a59ab7bc65ceb03fb109829ad01cb071d565421ee02d711c71196a0eb3",
+    "gold": "c"
+  },
+  {
+    "sample_index": 17,
+    "question_sha256": "73f2ec94c70183d6a9b79e59f7484f6a0bda93c64c3b1bab11f89efab077bebd",
+    "gold": "b"
+  },
+  {
+    "sample_index": 18,
+    "question_sha256": "5f6fe619ef854f8c9ff7746c7663ffb9a807202755e48933fed788b3ab68424e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 19,
+    "question_sha256": "0f4f7dc35c5c2b1d2551105bd6feaaefa963e2f8d4f1d6181de8f1f0bd5f9450",
+    "gold": "c"
+  },
+  {
+    "sample_index": 20,
+    "question_sha256": "7a3de39eed9d776d3f9d12763cb7cc9a2478739025f1476272683fdb5b94ff4b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 21,
+    "question_sha256": "dc8aa82c59e925ae1fd318edd049a02d9c78af523074f4e77b7ee2471d6064aa",
+    "gold": "b"
+  },
+  {
+    "sample_index": 22,
+    "question_sha256": "f73752bdd4c0ac058c3f753b3f25e1420ba7eed463b11f19b0b0f27e1f7d2907",
+    "gold": "a"
+  },
+  {
+    "sample_index": 23,
+    "question_sha256": "5c0428d67b68a5b550cf0ee54ebccb001433453484a8b6c73a2c99e1451b2f4c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 24,
+    "question_sha256": "3b6bd3a84e6697e94a1f878c433c9fce063174f27b2e75c71df266630df419d8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 25,
+    "question_sha256": "bd0f5088b49e6876633ad9145e48102d20889097eda383c1c90c4f650dc59705",
+    "gold": "d"
+  },
+  {
+    "sample_index": 26,
+    "question_sha256": "a776fa74a4a017c9b5ddcca39178b35790bc2c10c6d0281ac3768858670dad2d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 27,
+    "question_sha256": "e6d202d7908285012c8351dbcba25ab78eca4748550b2d22bce0fef6f74580a2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 28,
+    "question_sha256": "1e93b4b4c9efce9c78d5e439b4f8a06b0642c0181f21dd9f82029e5f2a8dab46",
+    "gold": "c"
+  },
+  {
+    "sample_index": 29,
+    "question_sha256": "7596fad8770ed4a12b71d14a30e9421520aa24ff35d90a46d6b023f789c2b1eb",
+    "gold": "b"
+  },
+  {
+    "sample_index": 30,
+    "question_sha256": "8a204e50aed268f0db69bc8841f1f859d288d16b7e5f2c66a363911984faa41a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 31,
+    "question_sha256": "f078f87cb302222dae7ff94bd8b195e8e1f1785a477e4209151b02b6255f3ecd",
+    "gold": "c"
+  },
+  {
+    "sample_index": 32,
+    "question_sha256": "306672fb8b13c44146738c56ca5168f50ed759391fe1a0357f5e22b710f2827e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 33,
+    "question_sha256": "86951fd66eaf396df858158a4fd52ed4d66b985e6cda358707421aaf4a8f0135",
+    "gold": "c"
+  },
+  {
+    "sample_index": 34,
+    "question_sha256": "adb02584597ff05c59abf69cc27e0a63cc44cb06a15f231052a8057fd524bebe",
+    "gold": "a"
+  },
+  {
+    "sample_index": 35,
+    "question_sha256": "b63312a1621848320e687ec77f26708bd18b297c17cace94d1556525800dd859",
+    "gold": "a"
+  },
+  {
+    "sample_index": 36,
+    "question_sha256": "4e787cd22b04e35367652c4476dafec5bd05579f23f70333306edbe0d81bc435",
+    "gold": "b"
+  },
+  {
+    "sample_index": 37,
+    "question_sha256": "4b07034f1c556ec5bd7bf50c2f463643008c843568b9fedd1b70e9d396fa1470",
+    "gold": "b"
+  },
+  {
+    "sample_index": 38,
+    "question_sha256": "726b7514da4f631c3f8273492b3143a3b469e6fc943d0955e3647848c100d193",
+    "gold": "c"
+  },
+  {
+    "sample_index": 39,
+    "question_sha256": "c2b5175abf610257f99ffaabfdf96cf8a3c859e0ae45c524443cc063840342cd",
+    "gold": "b"
+  },
+  {
+    "sample_index": 40,
+    "question_sha256": "fd8f5da6a25afe85dfb9c41cd299b6d70c153260bc70fb76bc2169862bcdac6e",
+    "gold": "c"
+  },
+  {
+    "sample_index": 41,
+    "question_sha256": "cfdabee7fd28d6129d46ec5e2a43a7c5a24c59a063ffa136606af9aca154aeb0",
+    "gold": "a"
+  },
+  {
+    "sample_index": 42,
+    "question_sha256": "2cf2a21aa5952211ec168a54673a4fbe9040bed010d6ef2edad4dbd255cb2ad0",
+    "gold": "c"
+  },
+  {
+    "sample_index": 43,
+    "question_sha256": "536f1dd9c6c97cc559ecb1df698c93ad9b188f6f24f51238e5647cbe8c52b7a1",
+    "gold": "d"
+  },
+  {
+    "sample_index": 44,
+    "question_sha256": "38e121de14d85dc30f2be5dc447ed30fe925dfc54dc182ae2c96713ac9184722",
+    "gold": "b"
+  },
+  {
+    "sample_index": 45,
+    "question_sha256": "10c35e3e2cc9872f7781db2af4ee61c35fc877d96e93200172343d703e9a2ed8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 46,
+    "question_sha256": "6eea922d3dd7b478ba0806f69b59b1e7bfcd644f22ed93b7ee93ba557c0f3b26",
+    "gold": "c"
+  },
+  {
+    "sample_index": 47,
+    "question_sha256": "b654ff78918efe1dc2f608143de05d496403402059f6ed45e1d7bbc0cee8d7a2",
+    "gold": "c"
+  },
+  {
+    "sample_index": 48,
+    "question_sha256": "dd4f02313adc8e72f3332eef23014c43d9a081c2360d84832c69b4e0699d168c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 49,
+    "question_sha256": "f4552868ded904c4b6bf896e03cdfb3a334ff6d76cfd25301d8263a6c5d41648",
+    "gold": "a"
+  },
+  {
+    "sample_index": 50,
+    "question_sha256": "2fec6dcba184f12f3f6bd8c035f6906cf6af8ce21289dd683ee38f6634c5e0de",
+    "gold": "d"
+  },
+  {
+    "sample_index": 51,
+    "question_sha256": "50c1aad1f7001208b75973bc285f8422df09ad4cb8db8b0b6724ae433261bb2f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 52,
+    "question_sha256": "26ce2204b0dc886c0fc1338745b68ba0fb2029a9b12dcd1733bf78af59d71930",
+    "gold": "a"
+  },
+  {
+    "sample_index": 53,
+    "question_sha256": "618bf596bd7eddd29b712d8da629fc0e74d2e3fbd06883f080fa4222f6357574",
+    "gold": "c"
+  },
+  {
+    "sample_index": 54,
+    "question_sha256": "e9270d56479496fab9d7e5cc6f1da1727ca64c6354cf22ea294410a42e047ff7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 55,
+    "question_sha256": "7fa0cf0bd435222e0f12a8b20fd5cc54bbbfb1bc3f235c6a31665ab9b2b89b1b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 56,
+    "question_sha256": "885e801bd01421fc80c566118c6b48fb2d192ea7c9efe1a843a9418bbfeb7fe1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 57,
+    "question_sha256": "0824eeb840af1454368142f358abf3bd46cfe7e5eceafa43fb185b86a7a786e6",
+    "gold": "a"
+  },
+  {
+    "sample_index": 58,
+    "question_sha256": "a39ba0698ce8600dbfb70a7cf864f1c70587c28fda5b48a6612c903f45295336",
+    "gold": "a"
+  },
+  {
+    "sample_index": 59,
+    "question_sha256": "5a77e308105ad49143cb8cbd7858afd444df3881699529b506625ddf973e196c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 60,
+    "question_sha256": "c7fd352abbd4bbbc2c44feceb88d6311bf801ec12fe0173d30cadb67d50b79fb",
+    "gold": "d"
+  },
+  {
+    "sample_index": 61,
+    "question_sha256": "f1ed7871732b65308f9a73d32fad071f521697b40352a97e04cfc87ace6fb2ea",
+    "gold": "b"
+  },
+  {
+    "sample_index": 62,
+    "question_sha256": "d32bdee0af7c10f51223aadc422c16b1e1643c11a1c85eca9c1b53d513fb8f1c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 63,
+    "question_sha256": "d2d7a8e77783aad1ea209fb40e0eb3b0012804bfba894c35b5a07a0417360df3",
+    "gold": "c"
+  },
+  {
+    "sample_index": 64,
+    "question_sha256": "e302dca1d105366eb32a9c00b380d28a55fad31baba4db31d6cf0fb3cf36045f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 65,
+    "question_sha256": "b5fbc417e32cff7fbf933228933f4d13c1c3ba47ffce48ed900878737c974f79",
+    "gold": "a"
+  },
+  {
+    "sample_index": 66,
+    "question_sha256": "b3944988df59859c36033d9852a1961e5464819bbabeb4131fdbf7e76998d42c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 67,
+    "question_sha256": "b30a39c78453ccde276bc3abd3593896c10721d38055afae4b12839aec22b710",
+    "gold": "c"
+  },
+  {
+    "sample_index": 68,
+    "question_sha256": "848163bfbe777fdaf51b2684f2489fb0b8fd2e26fba1b6e7628efa117aefccd5",
+    "gold": "b"
+  },
+  {
+    "sample_index": 69,
+    "question_sha256": "3de2f42d7033a2bec3f2dcf03cb930d390c88c95e3103074f570538851b21d1b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 70,
+    "question_sha256": "c3b297dacb0075587c0e1e9953c3398687e88653c019703d2d8161afdd9ad8bd",
+    "gold": "a"
+  },
+  {
+    "sample_index": 71,
+    "question_sha256": "1ff8552bdf0411fcc911f8219eb06f5ea7185fdb7fb49af1910d2fd57607697f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 72,
+    "question_sha256": "58340a9901025758591c61428254880a35d541eaf6720ae978c7fa68591b1c2e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 73,
+    "question_sha256": "98a0b0b404875292169f5f8cc3b51c080099b549f48ee81375d48fa276174050",
+    "gold": "d"
+  },
+  {
+    "sample_index": 74,
+    "question_sha256": "720dd038a6c56bd3ae26d0a5ef5be7fa236609635728617e5029af49a513c2f3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 75,
+    "question_sha256": "404c021da2b7c4f96dd758e9360cfa5e0bdf9840b8f74b8c7cb19e7e97209dad",
+    "gold": "a"
+  },
+  {
+    "sample_index": 76,
+    "question_sha256": "fcb39ec8773fc67b06279a938a88a7c6069a2a8811f307ac4391133dc170e0da",
+    "gold": "b"
+  },
+  {
+    "sample_index": 77,
+    "question_sha256": "5c98d5525175ee5093ba27616f2ef5692452e099d7f17729f026b59820f93c07",
+    "gold": "b"
+  },
+  {
+    "sample_index": 78,
+    "question_sha256": "0aad5884a09eb0c162f4751a74ff6d034e3a85e3f3ea5b222e8f71edee20a2ca",
+    "gold": "b"
+  },
+  {
+    "sample_index": 79,
+    "question_sha256": "5b16dc9ee6c3b9792fca9dd6b5cd90acb268ecbaab2de7c5f61c3439dd0c53f2",
+    "gold": "a"
+  },
+  {
+    "sample_index": 80,
+    "question_sha256": "479f2e6f4689faca57060c0efa6d6bfa2ea45f357b87d48b5c1af3fb4886114e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 81,
+    "question_sha256": "ee8ca391935e52c1e7a6de31d908a8d7c957755ff23e7f283d45c577bc2bb74d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 82,
+    "question_sha256": "02c2c88465b3008cab7a59f643d5f7c8503f2de464708f1080c39d1c575b98e7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 83,
+    "question_sha256": "37ea345dd8a4e6aa5b194b28919fcadfdde5076b67441035236db094b1ebe21e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 84,
+    "question_sha256": "0f4b106d0d7e462ec820e5fc678c81621f030f8921cad1de1b344860276bb5c5",
+    "gold": "d"
+  },
+  {
+    "sample_index": 85,
+    "question_sha256": "b8e187dcfe72ef53bed9cfe42a9f41b465adceda82349f3c0b82c2f9a714d742",
+    "gold": "a"
+  },
+  {
+    "sample_index": 86,
+    "question_sha256": "a3fe868d3430c238843006d0ad3590867dda1ad2bc34c897ab795e4f09d2270b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 87,
+    "question_sha256": "627a2f94aeec86a6e2e63c7566b93cedb39a17ef7dce83b198314bd404cce4ed",
+    "gold": "d"
+  },
+  {
+    "sample_index": 88,
+    "question_sha256": "1f3e63045d11ba2eade94f5c7bf68cf82bb1c0b36b0793bbf8d83e1e73ad04aa",
+    "gold": "c"
+  },
+  {
+    "sample_index": 89,
+    "question_sha256": "0923d39b0533b20d355e4cd08a1dba73cf1f6dddcdfde765f2fc26af345ec0db",
+    "gold": "c"
+  },
+  {
+    "sample_index": 90,
+    "question_sha256": "27c66228ddf00b0098003c23c4d3b728a21369c67b22dfbd16cba857572989e4",
+    "gold": "a"
+  },
+  {
+    "sample_index": 91,
+    "question_sha256": "4ec7a07c7ca79418d2db24cf65c9c014ea0369309ddc336cc58c0168c19a6b39",
+    "gold": "d"
+  },
+  {
+    "sample_index": 92,
+    "question_sha256": "96b7ea910d634ce8228c1caa88223ff2dc177bc940ac049a3474b4f9d4da17ac",
+    "gold": "d"
+  },
+  {
+    "sample_index": 93,
+    "question_sha256": "5d26e00fc219317170055ed26ca2226a442a10b319b09a71a7cc3640df4f23ba",
+    "gold": "a"
+  },
+  {
+    "sample_index": 94,
+    "question_sha256": "fba7680b854cbf86faa9a4cd7bc49f7f9343d88db0fc0368ff4e8e5d0d9919e8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 95,
+    "question_sha256": "eeed98486a7eb9d7e10e1494b1fc8fcadb33f5447dea24d687335066494b78ac",
+    "gold": "c"
+  },
+  {
+    "sample_index": 96,
+    "question_sha256": "9d2978d9fa5438d4a1c64a4dbded28a34309c15131e9a5c05f72d183c15ff715",
+    "gold": "c"
+  },
+  {
+    "sample_index": 97,
+    "question_sha256": "02cf98ceffc4ce8b59f631d430231636013b7b8a3a009cdabd516cc29d40894e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 98,
+    "question_sha256": "864f1a81623ac7fd299846a7c69c39515de046c921cb11002bffd75da337d049",
+    "gold": "b"
+  },
+  {
+    "sample_index": 99,
+    "question_sha256": "7b80a9270315a1b0a859db1e9691c893e3bb132d6ee2845e2c2f5559e5b51598",
+    "gold": "b"
+  },
+  {
+    "sample_index": 100,
+    "question_sha256": "131f4e974f800bc8c309463f255102a08b96291beeecd48d1838b497f63b2ab8",
+    "gold": "c"
+  },
+  {
+    "sample_index": 101,
+    "question_sha256": "9ce07a3528c0ad8f4c383b62cb10fc3cc1dba8b04d16268b518b67b004a1cd8a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 102,
+    "question_sha256": "45e28899293e18a202726aa2032ae9911ca46384b3925c3bac1e459f6f986ae3",
+    "gold": "a"
+  },
+  {
+    "sample_index": 103,
+    "question_sha256": "40572824c3004de86e3130a6523d6b0048fcad0812403ec8175a3b6c7c3cb75f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 104,
+    "question_sha256": "761c23eb8dd73bb67d07ceb21ac0692511cb60f9d3428531450397dc0d5415f2",
+    "gold": "c"
+  },
+  {
+    "sample_index": 105,
+    "question_sha256": "630d98dd125ec4024395d645a1e492051768bb0aba9942701549b5dc56245368",
+    "gold": "b"
+  },
+  {
+    "sample_index": 106,
+    "question_sha256": "87cf189c8926ef365874e087ae29a23efb8ea19e13e7736d30a54a3b12078acb",
+    "gold": "d"
+  },
+  {
+    "sample_index": 107,
+    "question_sha256": "45cf7d7b118199195b5a3d645d37050a38f3751996f5e356a76528a23646cc9d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 108,
+    "question_sha256": "0198710aea9da1c92b4f67483243222c8609760a26666e2eba59b940963f59d1",
+    "gold": "d"
+  },
+  {
+    "sample_index": 109,
+    "question_sha256": "52ebf95d3f9f9d82cae01ddfe1c0e0f4b05456f0751872754114008e12be7d7b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 110,
+    "question_sha256": "5cb55582ed6e4f277aac868066733169052cd634691098f64394a3962dfcb70a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 111,
+    "question_sha256": "d913882ca205f2b052c1c12832582a41d89d79dd16d12fea937beb531e20facd",
+    "gold": "a"
+  },
+  {
+    "sample_index": 112,
+    "question_sha256": "2a91400e199afc071295de223117e0407738f3c6ee23b762c8009ea7280b73d0",
+    "gold": "a"
+  },
+  {
+    "sample_index": 113,
+    "question_sha256": "378fd39300b7e9626db19692e35655e12406552e3c03f01fb6043c6843436fb8",
+    "gold": "a"
+  },
+  {
+    "sample_index": 114,
+    "question_sha256": "cc66cd951273779343550b0bf7ff365d3549fdb9332ff15e55afdd29fcdc35f1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 115,
+    "question_sha256": "9a63676bb358d85fd58d7a1db62c0ef71b09275f729f65ba31ce3344e55d0f0f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 116,
+    "question_sha256": "2031a6c0ca84f9caf3da3c161fb99be2c8a18d0f5df6ea800f4079c4e32478f1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 117,
+    "question_sha256": "56b8c828c8e7023571d448282249fddea1fd5b91263507e04e33060762bdca28",
+    "gold": "c"
+  },
+  {
+    "sample_index": 118,
+    "question_sha256": "7b7607428fe3903da0c4877ca783f94de259f2a891bd36ec772124274ea0afc0",
+    "gold": "d"
+  },
+  {
+    "sample_index": 119,
+    "question_sha256": "fcf66a38a1061786cb9bcdd447a29b92bc8a0856db6613372062b8de3d061842",
+    "gold": "c"
+  },
+  {
+    "sample_index": 120,
+    "question_sha256": "09c1c931860dde94dd096c8b41faecb5ff547036506c1f67bad99e43deb425ce",
+    "gold": "a"
+  },
+  {
+    "sample_index": 121,
+    "question_sha256": "bb4f58295031c30c8292093c745d6ddf616f5a75b103cdc90e14e2d025de6a83",
+    "gold": "a"
+  },
+  {
+    "sample_index": 122,
+    "question_sha256": "b8e9db2906bd95837b5f8be6bd013d6a578a95d997d89b14db7e11c09ba5eedc",
+    "gold": "d"
+  },
+  {
+    "sample_index": 123,
+    "question_sha256": "44126a74bd91caf5563843821f6262e52a873fd687ac94a4152ff5024f0046ee",
+    "gold": "a"
+  },
+  {
+    "sample_index": 124,
+    "question_sha256": "00bd74d7a041b74964251a1f5e7c679a88bb953beda883338d3bcac84000161f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 125,
+    "question_sha256": "f21a011d31394d5a376f5fa60c172259ad4fb27876d171fa7cf6f09a79d1af5d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 126,
+    "question_sha256": "5fad69da4d4e5b665dfc53fe4f5cbe3ede172d946ffa4711de91799063a8ad31",
+    "gold": "a"
+  },
+  {
+    "sample_index": 127,
+    "question_sha256": "5435e25666e72db152a4e2ab90efa1548c0c351450486aea66cb4b503fec2bc7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 128,
+    "question_sha256": "5729cc70a7fd5a334a88504ff138a7fb35ed53facd45b38bfe99c3f83eab14ed",
+    "gold": "d"
+  },
+  {
+    "sample_index": 129,
+    "question_sha256": "1944d7c4fbcb15f878d461778324daeb32ec8c6457360a4e7c22f0e788dbe8e9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 130,
+    "question_sha256": "56b747c14664a527d9490c58f9bdab38c82e8567c6565c14976b0a68be61a8b4",
+    "gold": "b"
+  },
+  {
+    "sample_index": 131,
+    "question_sha256": "9b75228ca9656426011aee91b4ded203967124347c36763a60bca3b1bcb98980",
+    "gold": "c"
+  },
+  {
+    "sample_index": 132,
+    "question_sha256": "02d179dd6548a55b11a98d7846186f01b9b4767da6f1e6a5adb82cd73df2cef3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 133,
+    "question_sha256": "cdfd3b4de09f446f4a5e2eb12441c4f0c81a95ca26f02f20ad860e9cd75e2cc7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 134,
+    "question_sha256": "fdb54dabe23d9b0f7795746b6be4e9de3217dce51e551bc800cd20891350b4b9",
+    "gold": "b"
+  },
+  {
+    "sample_index": 135,
+    "question_sha256": "b040d054bce6e24dd1d3e8864209033e8178d5ffe7be1c2feab0b4f3d11c0944",
+    "gold": "b"
+  },
+  {
+    "sample_index": 136,
+    "question_sha256": "7265690eff5f342ff22df456572de9aeb3eac8d47aa8416475d5c1876fb34e68",
+    "gold": "b"
+  },
+  {
+    "sample_index": 137,
+    "question_sha256": "ac72f06687ce4ddd11d32e0efe6159aab15e86d1df1b42add109af32b015478e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 138,
+    "question_sha256": "7c92989bf0beca238180c0923fd1203b5f6b9a1146454ed72cdd6f817f2c97ad",
+    "gold": "a"
+  },
+  {
+    "sample_index": 139,
+    "question_sha256": "9a3f6fec31941f99eaf06b3b2653b38c7669ddc9deea899195efd3ff1eedf1bf",
+    "gold": "b"
+  },
+  {
+    "sample_index": 140,
+    "question_sha256": "010fd740c3455036b59d44dc5a9eb51942429afa680205f8ab35e62e83395fe3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 141,
+    "question_sha256": "901a7726ee420a0696cbbede654fb4342045cb98e10242deafacbd3a2541fb4f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 142,
+    "question_sha256": "82a121f1ffcebb0d5b210a71d6c781a9ab7ba09e1933ebb065b9ea3d27b0b1b8",
+    "gold": "a"
+  },
+  {
+    "sample_index": 143,
+    "question_sha256": "2a1ec34197d2924363b6da7538e43f6eeb30ffe76237a16d300f8a80bc7a7585",
+    "gold": "a"
+  },
+  {
+    "sample_index": 144,
+    "question_sha256": "add5465c1101bac3b912fdb0de0487c1f8a0fcd8571ac33f732cf2bd319591aa",
+    "gold": "a"
+  },
+  {
+    "sample_index": 145,
+    "question_sha256": "8fe130aa923b617f52780ba075bafafa8a0656a59a008807f4e2a9a906d28b64",
+    "gold": "c"
+  },
+  {
+    "sample_index": 146,
+    "question_sha256": "8eb653a725f87ecd8d5a229edcd4e004c0fd988163e9e84c9f79f672f89ce954",
+    "gold": "b"
+  },
+  {
+    "sample_index": 147,
+    "question_sha256": "4d10fa49e9e149cf4df35fe91c47395587655dd946b2875011501ab9ba70af6b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 148,
+    "question_sha256": "27743fbf727fb62191d22255dadd6ddeb43858f8fa868af2cf4b6fd034f93e15",
+    "gold": "c"
+  },
+  {
+    "sample_index": 149,
+    "question_sha256": "63b32fcd221fcb65dcc7c744451c4ca2ba60a5f34081445ff2b201e9c229a47f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 150,
+    "question_sha256": "f39207a6c03515f1b3ebd1884c0ea2d971f98f191bff251ad04b1ae6f8a2238d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 151,
+    "question_sha256": "0ed12d055170a6d82973b2ab04db752a166dc61c770c4bbb7b2014e45bedfee6",
+    "gold": "d"
+  },
+  {
+    "sample_index": 152,
+    "question_sha256": "dae1afbe6833f60f5aa88a0479d4bb572e0659dbd2cc89d7405b05b5807f8ea7",
+    "gold": "d"
+  },
+  {
+    "sample_index": 153,
+    "question_sha256": "7af2aeb666b7df30f185717c794286475dbd8aba8f7d5264009cbf938139a44f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 154,
+    "question_sha256": "902cea3531cae31e5e4a622d7831964abe1347a131c2da76fc14ea21a1c09bd8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 155,
+    "question_sha256": "bcccfb387406eaaf3612b39bc52e422861737d92397b09019e0fb42f3c4db189",
+    "gold": "d"
+  },
+  {
+    "sample_index": 156,
+    "question_sha256": "ccd6a78affda4fc02b4a1bebdb4593a8affcc42868b3843a495ca0984a29d984",
+    "gold": "c"
+  },
+  {
+    "sample_index": 157,
+    "question_sha256": "a585be73ebbdd0ec6578355335b3f8a5db655b7cf4ed13fbb69ba530364ee66a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 158,
+    "question_sha256": "1b667fcb3469f47485b44af17c2ad23f48c6009280000919ec68c8e3968dc1cc",
+    "gold": "c"
+  },
+  {
+    "sample_index": 159,
+    "question_sha256": "911db9f7faf5455f7d92742f1c606564558fba67718dd2a6e4dcc57d8c84168f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 160,
+    "question_sha256": "f477687ed4c56d38eb12f418faacdb31664db679c800ca97420a6b4ead26e91d",
+    "gold": "a"
+  },
+  {
+    "sample_index": 161,
+    "question_sha256": "8e964e39128321e39d4dfe3826789a17f3397d7b160c669b10cc0f2c659d79b3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 162,
+    "question_sha256": "db482a7a89d477755e8e9381b710c1e28441d945d2dea5a67f6d25b9d80a9580",
+    "gold": "a"
+  },
+  {
+    "sample_index": 163,
+    "question_sha256": "fbbe09340ff2525a204a2e78bbc704d526be820462008aa2d0b1480549e08640",
+    "gold": "b"
+  },
+  {
+    "sample_index": 164,
+    "question_sha256": "d66d5f4f11c595a92d6298588f5ccfb0dc748bf396f2fea38dc397b892ac6a86",
+    "gold": "a"
+  },
+  {
+    "sample_index": 165,
+    "question_sha256": "bc14ddab75d945d1874ab9464f2a5e7372e1c8afae3e67e1e9468a6da236c978",
+    "gold": "a"
+  },
+  {
+    "sample_index": 166,
+    "question_sha256": "69fb443cd70cfe6cdc629df33955ca3acb69b0ec309ad131268905defc802b5d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 167,
+    "question_sha256": "5172d1fd15f0cc224adb287151e92bba8397cefde215fe7c70907b09b4020e82",
+    "gold": "b"
+  },
+  {
+    "sample_index": 168,
+    "question_sha256": "73324adb5daa6b2c0ed1cb6a05819a4049621f5a0ac674e47aaeb9f2b3179d29",
+    "gold": "a"
+  },
+  {
+    "sample_index": 169,
+    "question_sha256": "ecb12704f8d309b7de09dceca98db131f4028ce40ef033f6f511a10be4b6e568",
+    "gold": "d"
+  },
+  {
+    "sample_index": 170,
+    "question_sha256": "06fec3666ba88937926e409950ac3c99acf28221f5f22c99ccec457b4afc5413",
+    "gold": "d"
+  },
+  {
+    "sample_index": 171,
+    "question_sha256": "c65b6ad4d6dd62fab7db1ed5cd256ab14eadfd3e93ad798e9d3af93c2f0c56e4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 172,
+    "question_sha256": "5bde597bde86d83e175be9244dba6c9c6e26d43a2b5313a4f9f12f5a590f2415",
+    "gold": "b"
+  },
+  {
+    "sample_index": 173,
+    "question_sha256": "8a97084bcc757236d3d086e4e86860f657cb1efb069290246a575ec2c5d99440",
+    "gold": "d"
+  },
+  {
+    "sample_index": 174,
+    "question_sha256": "fb671a5e9365b53e022f5a0d63c612971c35a7230effc442b110ad647bdf26ca",
+    "gold": "c"
+  },
+  {
+    "sample_index": 175,
+    "question_sha256": "54dd826a75eb356edda6327116ced994e8f3502ff12a6ef0f1405031f9629a84",
+    "gold": "a"
+  },
+  {
+    "sample_index": 176,
+    "question_sha256": "72502224c9b16d03e3c62085c659483a546d63d06fd5df9426949eaea49d1a78",
+    "gold": "a"
+  },
+  {
+    "sample_index": 177,
+    "question_sha256": "85e8a0e675d86d2a3d6e55979e2584a25dfb5dcd2f183b13ccb61dc2edfcb299",
+    "gold": "a"
+  },
+  {
+    "sample_index": 178,
+    "question_sha256": "076a8307f34d7b23d86ed984401cee16e58e7a8fa505b554b15379919a35b74d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 179,
+    "question_sha256": "c3296e104fe988f91e5cb7590d13738b6ca7238cafa2de6c83925cc970d07d5f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 180,
+    "question_sha256": "d3faf766a374518717df1662b279e7ed9a0618c0c6bee5837faa419e6affb2dd",
+    "gold": "a"
+  },
+  {
+    "sample_index": 181,
+    "question_sha256": "be92190025f5c4c929eb07fb607e03ee5980ff85819bc67b4ec5ae4be60a93c4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 182,
+    "question_sha256": "10d5533beee0dafb6e60b37d5ff3c9d2a307ec277a50973bd8e9537b7039db12",
+    "gold": "c"
+  },
+  {
+    "sample_index": 183,
+    "question_sha256": "b81d07c874d4d6d1657e65b1ebc9e82e3df43dba58523c9634306383f71d49c4",
+    "gold": "c"
+  },
+  {
+    "sample_index": 184,
+    "question_sha256": "7a4a9743d1340fc125c9a93a20f79e80affc92a07518cb43c2b7029c53eb4954",
+    "gold": "a"
+  },
+  {
+    "sample_index": 185,
+    "question_sha256": "abaf63e360a0f1ed2a7e37274b88564b10472a8a7b5db437d2f621fa105cb875",
+    "gold": "c"
+  },
+  {
+    "sample_index": 186,
+    "question_sha256": "ca4d6196a24080f31308d69ca5835bbcd2de6f494032acdb3c995fec7c2529ae",
+    "gold": "d"
+  },
+  {
+    "sample_index": 187,
+    "question_sha256": "8ab3b823885622fe7b549546e61d476219bc0675ed2be7bc74109d868510e21d",
+    "gold": "a"
+  },
+  {
+    "sample_index": 188,
+    "question_sha256": "f329baf5cd3373916fb3f3346903e322055274d99937300b351a65aba7691a88",
+    "gold": "c"
+  },
+  {
+    "sample_index": 189,
+    "question_sha256": "3a01097e85a3a19c0d05e4ec4bef7da28ab4de45c648f2df18f60b1c652fba2d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 190,
+    "question_sha256": "e85ac1af940556ec5519a64986416b69984f57c0eda2b7dda75f1cd03faa2cf9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 191,
+    "question_sha256": "6b2c496f75142598fe0a76fe386d4248b401c8d2f51705b9c2cf6ccadf4036d7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 192,
+    "question_sha256": "d092cd43510ae0f9c90b5d03c90be5a101bbbea3f23d7d4cbb67a1237f409fc4",
+    "gold": "a"
+  },
+  {
+    "sample_index": 193,
+    "question_sha256": "fe0fd112397250003bddffe301571f4bac3f1772b3ecfb076cc401a82c1a6d3e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 194,
+    "question_sha256": "ce7873f9b5efe187e1376920f097d77d43d5218e3d6dd176488113e4084f7fd5",
+    "gold": "b"
+  },
+  {
+    "sample_index": 195,
+    "question_sha256": "514ecefe8bc9ffedaa7ac073e62bcc16502711bceecb341e48c553fe2f8adc7f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 196,
+    "question_sha256": "1c547cd0abfe78cdef95fd55ae3db5fe7545f1b77728176f3d96d99c18360f7a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 197,
+    "question_sha256": "ceda39812a5c68eeddb70c3551e53c0329dbad74953dbe60489e56ec2b175c94",
+    "gold": "c"
+  },
+  {
+    "sample_index": 198,
+    "question_sha256": "b3f11b259a518cd160d4c4ec1d491b98e042ff496abcfec464a64b9754e8ab60",
+    "gold": "b"
+  },
+  {
+    "sample_index": 199,
+    "question_sha256": "c0a24dbc4e803acb02940ab01422356cbd0a3f1ec230d3eeb251ca6c2f2233b2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 200,
+    "question_sha256": "c362a5aa2268050b51e4c85fcee1f30d0820127bf20c58b53e70723b13bd2ff9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 201,
+    "question_sha256": "ee2dab041ac5eec16577fdcfe672761c352a95364ce473bdc16e237ea1285c16",
+    "gold": "c"
+  },
+  {
+    "sample_index": 202,
+    "question_sha256": "6707f14b44c1dcfa94a33840b7dea51d5e98e43e4103181147cbf81d70057f5f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 203,
+    "question_sha256": "b4c1721a149caf561e71f3dbb9b672b786fda6320c0439cb16c16869f8da912c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 204,
+    "question_sha256": "4d62f80ece348c7ab74a0015988324c83b9c5570125f65e3c773b697bba854d7",
+    "gold": "d"
+  },
+  {
+    "sample_index": 205,
+    "question_sha256": "ce24a4e19daab0834a73baabd16fd1fc2a81e5de11cec10c652e8b2a397c79c5",
+    "gold": "c"
+  },
+  {
+    "sample_index": 206,
+    "question_sha256": "9544fcbfdb70694bdcaf79df9c1bf6c1c08f39c7bcfbef88bfd1adf4e8e6d5e3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 207,
+    "question_sha256": "55c6b81be87d8c176417fdc3368ed51aa75b8a45dcf0852dc6a309e0619a192b",
+    "gold": "c"
+  },
+  {
+    "sample_index": 208,
+    "question_sha256": "73bd110b449225b754c60529685a0fac7e8b9eefe7ec4263c6cfca3319b85a84",
+    "gold": "c"
+  },
+  {
+    "sample_index": 209,
+    "question_sha256": "a78dafd1222436ce69eaebc9195b04fadc5ae6c257fe25190addd2f83fa3c1cc",
+    "gold": "c"
+  },
+  {
+    "sample_index": 210,
+    "question_sha256": "4d0edf80728f2e43e3f2d37f69dc24a6eb0df528ad8b23386189c582996e6395",
+    "gold": "c"
+  },
+  {
+    "sample_index": 211,
+    "question_sha256": "eb24a825ebf2e33f060fc755a1c23b227f519f788f437a8f6f049d49ff55920f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 212,
+    "question_sha256": "61b9efede3182a05dcdf3ec4642175b4cb24f9d6c4d9a1c58beb4be9e36077c3",
+    "gold": "c"
+  },
+  {
+    "sample_index": 213,
+    "question_sha256": "ceaea0b8ee89ab1719eada67a3ed38835423a1c4b6c67ef2e3a38bbcb9443e99",
+    "gold": "b"
+  },
+  {
+    "sample_index": 214,
+    "question_sha256": "b7e1cc875f240d5d25bbab127581fb295f7e31a66ab9d6a2801ddf2e0f8b9126",
+    "gold": "b"
+  },
+  {
+    "sample_index": 215,
+    "question_sha256": "e6306946a92d4ef126f362d0b3a560bf93adfd4f90205b95337db208b1d9e7eb",
+    "gold": "b"
+  },
+  {
+    "sample_index": 216,
+    "question_sha256": "3a43100ddcd45ff6c71723baad48656b7589468605ebb1593659ba344cbc72cc",
+    "gold": "d"
+  },
+  {
+    "sample_index": 217,
+    "question_sha256": "113b4c098b94eaebade4d78f08ea57b2556edc21aa63a4a2195b59849955cfb0",
+    "gold": "a"
+  },
+  {
+    "sample_index": 218,
+    "question_sha256": "e18b7f90565380e596ed5f34bd721e648ed93a8c24645b3930a38976e4be8b17",
+    "gold": "c"
+  },
+  {
+    "sample_index": 219,
+    "question_sha256": "b5ea544f63cbe103bb1fe3fea110bb68582a8bd4333bccec73f60e8d7b43d91d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 220,
+    "question_sha256": "842cee1ced0c154cf52e44a0e6908f76db33ae55a7aef8862e8295674eb2dc1d",
+    "gold": "a"
+  },
+  {
+    "sample_index": 221,
+    "question_sha256": "8659c806723cb6adb713c0b36fa99985910644a5be2eb0845f33963ad2b34ead",
+    "gold": "b"
+  },
+  {
+    "sample_index": 222,
+    "question_sha256": "743a30eb67660141eeb6c8e79f13f560aa200453a4105e29b9bf539ff51a8416",
+    "gold": "a"
+  },
+  {
+    "sample_index": 223,
+    "question_sha256": "0fb7db5f6d4c70c1868e3e3dee74988e5b6e9ae7dcbdee5deaa4a9ec5ad65720",
+    "gold": "a"
+  },
+  {
+    "sample_index": 224,
+    "question_sha256": "1d52f9a6cb20e605b039c5fe5b62815f34b94d7aa35b9e928265622e3a8467dd",
+    "gold": "a"
+  },
+  {
+    "sample_index": 225,
+    "question_sha256": "39d92696b64ff10a960b95020f13dde03cb26709331a45bca1feec2467ec1ff5",
+    "gold": "a"
+  },
+  {
+    "sample_index": 226,
+    "question_sha256": "79731963314dc5b5e91457d63128105deeab6f6621cafb1ff789e36009ab40d5",
+    "gold": "c"
+  },
+  {
+    "sample_index": 227,
+    "question_sha256": "e00313ffb20ff68929e774e1e5881dcd94266df6213549783add26381f253a92",
+    "gold": "b"
+  },
+  {
+    "sample_index": 228,
+    "question_sha256": "5b6e0138a81aa889084fe846ed3c3441e06d16ffe07f4b754f8a2fee4fcf00b3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 229,
+    "question_sha256": "e3c5c1fe0f0674c844f3414d29d6081f1ccd59db04d1962336cd71c1d9c1f433",
+    "gold": "b"
+  },
+  {
+    "sample_index": 230,
+    "question_sha256": "ac1eeb6b7ec07cd69eb81c1491933966c51fd2c15946689d88d38f7c34c1a7e4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 231,
+    "question_sha256": "dff745a348fb5d2244a7792c8c2395ddffa33810d0bf79e991e9caa1faf39112",
+    "gold": "a"
+  },
+  {
+    "sample_index": 232,
+    "question_sha256": "07ef5dc554a909ac8dad6edbb3ad19e7fdd8a328171475dd954ffcf9601f3f60",
+    "gold": "a"
+  },
+  {
+    "sample_index": 233,
+    "question_sha256": "da85dbb38fb267e740d37dfa2b3ce829b5dcaa6ca3a8171d51b5bcbf55a25847",
+    "gold": "b"
+  },
+  {
+    "sample_index": 234,
+    "question_sha256": "05baf0f4400a00c1f79721d72a2c0ec67c85161015299afad890885be12b82ee",
+    "gold": "c"
+  },
+  {
+    "sample_index": 235,
+    "question_sha256": "474eb3963f6945918866c3cec28bea5fe71075143fdb6ef23b4d3a0556f7285e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 236,
+    "question_sha256": "475b74d1faf7b6c9452306df2da66dd96b2b7ab483ccf57db60014f057d6f5b3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 237,
+    "question_sha256": "d178bd2a55ad96c213c3d571783ad6c187d25a973b3e42630aabbc9f9ac9efc0",
+    "gold": "d"
+  },
+  {
+    "sample_index": 238,
+    "question_sha256": "d6b34f5c785b2ead011f8a7b235b8d5fed2cbd5b8984c735d9971b2fb9506468",
+    "gold": "b"
+  },
+  {
+    "sample_index": 239,
+    "question_sha256": "4d4ef713962e6de9ec24f26d147980287f0df6493923bcca5a06bd9d12267c79",
+    "gold": "a"
+  },
+  {
+    "sample_index": 240,
+    "question_sha256": "113cd14f0422ff4ccdc1d91c66bc30cb6953ac2920b4071af7a981dc327b2333",
+    "gold": "d"
+  },
+  {
+    "sample_index": 241,
+    "question_sha256": "710e5f999e76e1ad8a6f7e17bf9f825a2fcf85121e28798b507d3cf3df6b81fb",
+    "gold": "c"
+  },
+  {
+    "sample_index": 242,
+    "question_sha256": "bad076b31488bd61c74047202c8240b0e6345e90439431c369ecb9ff86171dc4",
+    "gold": "b"
+  },
+  {
+    "sample_index": 243,
+    "question_sha256": "9068c6c86729749d5dc0f11137efa6c13ad07770de307b9fabc5991fbb64c7fd",
+    "gold": "a"
+  },
+  {
+    "sample_index": 244,
+    "question_sha256": "58e8f4b74cb0dead65ad37c23b434f00c9d67902e92455a97c8b9da1c97aa005",
+    "gold": "b"
+  },
+  {
+    "sample_index": 245,
+    "question_sha256": "18c8d665435ffb6c4a01ad6f53bd56d739f387f3c79ebe4c019bebd5e62944af",
+    "gold": "c"
+  },
+  {
+    "sample_index": 246,
+    "question_sha256": "161105bfdfa9330ad6cdf1c7ec51866cf85943a37e2e73d505a3e146f85f5b40",
+    "gold": "a"
+  },
+  {
+    "sample_index": 247,
+    "question_sha256": "4ccf6f7ce584c96720c5f17e4d1a0112f6aab44a11af349d9147683a0680bd14",
+    "gold": "c"
+  },
+  {
+    "sample_index": 248,
+    "question_sha256": "5fe5795234ff44455cc8f15cd0235aa8ecd7f7ae67999abe8412712d5d6aa369",
+    "gold": "b"
+  },
+  {
+    "sample_index": 249,
+    "question_sha256": "8d77b302f766fdbd1a6da01af16e73e27cff179976fcf17d4b4e785a7f8a5e8b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 250,
+    "question_sha256": "e97de55dc1e920201d6a62b088a7885833608b9cbc24d3d7e29f116bf71ced57",
+    "gold": "d"
+  },
+  {
+    "sample_index": 251,
+    "question_sha256": "ced9b15ab2dd41f8cb70c27884d58be4fd0f68dda856bd3850e8c789b49456ab",
+    "gold": "b"
+  },
+  {
+    "sample_index": 252,
+    "question_sha256": "e04c237a197c1e828c19899649b0758a211c03a52c5c4452f0f9f60ee9e90f0d",
+    "gold": "a"
+  },
+  {
+    "sample_index": 253,
+    "question_sha256": "cedcee18ae0dbe6164a202fd365e89752e0fa1d87a1cf72b0d5cfb2dabeab21d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 254,
+    "question_sha256": "8f2dbb5b8bb78880ab4de9e306d365f9446b842a0180c89c55c66a133cf1cb29",
+    "gold": "d"
+  },
+  {
+    "sample_index": 255,
+    "question_sha256": "0c923fc490e89c4a0589f54b97023be88005e6341a95fd0968ada7619da1f621",
+    "gold": "a"
+  },
+  {
+    "sample_index": 256,
+    "question_sha256": "21fa3918d71c0a221392846814a38df61d9863ed1e6fce42003d9d6680898704",
+    "gold": "d"
+  },
+  {
+    "sample_index": 257,
+    "question_sha256": "4892ccfd8632a497bc3684a4065f9f0c2a61ddf9b9fbb1a315da0a70ec976607",
+    "gold": "a"
+  },
+  {
+    "sample_index": 258,
+    "question_sha256": "5a272850ccbb942eeb9c1896439d241b2fbcaa15bac6232a142619c253d8ab53",
+    "gold": "c"
+  },
+  {
+    "sample_index": 259,
+    "question_sha256": "e6c83530b8c016260f75979f426b9949d4f2b1c0e2d2293dc8dc55a14cd9ac91",
+    "gold": "a"
+  },
+  {
+    "sample_index": 260,
+    "question_sha256": "e2a894e50171f01d91ceb6d7a47d9e0d9bf1fa16e0080a2856eb47fb3cdc8a00",
+    "gold": "c"
+  },
+  {
+    "sample_index": 261,
+    "question_sha256": "4e1f956ff7079d6356a6e082f533a89497c990ec637b25b9af77c4a8079af93b",
+    "gold": "d"
+  },
+  {
+    "sample_index": 262,
+    "question_sha256": "6c1e48064267eb988473291b5b9fc14d3850cc717ef56281c69d0347ff334fbb",
+    "gold": "a"
+  },
+  {
+    "sample_index": 263,
+    "question_sha256": "473ddb20a6bdc48858e8931e737c0848c02e877fa3eb424d1cee8f6610f59b0f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 264,
+    "question_sha256": "1b1e6b585fb8b6596e2b426f6508279532c122460e7ee7c9e6dd25f31e1f6e81",
+    "gold": "b"
+  },
+  {
+    "sample_index": 265,
+    "question_sha256": "2b708112bad45218c3c60d309c8ae849882a2d04f3f6095a1576b8823725070f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 266,
+    "question_sha256": "b10e7b5776dd9dbdda8bf83d611a0c3f034258871570447874fbaca549894a7d",
+    "gold": "a"
+  },
+  {
+    "sample_index": 267,
+    "question_sha256": "2fc48277ce20470386b12a6271f2106c5e4fded11ac90f1eea58bf66baacff43",
+    "gold": "c"
+  },
+  {
+    "sample_index": 268,
+    "question_sha256": "de498747b3b0fe37d26ab37e8b2c30c04364229fc4c1ad88908770c6b8b45f7b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 269,
+    "question_sha256": "ec6f3c274b48e60278d38cf05bb699c6686c49c41ad8f0bf04825b1feb818381",
+    "gold": "c"
+  },
+  {
+    "sample_index": 270,
+    "question_sha256": "06648513d320d6faceb098b61702261d1f2b34bbe7c86c59e31eaadb9c212fb7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 271,
+    "question_sha256": "cb6dd38983a3e9868619be368ebd2acecc698416155d2fcf730d9027eec09fcd",
+    "gold": "a"
+  },
+  {
+    "sample_index": 272,
+    "question_sha256": "dab0649c17488f1d0ea4175a681a1b73cb1950eb772d8e97c9560eb519a1d88a",
+    "gold": "c"
+  },
+  {
+    "sample_index": 273,
+    "question_sha256": "490d2e8e9a89372f85b43291480817e2cce01449c393b0c5585cbedaa4b5f728",
+    "gold": "b"
+  },
+  {
+    "sample_index": 274,
+    "question_sha256": "594416081e013377739aaeffbf8d413ee3cc893321f4c2f94d25695c90f081f6",
+    "gold": "b"
+  },
+  {
+    "sample_index": 275,
+    "question_sha256": "330ed66b71ac965347c0b12940d9a8badb5638786c049a8cfbe44cc469b0429e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 276,
+    "question_sha256": "ebe5df2b0dd488a644231db53742b280c85e654db182d6e753235fbac787028d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 277,
+    "question_sha256": "3fcee28ee614d115b97ea9a7b8cffe1ccf3c1a8860703700251c561bd170778d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 278,
+    "question_sha256": "3a0ae398d0af1acecae0d61d5b13acfee88bd51f5ee64c4f34b3dc6f381804ae",
+    "gold": "d"
+  },
+  {
+    "sample_index": 279,
+    "question_sha256": "675fd9aa44c73181322097e1411ffce07ee3de95aa19133aaedb49c641a8821e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 280,
+    "question_sha256": "e8289a4b64140bea41f32bd049eccece19b29189ec673277363a4d81017c4afc",
+    "gold": "b"
+  },
+  {
+    "sample_index": 281,
+    "question_sha256": "e5734396d147a7d8d33cb8508ec4842cb31517c4d2e15f48ff24100234f5bca4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 282,
+    "question_sha256": "75ac4921fb9f4adcc1294399d99bc14186a538407c35c8a4fb1d923423a94e7c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 283,
+    "question_sha256": "2975586e1ca4e6b88bfd8e351dd25ae10194a255d7466a8c77efb6664e9c1aa2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 284,
+    "question_sha256": "f0f3c21e1990e3f9f74edcaa05cd5ba22dce52aa839e9d652c956fa113854a49",
+    "gold": "b"
+  },
+  {
+    "sample_index": 285,
+    "question_sha256": "076079a43e413a14f6cd3dfe28208a66945098e7b4531832e4cd96b2e7d3eb1a",
+    "gold": "c"
+  },
+  {
+    "sample_index": 286,
+    "question_sha256": "500027813a19263c5b4c1d0224a7648f119c92d2554d2b2b6a95f70464f997f1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 287,
+    "question_sha256": "63ac8f4308848ce6b45bc32ce555f38490ae8a74a9d9f13962aeb6497761e509",
+    "gold": "c"
+  },
+  {
+    "sample_index": 288,
+    "question_sha256": "d635a4c7e678401aae52ee247a9f3a179f2d60a9d595aa1f359b83890e35ba5d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 289,
+    "question_sha256": "0905acafd59834dc66ee0df9e5752f347914e65f406f1e943f1e1cf067e4b353",
+    "gold": "c"
+  },
+  {
+    "sample_index": 290,
+    "question_sha256": "8a70357db0ab42d88ebdd0f6780e9fba5460dcfe44eeec49a3c9c53a30f7809f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 291,
+    "question_sha256": "1550f95740a3dc72bc2e390c11bfbb8609e9c9cf9f56c7747d668e932bef4957",
+    "gold": "b"
+  },
+  {
+    "sample_index": 292,
+    "question_sha256": "a9ac36b81095ebae46fab1b5265f1538e456a737d3929d2a9a716305c5431bb7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 293,
+    "question_sha256": "fa92ac91ac9edab3f20cc35405d19443a528fa853f4b14d109b14ccedb3d7a28",
+    "gold": "b"
+  },
+  {
+    "sample_index": 294,
+    "question_sha256": "19508fc10dd4904364972702bcf8b383aecdd62033c1d4c8e22e9f5512b09df9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 295,
+    "question_sha256": "65846b1a5022c668dd44fd6e0613398183280ae2be3c44b38359b9bd61a20127",
+    "gold": "b"
+  },
+  {
+    "sample_index": 296,
+    "question_sha256": "88aa9a0951290cf7bc1b4c35d12789b55bd06624af80c860573b4982cbffb792",
+    "gold": "c"
+  },
+  {
+    "sample_index": 297,
+    "question_sha256": "4dd6f8e6eccc687efe15919cbfc7a1bafb388afb25ac8e2b08d62fb3462e7396",
+    "gold": "c"
+  },
+  {
+    "sample_index": 298,
+    "question_sha256": "01698a317a1c749c44c900236c6fbeb98fbda123a40ff827bde046b27b005d8d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 299,
+    "question_sha256": "206bb188fe98a6c565ee8cc553d5fcb55355e8cf60882833525a7d91c614994b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 300,
+    "question_sha256": "74fa5f4dbedae39d2dcb6dff3859305d4741156960d91175f70274a8cf9dd119",
+    "gold": "d"
+  },
+  {
+    "sample_index": 301,
+    "question_sha256": "b39cd98cc9dfd8ba29963ab9c3f89f8aab3f05bb353ae4f1dce3110d7d5de126",
+    "gold": "c"
+  },
+  {
+    "sample_index": 302,
+    "question_sha256": "971cab00b5c9d174b55d05e06ac197a4fe6b6d169d1c9b0621b5f416d5ffa7bf",
+    "gold": "b"
+  },
+  {
+    "sample_index": 303,
+    "question_sha256": "43f8432a8abefcd930ffc263142d95e28406e3a019f91cde61a064afba4549c1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 304,
+    "question_sha256": "0bd4e62e40ca08857e5c80cba10c12e0d1617ef6d51a2815a84426dc9e110556",
+    "gold": "a"
+  },
+  {
+    "sample_index": 305,
+    "question_sha256": "ed8670df1c7adb98b0db378b47ad000186e773046c4104376b08644a5f60e2bb",
+    "gold": "a"
+  },
+  {
+    "sample_index": 306,
+    "question_sha256": "bdb78540cda5450fcded3141183b76fa4137fcead79e0788780489dc5352fc84",
+    "gold": "d"
+  },
+  {
+    "sample_index": 307,
+    "question_sha256": "c91f527975cb62705aa4c75e8a06fbf34cfa34326578faa463ce6e33ac9fe5b9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 308,
+    "question_sha256": "2be995c78713427ecf2f20371e01ac6c4d40d73f1de3fba947bbaae24f71ef15",
+    "gold": "c"
+  },
+  {
+    "sample_index": 309,
+    "question_sha256": "8acba45ff577a2e34ab3134997bef14985a532300573a4436ce3e3c18b33ad12",
+    "gold": "c"
+  },
+  {
+    "sample_index": 310,
+    "question_sha256": "a30a5c753692801a1bd488d2b824ffe5fac64a7db573337fdbe4d14132944a01",
+    "gold": "b"
+  },
+  {
+    "sample_index": 311,
+    "question_sha256": "f303e22b6e9a31117fea9916028329b5ebe8a7fb2b76603dbe1fe14e181b2554",
+    "gold": "a"
+  },
+  {
+    "sample_index": 312,
+    "question_sha256": "6bf555235563d4be789bae2a8a276e21a26a9c778212facb8e361c8452da28fb",
+    "gold": "d"
+  },
+  {
+    "sample_index": 313,
+    "question_sha256": "7d5cf2f18802121a9dc948bf96daad2db13045a8cc92bcfe7cea204d04011f6f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 314,
+    "question_sha256": "0a04cd1844f10bd5a6e3e2907f45b69027df51356401edbb2efdd7dfb08a020c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 315,
+    "question_sha256": "6b7a0c51454277726be6fbd629772f8980064348ae7e160d81d1adc62c81434b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 316,
+    "question_sha256": "2d1a8c0e0dfd942f96ff89bee17af2e97711f8110115e2605e18444a4fb7dd08",
+    "gold": "c"
+  },
+  {
+    "sample_index": 317,
+    "question_sha256": "c582a13e55148b9f7c7030714611e04889fb4874a8a60eff6467324e385e6f37",
+    "gold": "b"
+  },
+  {
+    "sample_index": 318,
+    "question_sha256": "a8c42aff9c2c5db08cb5e9e47a607eec9d941a29c75136437cac476c0819e016",
+    "gold": "a"
+  },
+  {
+    "sample_index": 319,
+    "question_sha256": "2bb1083549b1ad1f556ad322b2fa51c3ecc7c7dc37d6ac44cdd6792ceb746cd2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 320,
+    "question_sha256": "7855608562742ebb402a0713aa08104087cc3a62bb2fff20af0b389470ebb67c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 321,
+    "question_sha256": "d9a8e125b1ef076c817aa9aab5a562062f039163e8bd22ac433cb6be567cf751",
+    "gold": "c"
+  },
+  {
+    "sample_index": 322,
+    "question_sha256": "02f6e85002ce54796b5424ffa00c109b56d1857d8f54b895128fe60754c08f2b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 323,
+    "question_sha256": "ec7e9d28a4ccd57b956869a0f1361420e9fab6cdff43493ba3cd7c6135282bc6",
+    "gold": "b"
+  },
+  {
+    "sample_index": 324,
+    "question_sha256": "2d08d8120aed2b00e115e132fc675129112d66576cf0a98f6e91ea5b3b836d77",
+    "gold": "a"
+  },
+  {
+    "sample_index": 325,
+    "question_sha256": "ba0246526708f154f5bc73c7e5749a495b2e47d58fc6ef86d34e5ac86fbc84d1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 326,
+    "question_sha256": "ddf7d3b27d610edbb749690c39a73da8b6f99c66c7e78d3915302263fd372ff7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 327,
+    "question_sha256": "4d52aee6f9ca33dff8ea965c044008a560251fabe9360670ca29fb9006aacd3a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 328,
+    "question_sha256": "4097e74051d0b931a84a734be040041d8f436a107002cfb9d9e7af5aa5954136",
+    "gold": "a"
+  },
+  {
+    "sample_index": 329,
+    "question_sha256": "2f815ed8c198fd98d7010cda26e2fe520639a8b2e5294cb84a1108babf9a64da",
+    "gold": "d"
+  },
+  {
+    "sample_index": 330,
+    "question_sha256": "65508a3343ae9a2e136b4673912eb55d77efcb7b794a9f42ef3705f1b00f9ee5",
+    "gold": "d"
+  },
+  {
+    "sample_index": 331,
+    "question_sha256": "4f0874f2e3ebc7eea591a437705229a1cbf3f2a410c308b05536b0b16cfda7e8",
+    "gold": "c"
+  },
+  {
+    "sample_index": 332,
+    "question_sha256": "cee00c7d8551a15150198119483a8d70a0778b0394f806035bc7adb2f70e5fef",
+    "gold": "a"
+  },
+  {
+    "sample_index": 333,
+    "question_sha256": "244f8a316880b5ff42852836237d01d01e2fc5da8dae48b0d0d17b7897b36967",
+    "gold": "b"
+  },
+  {
+    "sample_index": 334,
+    "question_sha256": "bc470f931897d01a8ff1bc3816b3c07bae5ba03d569dd530aabdee14739974ef",
+    "gold": "c"
+  },
+  {
+    "sample_index": 335,
+    "question_sha256": "27d3989605bee6b5e1463cdcc038b8cec18cc839673be3347bcf361137caac0c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 336,
+    "question_sha256": "ade322cec7ed0e0dbccb35e145ddfe26f0744735251ce84e8f904c4909734a88",
+    "gold": "a"
+  },
+  {
+    "sample_index": 337,
+    "question_sha256": "4bea3a34d897f60d4cd634fd580f27569f75478b7fa760c61cb415fca3f00a36",
+    "gold": "b"
+  },
+  {
+    "sample_index": 338,
+    "question_sha256": "3a4cf8218c2f5cf8a9c48399ee37e50b80e055b26830582132ac8acd6a081a2a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 339,
+    "question_sha256": "ec96c46a768c2f323478d3f0c5868d5580d303740a82be8506d133fc7443f830",
+    "gold": "d"
+  },
+  {
+    "sample_index": 340,
+    "question_sha256": "75eb081a359f06c1cded959d3bb8f9f49126cabfe174471773afac9a97abbf0e",
+    "gold": "c"
+  },
+  {
+    "sample_index": 341,
+    "question_sha256": "d6d518a01983bcb6e3396cb68da7f48df5fb1f4c8a3ba7750b504ce85ad15c8c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 342,
+    "question_sha256": "48b74d26632032e88f616f0381a3db806d14a15e53702e17dcbc47f965ebfffa",
+    "gold": "b"
+  },
+  {
+    "sample_index": 343,
+    "question_sha256": "0f4c9b9bd255a490a932cd611b263d6a35829370142aa7dec4ee7fdaaa6aff8a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 344,
+    "question_sha256": "0e1e5c7913cf40e1c3a28475530430e6a3b7e7484083cb55b0a16769ddf4eabf",
+    "gold": "a"
+  },
+  {
+    "sample_index": 345,
+    "question_sha256": "e39b03945836c399248976b125ab1105d7a8871ca5a564996945ef6ad21cb243",
+    "gold": "b"
+  },
+  {
+    "sample_index": 346,
+    "question_sha256": "84d2fdd2b560c8bcb77dfef4e92b65f0de613206306fee7ad3131e86b0f144b1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 347,
+    "question_sha256": "3a7b899926057ac4667b7af1165da1384cf84252421fe41e5cff005a75e17f0b",
+    "gold": "c"
+  },
+  {
+    "sample_index": 348,
+    "question_sha256": "60363c1cde0682d792a749b18f70e2aeb89c2ed656db91801d9c18375eb4d573",
+    "gold": "a"
+  },
+  {
+    "sample_index": 349,
+    "question_sha256": "7e82113b1c2701337a1c5fe04b05be636828a088b84c058c3dc39b2d6d68a797",
+    "gold": "d"
+  },
+  {
+    "sample_index": 350,
+    "question_sha256": "2273d8fa46b0badc65f531f76e1ed1e758c9272903099bf32044dcdc4659282d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 351,
+    "question_sha256": "c8c9ab00a1d46cfdc5ebd3f9f1a19d6a70541ecf34eb4d0eb8c579d25d764991",
+    "gold": "b"
+  },
+  {
+    "sample_index": 352,
+    "question_sha256": "ac377cd475c6af680633f537ae02c93193ec9c30ffac40701e8edcc5c3a21add",
+    "gold": "d"
+  },
+  {
+    "sample_index": 353,
+    "question_sha256": "d3dfed6d8e39e0da2fc954397e5b25d7d879736013cb8f81fa4ca7cd95e6bb2c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 354,
+    "question_sha256": "d7c33200f7898e2d1fc2488eabeb9f1ecd0b8efa645458801f27537469c08d9a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 355,
+    "question_sha256": "c0e8a20358d32ca6ba868f5e0b9711a10a3d294bc76ae82d94054e85d956d406",
+    "gold": "d"
+  },
+  {
+    "sample_index": 356,
+    "question_sha256": "ee86071f60afd89886503347ae722be6a78861187de7b477e365543a7ef5955f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 357,
+    "question_sha256": "a3fa9aa77bf9926c4eef7297ff823bec5e3b983295abcbe894f1522a416eaab7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 358,
+    "question_sha256": "e7f09395e146a8739d42c1fe4a85d462329904d1348b931c002e885d0a51dc1e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 359,
+    "question_sha256": "9ece62f6ce1a3586c27d0ee99f88cff4a0c2be332670c6d8bcce4498611f30ca",
+    "gold": "c"
+  },
+  {
+    "sample_index": 360,
+    "question_sha256": "47234df32e1c35683d83d5da457aa5a52c2606e435d69210ce575f23af5cb509",
+    "gold": "b"
+  },
+  {
+    "sample_index": 361,
+    "question_sha256": "b0090e3e49ba156142eceede8da80fcff214748a49e5cb9ab33d6d1bca4f5a06",
+    "gold": "a"
+  },
+  {
+    "sample_index": 362,
+    "question_sha256": "1c87736beeeaf7d0f31c129e6b57c34184202c8b87cf881e6a92a5bb4f89d9b5",
+    "gold": "c"
+  },
+  {
+    "sample_index": 363,
+    "question_sha256": "6a70aa4aaaf111c67295cb2c6b147d81e3205919fde1acbf09cc5af0689e32be",
+    "gold": "a"
+  },
+  {
+    "sample_index": 364,
+    "question_sha256": "6ac239e07e882c96d0eba999fdd3d241c370a358dde34d6108c746a895d4c945",
+    "gold": "c"
+  },
+  {
+    "sample_index": 365,
+    "question_sha256": "3d7c5071605230dfcd42df84ad992ffa662f9b8b6f73f5d1ea4d4d1f463a7113",
+    "gold": "b"
+  },
+  {
+    "sample_index": 366,
+    "question_sha256": "df591fb5fe10fe7cb88211ad2bc23eedd408ca1d5a5ec722d84d0020b71da6ac",
+    "gold": "b"
+  },
+  {
+    "sample_index": 367,
+    "question_sha256": "70f5bd080f7ac2c15e5a936b98cc3251c97dae2bde3feb8c28ab2636e4bed9c8",
+    "gold": "a"
+  },
+  {
+    "sample_index": 368,
+    "question_sha256": "50b69125da192cfcc2d4e22dc3e493dae518adbb898d65dbe607a644a16a905d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 369,
+    "question_sha256": "9d158fbe69b2cca4a90647bd67abee0d69290519ef3cb776d18f22dd6734261c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 370,
+    "question_sha256": "db2aa6460807a20419e259a2e72685d7eb7a012a571016e35a144cf87cec171d",
+    "gold": "a"
+  },
+  {
+    "sample_index": 371,
+    "question_sha256": "3f2fe14480412cf8f3bb327861970b9ece9f856230ed32e63eb5425f042ad0ae",
+    "gold": "b"
+  },
+  {
+    "sample_index": 372,
+    "question_sha256": "ee34d0949c15887c78c118328cae666f95e80e64b90e49bdb322c1b8ba40699b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 373,
+    "question_sha256": "749bd9b184c95bdea64f57eb2e25d432284960c12bce9d45993da5fe06483853",
+    "gold": "a"
+  },
+  {
+    "sample_index": 374,
+    "question_sha256": "c322d958befca5f63c07da4d606d4cf79e6b48d2a1d3c9a7829e068f9f5a1940",
+    "gold": "c"
+  },
+  {
+    "sample_index": 375,
+    "question_sha256": "16496acd32f6d593b2b60f0bfef7400105caf14c5e8dc9dc5b20ff226a22845f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 376,
+    "question_sha256": "b2de37e7e2e1fbcca3bbf23faf26121e5be9abbb06ff89c5eeaad87c64a0fde9",
+    "gold": "b"
+  },
+  {
+    "sample_index": 377,
+    "question_sha256": "c372b6dad3f81bd1902590ea311265ae0d2f8a84963fe6373ea7dda1aa630500",
+    "gold": "c"
+  },
+  {
+    "sample_index": 378,
+    "question_sha256": "139fd0820e4b73aa3ee35b4a36d47a7519d2dd94e65d9d5ea4ebc81f1e345f85",
+    "gold": "c"
+  },
+  {
+    "sample_index": 379,
+    "question_sha256": "4ae355a7ebbc65fbd44cb68745bbfbdaa8c7e3c24f46d6573b444f0552e73b0a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 380,
+    "question_sha256": "91ed92c68f0a8785cc58ee13414490a1bd7cb105cd08844fe74c9bf8bd73bdf6",
+    "gold": "a"
+  },
+  {
+    "sample_index": 381,
+    "question_sha256": "37b71d576504ba467e4236dcce2411bc87189fbdd645d1c64ab5482e45799e8b",
+    "gold": "c"
+  },
+  {
+    "sample_index": 382,
+    "question_sha256": "3dbca83c2076bb6c149ca63dd8e3d537297fea9ba34c9b0ae5138b96960e79a6",
+    "gold": "c"
+  },
+  {
+    "sample_index": 383,
+    "question_sha256": "8a1cab5551f496d714d0a24cdfbaef1dd1ba349a5b64e830678adf8bf2ee46c2",
+    "gold": "a"
+  },
+  {
+    "sample_index": 384,
+    "question_sha256": "9568ca6643691130b0febf60adb30e4786a0c57a9d79b603eb58387b3ef9b4b7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 385,
+    "question_sha256": "73f142f6046b077c13033d921783d84affe71027bf624113520d50f1988cf53e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 386,
+    "question_sha256": "d595b8a60c03f59dd000eb365b78e36e21a314e45b2f2779a7341e87a1df820e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 387,
+    "question_sha256": "cb490db441089026a9b7059cfdc2863ba9d1518276b981787dca70a480e33b25",
+    "gold": "d"
+  },
+  {
+    "sample_index": 388,
+    "question_sha256": "37d7bd49a378dc4caa62ca25803f4f3f73bca79f2bae88fa15b0394441e4b8c1",
+    "gold": "d"
+  },
+  {
+    "sample_index": 389,
+    "question_sha256": "384aea51fe6ee8a0dcd2c8b7c7cea0ae40de17b241d15d5190389599e582e7bd",
+    "gold": "a"
+  },
+  {
+    "sample_index": 390,
+    "question_sha256": "fab130db3e1c6e53d8c65f83bcec712c195fe8f6a0f2367fda6a6a9efcc5f00a",
+    "gold": "c"
+  },
+  {
+    "sample_index": 391,
+    "question_sha256": "081574e70f7fab9e7566b59e805351b1354e0ac34ba4d8cd82533bbb369f5c99",
+    "gold": "d"
+  },
+  {
+    "sample_index": 392,
+    "question_sha256": "793892c2b221a4c1418a660040a77f9102c329d5c7c8be4be24b1b108f4c4795",
+    "gold": "c"
+  },
+  {
+    "sample_index": 393,
+    "question_sha256": "dd13a83e9522a657c0e39672f092fbdd1b9b27a3fca9e154f72179ac0acbd0aa",
+    "gold": "b"
+  },
+  {
+    "sample_index": 394,
+    "question_sha256": "57b170e389ffe4487c9af3be2af8b538cbf15ffcda07c5ba3968fd7948b5d074",
+    "gold": "a"
+  },
+  {
+    "sample_index": 395,
+    "question_sha256": "a182909a6374b2601072e2e54dd8e09c9843e49d7da9b4b96e04cc6b8263397e",
+    "gold": "c"
+  },
+  {
+    "sample_index": 396,
+    "question_sha256": "89138a3d6dc0b379d3b7371a49e097f464a63c962ca3fabd6733334f2697edc9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 397,
+    "question_sha256": "72c305a21dcac6120d50f4c8b7a916511c657b943b2b0f7b7760bbb46bd2c5c4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 398,
+    "question_sha256": "bb2c42b147b948b6f69f2c8b557676cf402b17354fc83950e69bebeed13ba1c6",
+    "gold": "c"
+  },
+  {
+    "sample_index": 399,
+    "question_sha256": "347db92122241f77535aa73182d52b00e2bee74b7ae615eb606453c41d89542f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 400,
+    "question_sha256": "796b21e7dd08ab787adffca3c096db82826a191583e8b3d35cd4456aa4342349",
+    "gold": "c"
+  },
+  {
+    "sample_index": 401,
+    "question_sha256": "6c2c7ef382ad44cbf6175c399aa40fbb1f2e91f2143a12f62cbeca1f501160d7",
+    "gold": "a"
+  },
+  {
+    "sample_index": 402,
+    "question_sha256": "a3c0e76623d76afe1af38914dd00d614c97946f214008a17b088a639665c5f4c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 403,
+    "question_sha256": "d3610b60c068c25956858dc0399082f423a17df8045171fbbe0d2293b071c2de",
+    "gold": "d"
+  },
+  {
+    "sample_index": 404,
+    "question_sha256": "a2dbaa831d099cab293bc5bcffc8ebdf228372edd0959482f367194c9c25f9d1",
+    "gold": "a"
+  },
+  {
+    "sample_index": 405,
+    "question_sha256": "0c7594a7cded3c81422986e317db5e3a90a4084feaec898fcc6f5eb9a0ce151c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 406,
+    "question_sha256": "2db0e5be27bd8d1de6f24e6ece6a2801f0e7241ada7539a0707f8dda01e0531b",
+    "gold": "c"
+  },
+  {
+    "sample_index": 407,
+    "question_sha256": "5d02fcb00b4d81374b8bdd1d6bb164161c520a6eb3bdc3be9b86e6ee35d6fd9c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 408,
+    "question_sha256": "35d541382e09e7ee9871812ea6190956960e7be1684b4c0865a2030737c77e27",
+    "gold": "b"
+  },
+  {
+    "sample_index": 409,
+    "question_sha256": "9d488cefe0cbda5d185f140b22558d8ed658b8db159742a4faf2168c4f14bfdc",
+    "gold": "a"
+  },
+  {
+    "sample_index": 410,
+    "question_sha256": "3627c2f3a201cb72758d9ef795802296ad0ed260fe575086ebf47165b49a751b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 411,
+    "question_sha256": "1a3b6ec3f27e9e7e6ee9f7b23c0fc8a96e1982f1b95fc6e2b2c20e2f2a209864",
+    "gold": "d"
+  },
+  {
+    "sample_index": 412,
+    "question_sha256": "bd2a6214c581c6ebddad7308b568f50207ac17c8e85e74150d3af5f8af073ca8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 413,
+    "question_sha256": "af20cc0b7014ce297d8afa9c51b65a7623e370386f545a0b479d5653fc5e57e9",
+    "gold": "a"
+  },
+  {
+    "sample_index": 414,
+    "question_sha256": "45c286f46c4bf1843116ab48242ff940837e4b807a6d7de43860a9b3142dd235",
+    "gold": "c"
+  },
+  {
+    "sample_index": 415,
+    "question_sha256": "f6da6f6a798b05caf6ea068841c51157f0f9830f967b81bb9f5c7f1452d98b58",
+    "gold": "d"
+  },
+  {
+    "sample_index": 416,
+    "question_sha256": "6af453b016cbff21c2458fff94f6b4e5c721cfb03e7c2d581c83799cf52d1dd1",
+    "gold": "a"
+  },
+  {
+    "sample_index": 417,
+    "question_sha256": "396091dbc34e2e3d89d5401b7b716fd9d12db16885f1a926c6318908a55b61d4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 418,
+    "question_sha256": "612f4cf3ce29b92950bff854ccb208a556cd9c10651924d00bca8626d8e66493",
+    "gold": "d"
+  },
+  {
+    "sample_index": 419,
+    "question_sha256": "e2eb7799dc0c3e8cd139fa7ff6798ea81ce3d9ac9a453a700a3740a49c8a057f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 420,
+    "question_sha256": "69c2712375363946c118f69683319340df2fca5cf23cc7ff9f37ab45b3825d66",
+    "gold": "a"
+  },
+  {
+    "sample_index": 421,
+    "question_sha256": "15076e07509c7fab80ac3acae1b65a232fd941974d93f696ad04d99645c70178",
+    "gold": "c"
+  },
+  {
+    "sample_index": 422,
+    "question_sha256": "a8356d3407e835dd9676a7751382e993f61ebff94f5094d42e44cbb426b37740",
+    "gold": "b"
+  },
+  {
+    "sample_index": 423,
+    "question_sha256": "ab5489786b11658a733da545162f913e0e39198c90f6372203f3316887a12e40",
+    "gold": "b"
+  },
+  {
+    "sample_index": 424,
+    "question_sha256": "f623cad4088723d39c54c3eca2f18f1dce98434c06dde9ec74303f18473a5015",
+    "gold": "b"
+  },
+  {
+    "sample_index": 425,
+    "question_sha256": "15ed758c1b311907d921a7448171e88a30daba0e1445fa7d9bb13122d33ff0c5",
+    "gold": "d"
+  },
+  {
+    "sample_index": 426,
+    "question_sha256": "dfba5fb07367ad1d8e188e9c4bfcf4c0c7843c7f638a639313011dbf31b606ec",
+    "gold": "c"
+  },
+  {
+    "sample_index": 427,
+    "question_sha256": "ed4709b9ec6775313d4ef3ad1e441aab15ec5594b400b93a0aa95ae7ddf9c945",
+    "gold": "b"
+  },
+  {
+    "sample_index": 428,
+    "question_sha256": "bc1ef0622d18a4011cc1d9b1ce9be3932570609048402a669c738a0565bd080a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 429,
+    "question_sha256": "24e3f4a543931aed6e6d3b3daeac87c41ebd11ecd4ac35cd0cedc8469dc45c41",
+    "gold": "b"
+  },
+  {
+    "sample_index": 430,
+    "question_sha256": "b452dacaeefb85d0aa14b3376a05dc13d16862150666793b0054e86548576777",
+    "gold": "a"
+  },
+  {
+    "sample_index": 431,
+    "question_sha256": "f05c74d9f14f27158ac7f92892b1ec781a1b5a28a5d8573deea39436e57e196c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 432,
+    "question_sha256": "0461cf5dbb384aebd95347e2ad75de5d662b19fd1e19d4273d0dfaedb56eea01",
+    "gold": "d"
+  },
+  {
+    "sample_index": 433,
+    "question_sha256": "fa6d0f63ace68d6aeaf9930a2c9a95668b953bc01629508eb7478c32c8bf07d1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 434,
+    "question_sha256": "179b99e994f6d172835e3457762b340ee0afdf28802b3792223b5781f0348d3e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 435,
+    "question_sha256": "12fa418c8774e11fbcec0a8bf03b3be477a5ce34e9a6bf0afb7f8d115d0f8d3f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 436,
+    "question_sha256": "860f2209bfdd9261c1e6bfdf859871137985e0ca8d64b4b08d3e142b7b67c908",
+    "gold": "d"
+  },
+  {
+    "sample_index": 437,
+    "question_sha256": "2bbe5406288718feafe127764a785145f40f9a0e423094bab22deec8f87394de",
+    "gold": "c"
+  },
+  {
+    "sample_index": 438,
+    "question_sha256": "5812175e296cb2ecc3d99ee0e4baaac140ebd8d4ff86b73695be789fbfe6ab18",
+    "gold": "a"
+  },
+  {
+    "sample_index": 439,
+    "question_sha256": "107975174c1ab10270429f6ba32817b0e01249320cbc192d93575190e3ff69fb",
+    "gold": "c"
+  },
+  {
+    "sample_index": 440,
+    "question_sha256": "728fa1d6cd54f27eed6038d7980d385f01c77dad902693086e99450b894b446c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 441,
+    "question_sha256": "3bd121d15619b6e92f7b456a23fac407bea8d90ee6732d721b350796daeff500",
+    "gold": "c"
+  },
+  {
+    "sample_index": 442,
+    "question_sha256": "4aa57d82c400b0c6bbe1c712ccda81ce111baeab8f2b7c45adf3875cccd4563f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 443,
+    "question_sha256": "a43582a877658700753aaef1893925f4ed5c08e3c33e0b894e3ad692543fea58",
+    "gold": "a"
+  },
+  {
+    "sample_index": 444,
+    "question_sha256": "913c08b8258b7d942e3ea8aea4a2f3039113c02be7084a91b722ed2807d18be1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 445,
+    "question_sha256": "75575a21742ab42763b5457fe544246e61aee37ecb5d919b88efcabefef9099f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 446,
+    "question_sha256": "3b28c621bcfeda944d226a519adc27a78fe4aee8436fe7171631dda9e794eacb",
+    "gold": "c"
+  },
+  {
+    "sample_index": 447,
+    "question_sha256": "a0210074cff4d1cd84365f1423e29ced0a03c9908513e41c9513c5460b3ec98a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 448,
+    "question_sha256": "b8dd71c1cae91c3ae74055b5ccf68f1362bc988c16afcaeb7f4d633101d6320c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 449,
+    "question_sha256": "a57e1893cb0de26ceb11acaa03a2f6799cbd011a4897af2b8e9267ebb5d4525f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 450,
+    "question_sha256": "03159cee96cb9a1759edb0f59396f0900f75f20fe799f0ca884e14658ce891f7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 451,
+    "question_sha256": "349251c21f252cbfe2c3c13d399740a3c8e263faa801d86647d4fb75c4a0cc93",
+    "gold": "b"
+  },
+  {
+    "sample_index": 452,
+    "question_sha256": "d7b1982efe48a5b86313d2d943004194e1c2d08241f51df8df6e626a3d70f6db",
+    "gold": "d"
+  },
+  {
+    "sample_index": 453,
+    "question_sha256": "78f21927be2e01d3dc013b0af50c720436e9d4509f1b633c5d7f75308ce1320f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 454,
+    "question_sha256": "c18475031c89bb39164215b05c579f44896e5b4c5a8ee6ac824814043156f634",
+    "gold": "a"
+  },
+  {
+    "sample_index": 455,
+    "question_sha256": "80f514c42a32916bd08f6a81689c134a725513c573342ebb584a77182f413d87",
+    "gold": "b"
+  },
+  {
+    "sample_index": 456,
+    "question_sha256": "1cb9276e98d9a75d31ae977b1869c6ef66a3e1a0fa8eb2a75f735a26a7cb5d56",
+    "gold": "d"
+  },
+  {
+    "sample_index": 457,
+    "question_sha256": "abadd79a8c05486bfafd13174ec38d9be790d786541cb46def49ba38860c7d9c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 458,
+    "question_sha256": "860ae10d5b44f4f89eb97cc9420781214402cb2c17a73196898fcf877275c92c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 459,
+    "question_sha256": "1fea8fd450904b79228f8148cf4d843ddbba32691dd293555bcd2ebaf4d7043b",
+    "gold": "d"
+  },
+  {
+    "sample_index": 460,
+    "question_sha256": "2eb5ec252110d5a7450a92d0fd71bffe057d76459c4c92be1e4b9cf9dbb4d473",
+    "gold": "a"
+  },
+  {
+    "sample_index": 461,
+    "question_sha256": "b1ef332352c005c9bb960b5761a5594972af891df13eea77007567b9e79a4644",
+    "gold": "b"
+  },
+  {
+    "sample_index": 462,
+    "question_sha256": "1514878cb5a2760002421f24c4a4ff1eb7629a91835e14e1742844f0f9d271b8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 463,
+    "question_sha256": "7b3a9e94fa9c30f8088c456ba06f051a718ef526136af97411c9da4d198b03e7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 464,
+    "question_sha256": "79b6009c432844662effa3e3213c0d69ececc1cc0831f8435a2672af12b41dc2",
+    "gold": "d"
+  },
+  {
+    "sample_index": 465,
+    "question_sha256": "4ae5257d7809915beabea56d229f0e9875ef76a35b21e5f8031550c6fb7e9351",
+    "gold": "a"
+  },
+  {
+    "sample_index": 466,
+    "question_sha256": "408a677e480f6ada1f8a533b218265958cc23741c3c584b7362f62682cd2dff8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 467,
+    "question_sha256": "b55183bf4de08f849f2092ce129292b333a09c341dd59cd14dbce5dea345b9e7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 468,
+    "question_sha256": "18b6ecd29c5075fa8240724a8b60417da4c129f25e2d34de92c8db62712b843e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 469,
+    "question_sha256": "d1c41cce55b709667daf2db1e00332dc87212c806ae9f703e10289b4350a9680",
+    "gold": "c"
+  },
+  {
+    "sample_index": 470,
+    "question_sha256": "32edc27687562e504316a811a6ca59e89545d8362f78aa663aec57a84fcdd1c0",
+    "gold": "d"
+  },
+  {
+    "sample_index": 471,
+    "question_sha256": "e3f7c3d2786761c731250c135b9e340806a33bb5bfe389d30644b5000f7e6c3e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 472,
+    "question_sha256": "e7894d30ecdac82852448384708c1de97b5b5425ecc20f8eca14b7d6a537b5cb",
+    "gold": "c"
+  },
+  {
+    "sample_index": 473,
+    "question_sha256": "8fed689b55ed5f879cc0da159f4114dd1b17938966fb8fe79a58f326aca5fa84",
+    "gold": "b"
+  },
+  {
+    "sample_index": 474,
+    "question_sha256": "26ad5b2720c0705584ccc164d2a5f4045a4bc6500600627e209ffb90467c6b14",
+    "gold": "a"
+  },
+  {
+    "sample_index": 475,
+    "question_sha256": "51ef8d5253a5c7bb988429523ad98582c338875b0375b71009d05dab491d7705",
+    "gold": "b"
+  },
+  {
+    "sample_index": 476,
+    "question_sha256": "4714d8a96983ea88001198974b25a88df687e3fc57a7a8a122cf98ee60dcd10d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 477,
+    "question_sha256": "027a23e7be2874f0a43854eaa30272789aedb3c3b4792f7576000c62783088b3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 478,
+    "question_sha256": "c702251879196cf386aada7ba831e79473b38f5ef248c5fbcc572befb9552c1e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 479,
+    "question_sha256": "0dbd39edeca89fd4f1c96fe0f206c90c786aa36bdc122ac2e67ef25aa93d3198",
+    "gold": "c"
+  },
+  {
+    "sample_index": 480,
+    "question_sha256": "cd85366857ac962f774dd9adaa3cabe22a7bd6e74a0033fae0ccba679fa4f41a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 481,
+    "question_sha256": "5f23feedde8d60751197742a6b13954989ec1f1f53020b11a9d161c77ae415a9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 482,
+    "question_sha256": "1aee6160eaa938eb4d6317bcef9fb4292e6842927a8d80c8d142210b95c72217",
+    "gold": "b"
+  },
+  {
+    "sample_index": 483,
+    "question_sha256": "fac65043a98492bcf8375a49f3d43e4ec7d827cb0144b22db42f0995a1021d28",
+    "gold": "b"
+  },
+  {
+    "sample_index": 484,
+    "question_sha256": "ab3cf0a90b3ce86c4a290a86adcb3ae437c3e07eb91f68b5019f6b2d5db3c02a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 485,
+    "question_sha256": "a73ba95d47a92d923225530e7c7f82142ab1576f266a8d170c6abebde167254a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 486,
+    "question_sha256": "21680711009049814f08cdcb47bcb3e72c74db48f1f098cb7af19631c4c41248",
+    "gold": "c"
+  },
+  {
+    "sample_index": 487,
+    "question_sha256": "09beb94143ac502494e424ae36e6f35e69120e6cd5456634bf1b2d94ef34c8df",
+    "gold": "d"
+  },
+  {
+    "sample_index": 488,
+    "question_sha256": "8378eef374c68f8b422e36250ac7d637a65e29a919c90a4b5aedd8fb68c0c27e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 489,
+    "question_sha256": "3259b9aaa748079caec0a56ecb417c60bd5c84e953c0f3f7d7346e15e082e3bd",
+    "gold": "d"
+  },
+  {
+    "sample_index": 490,
+    "question_sha256": "85ba95de346a234f2398f70b2e7abf72205b08b8c5c2d4e346ff43aa6b844a23",
+    "gold": "b"
+  },
+  {
+    "sample_index": 491,
+    "question_sha256": "f5f8b4c4b0126d3ac210e308b41d05de64db9164e1e9ddae29fa1286b227c626",
+    "gold": "d"
+  },
+  {
+    "sample_index": 492,
+    "question_sha256": "d1e5696e2cc75f1ddfca686e07694fac6045f20a54a26367b3a9f6311a1e7f54",
+    "gold": "a"
+  },
+  {
+    "sample_index": 493,
+    "question_sha256": "104815becd493c8a07630099aeaa1b9f47347358923ba8f2520d4391ff7aa12e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 494,
+    "question_sha256": "2f314772aba07db2bb2da1c23541a1bc778969a9165f5a8b66abdce850afbac1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 495,
+    "question_sha256": "169aaa5bd70df637e13e274a953f887dccb0c2fe8a1df652e386ee9a10c0c73b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 496,
+    "question_sha256": "10da8dfc1a777b67263720377b3f6934efd1dae5fe086ac773b5c88caccdfeb7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 497,
+    "question_sha256": "dd02e809cc46a91120c937add8d8ae4fabcd94ab77cdd75dd7c7d6cccbf5e30f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 498,
+    "question_sha256": "a398e7b6a9e1970b52d0343ffeaebf76456758ebab7624ed8760228aa300be3e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 499,
+    "question_sha256": "1ed0e1fa26cde0b4d22a1d5c34fe287a05fa4b2ac274484c50d13a0e89126638",
+    "gold": "a"
+  },
+  {
+    "sample_index": 500,
+    "question_sha256": "c8b8062b422acc96a42dcdb1c19623bd898c6ecc3df76ed5b18b84c477c4d126",
+    "gold": "c"
+  },
+  {
+    "sample_index": 501,
+    "question_sha256": "f761aef88d82882442eecbba59190009aecd958a23fdad362825a99e63e27818",
+    "gold": "a"
+  },
+  {
+    "sample_index": 502,
+    "question_sha256": "76836d5127493f825c41bf29d4b9021758e0af09f4bf56dfa0c4a7693706dfe4",
+    "gold": "c"
+  },
+  {
+    "sample_index": 503,
+    "question_sha256": "6471b78173c22329055e97753f0a1dac132214f62753d2891fd0a1390872e75c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 504,
+    "question_sha256": "ae16e0914faeb09d37381cf0cd4f8836efdf6aae9ca9e1005fe4bac5c231dd12",
+    "gold": "b"
+  },
+  {
+    "sample_index": 505,
+    "question_sha256": "1c8586094146084afd8cf1d1a2ca07145444f2a5d1035fdeaf947c190e6c41a2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 506,
+    "question_sha256": "08f7549ed8467db01b102f758c6dcbf23cd02000e87a6a532e0ba8aeec306cc6",
+    "gold": "b"
+  },
+  {
+    "sample_index": 507,
+    "question_sha256": "d7ba381c09d85394f7b7310fc2735554cd0f984f658c5c9cbc356856162447d5",
+    "gold": "b"
+  },
+  {
+    "sample_index": 508,
+    "question_sha256": "4a0d664360a6c2032d665a6242f412d34c8daee7faa88f935689d0428501017a",
+    "gold": "c"
+  },
+  {
+    "sample_index": 509,
+    "question_sha256": "772d1a328eb6e3d20c16c8b0f3f3ce856ebf445fa4ad1edd6828d500ddc26425",
+    "gold": "a"
+  },
+  {
+    "sample_index": 510,
+    "question_sha256": "19bd479d1cacddca92fa68087d4852fd292788cd49f0a50812f6fde2b5d6d8f1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 511,
+    "question_sha256": "11e18fd5f9fc66b858032c652b174f9a8f64407ba54817e7fa255704d7a745e7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 512,
+    "question_sha256": "8d60490beb08f3495ebe26f0d096d17a097381e99e7207afe660adda82fcdbf5",
+    "gold": "a"
+  },
+  {
+    "sample_index": 513,
+    "question_sha256": "8c54d1028f33100b65a09c303837e5b39a426a19816a309416da6ae417953c84",
+    "gold": "d"
+  },
+  {
+    "sample_index": 514,
+    "question_sha256": "26970921d9134c3f6335180be06a70e154f48a593a0ace30bfce72e6da2580d6",
+    "gold": "c"
+  },
+  {
+    "sample_index": 515,
+    "question_sha256": "51cdc88045eb1d45c7233f45069e29eaae3f3daf50ef3716870bcd4e7809f819",
+    "gold": "a"
+  },
+  {
+    "sample_index": 516,
+    "question_sha256": "7556ab79ab83c764570b2e24c0fed5266d3887bf548932445a89e59db551b68a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 517,
+    "question_sha256": "bb3af04204428ab538d62824a4b67ce7538ee8c673b01626132f31f479a0fd2c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 518,
+    "question_sha256": "1ff04bc88007ec28e5a2c8952526b0761829e1a8587a96b325d92ca25eaa102d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 519,
+    "question_sha256": "79cdc7beb70e4b87f1ef1e50ad4a22ab5a6367b8d74f81d11a16e0c7f4bee52e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 520,
+    "question_sha256": "1bea3cd4c55d9787bd007c19265108e19a7d8203f083b748e985413b417df19c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 521,
+    "question_sha256": "3f073abf7a86093eac68571477d414f00d611f7f7cad82b53a17a1695bcf87c1",
+    "gold": "d"
+  },
+  {
+    "sample_index": 522,
+    "question_sha256": "6b8e322939bb7ba6327e6c6aa5e79da887fe0a3f010c1c578181cd23bd5e6e23",
+    "gold": "c"
+  },
+  {
+    "sample_index": 523,
+    "question_sha256": "f9b052bdfd92cb33f3b59b9b4dc555d33a60e160270db56e4b5c9761509ac65c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 524,
+    "question_sha256": "dc78349f835d0cdc74f37faab9c437aff2aee785493429d7dc10a7bc867fe7f1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 525,
+    "question_sha256": "fef75ca324cef7fb2ae83ba8e67331265f098fcfbc27e9fc5d8db18d66eddae5",
+    "gold": "b"
+  },
+  {
+    "sample_index": 526,
+    "question_sha256": "3e852d03d5d6bda72eda9662a9adb17e6e47cdac288dab661eb48e1d0363367f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 527,
+    "question_sha256": "b41f4177b5c3d6f40b7addc6e0ad91cdf56abd42fc330a2e911badce3decaad0",
+    "gold": "d"
+  },
+  {
+    "sample_index": 528,
+    "question_sha256": "2ae43c4c10a5360729e42d76640a0b91ea6ec349caf0e6c60de0a5fe6d98f3fb",
+    "gold": "d"
+  },
+  {
+    "sample_index": 529,
+    "question_sha256": "6d8f7adb25b2116ca1679aaf03e658cff447294d63e90d8621abc8a02d1c6d62",
+    "gold": "b"
+  },
+  {
+    "sample_index": 530,
+    "question_sha256": "af865077d067598ffbbadd1ef67ead58f696b36ebc804b3364d43405d6a17983",
+    "gold": "d"
+  },
+  {
+    "sample_index": 531,
+    "question_sha256": "ecd702b8cf0454d7ad2804ec75d5357cca7f30cc0bca8d2a816d7025e80dc973",
+    "gold": "c"
+  },
+  {
+    "sample_index": 532,
+    "question_sha256": "8672494f5238ae02191155c614891dcb843905f4277e0a131c3bc67012ac6d67",
+    "gold": "c"
+  },
+  {
+    "sample_index": 533,
+    "question_sha256": "3175fe6bb42dec2b0f736c2bdaced91cad5271286167d993596afa7ec0e865be",
+    "gold": "c"
+  },
+  {
+    "sample_index": 534,
+    "question_sha256": "11913281349714c93b208242491b7f81cfd4419b96b2f3088078fa18dced6617",
+    "gold": "d"
+  },
+  {
+    "sample_index": 535,
+    "question_sha256": "0254326224628f2a6e092110bcb274219f203cefd0506c0500703b43ec40bf34",
+    "gold": "a"
+  },
+  {
+    "sample_index": 536,
+    "question_sha256": "68cf5faf1c63d641677a4e8cf0de5f93e96c12dbc03fc721efad354dafd533f8",
+    "gold": "c"
+  },
+  {
+    "sample_index": 537,
+    "question_sha256": "85c21d20ff5cf362f7b0b28c56c747317c3a061fe3431a828ec3721eeff24056",
+    "gold": "a"
+  },
+  {
+    "sample_index": 538,
+    "question_sha256": "2123ba96775a0475f1c4b189b1e80b8e3d06692093c6e6724f6652c9d9a5b20c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 539,
+    "question_sha256": "904b30f6cf3db14f5c2b2701cbfc5944843292d3b7548026c97f05bd6a8b7369",
+    "gold": "d"
+  },
+  {
+    "sample_index": 540,
+    "question_sha256": "b0b94bcbe85c726100c9098519dd4fe24f00f4c9fd3f2493ebe62bf4e0902b53",
+    "gold": "c"
+  },
+  {
+    "sample_index": 541,
+    "question_sha256": "2539afdf2fe731fd80a34afdef1cdabec636bb7e2b083aec88d73aa8b9c51a1b",
+    "gold": "c"
+  },
+  {
+    "sample_index": 542,
+    "question_sha256": "a8f105993625a73db95464b0ffefc8c20387f597243fe25ee0d37b1b3130c9f6",
+    "gold": "c"
+  },
+  {
+    "sample_index": 543,
+    "question_sha256": "5f1ed9aeb2821ead5cd7c10b420e4af538cffc720ffe6821b67da93dde83486c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 544,
+    "question_sha256": "253ddec6a2fca86f447a5dea63b5dde25faa2c989afb92441c62c7747adf4021",
+    "gold": "c"
+  },
+  {
+    "sample_index": 545,
+    "question_sha256": "9e09eeff712a09f3c9961439ed99723eb7d439310980b40249fbd632f00f622c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 546,
+    "question_sha256": "d01a3c2393da82327b6168192dd119c703fe03799afab695bd1e2a2d56b91fc5",
+    "gold": "a"
+  },
+  {
+    "sample_index": 547,
+    "question_sha256": "39b405adc307ee35ab32d7639be9e9c70161d4f2f777f8c2f4b22aab7107dbaa",
+    "gold": "c"
+  },
+  {
+    "sample_index": 548,
+    "question_sha256": "55497c40158265e205eb0205fafae10a8e1c1f179f7f8d78d8b6b51964c7779b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 549,
+    "question_sha256": "1c862df32437d6501680a6d01289cc61decd489ab59287e4f0cd789448e511c8",
+    "gold": "c"
+  },
+  {
+    "sample_index": 550,
+    "question_sha256": "742d867943e7648bb5e2e5f654322567c496db61b547e225ea2da1ea61b1548d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 551,
+    "question_sha256": "c789ee8e77dd1ab359556f42a82d2ee7464f29268132477b073a8958186f8a5e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 552,
+    "question_sha256": "0a07b0be244e44f219831f9386aadccdc8f999ba3fbe81f38da608763dd166ab",
+    "gold": "c"
+  },
+  {
+    "sample_index": 553,
+    "question_sha256": "f4814fc0005943dacd2168935b15c47623e90fc0ead5df9f2eb214c09bfd0efe",
+    "gold": "d"
+  },
+  {
+    "sample_index": 554,
+    "question_sha256": "72792a633cfccbe5e6bd77f113d1f60fbf9e824a8479c07c3e30d076ef6f5481",
+    "gold": "d"
+  },
+  {
+    "sample_index": 555,
+    "question_sha256": "7e970694e223b48c2e367ee9eddf81f8c738e5c429294f13cfdbdd4b0f015ab2",
+    "gold": "d"
+  },
+  {
+    "sample_index": 556,
+    "question_sha256": "957822e5b05cde7c091c2209d4608e3c0d2c285a872d37e9c45b72fbb9c8ec08",
+    "gold": "d"
+  },
+  {
+    "sample_index": 557,
+    "question_sha256": "9d1e493aff871c38ef385b9015f3223b2369ccb70d0f961700dc7074479d4222",
+    "gold": "b"
+  },
+  {
+    "sample_index": 558,
+    "question_sha256": "6fd0a6538afdd801bcde389af6a7234e9a293c9bfef72b371335e9040ca56687",
+    "gold": "d"
+  },
+  {
+    "sample_index": 559,
+    "question_sha256": "ce388191842e14efc2b733fe7389dc398ae84aad9bc76a017f4622678cdd35ba",
+    "gold": "c"
+  },
+  {
+    "sample_index": 560,
+    "question_sha256": "0c5f28f87220500dc4a1fa6c6c26a0a2fa6cc8be4e33f36a2be630553ba5bf34",
+    "gold": "c"
+  },
+  {
+    "sample_index": 561,
+    "question_sha256": "6e2d2a3439cbf1b85c1f9cab780217ef4d3c1c58abb7ba0813f53b195e27b828",
+    "gold": "a"
+  },
+  {
+    "sample_index": 562,
+    "question_sha256": "3e43a496377459e34f49dd78ad454bcb35cf2e093ab54e0abb7097b6afe38cca",
+    "gold": "b"
+  },
+  {
+    "sample_index": 563,
+    "question_sha256": "b570a599cdb3acabca5dd0503defe77f2a61d0ef746d831e8478e19e63278b18",
+    "gold": "a"
+  },
+  {
+    "sample_index": 564,
+    "question_sha256": "278c094c8b913e60809d361a4f4ac7806ab053caf85f0a86c9430fd9d7341ae0",
+    "gold": "b"
+  },
+  {
+    "sample_index": 565,
+    "question_sha256": "3c787cecabc839d0c54fd586c8ebd005d7f4b87bd11df0974239409d84c7847f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 566,
+    "question_sha256": "519ec7f5298730141c6be7e0b8f690b34418135646ba5676242b055f2b470ccf",
+    "gold": "a"
+  },
+  {
+    "sample_index": 567,
+    "question_sha256": "d07a8fe287c2e316b7ee7e196e4e56954f7412f9d9a48e249fa56d0b579ed917",
+    "gold": "c"
+  },
+  {
+    "sample_index": 568,
+    "question_sha256": "21377fae5daf49d04b6ff0d44a7e7c635a95ada15269fe98ef56f8543bcf4401",
+    "gold": "d"
+  },
+  {
+    "sample_index": 569,
+    "question_sha256": "6c1e25b0061a3cc8fad41cf341957ce028f08ac812637e28a131d1b88511716e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 570,
+    "question_sha256": "8d4e8389ae05b249d9613eb4be9438e5a142435f228b98338e22017c2cd66f3b",
+    "gold": "d"
+  },
+  {
+    "sample_index": 571,
+    "question_sha256": "4391134f982e2aebdca63f66786dfbfa7a7b42fdd8b849c105b3be2ba10ebc62",
+    "gold": "a"
+  },
+  {
+    "sample_index": 572,
+    "question_sha256": "58e222eac45aa37e8c2c6552f60b4b201368abee9a384178c7d4e6517d5e7628",
+    "gold": "b"
+  },
+  {
+    "sample_index": 573,
+    "question_sha256": "e8ff9bffa9c64d1d7b0da57fc198075314217330adb096c810ef01b65a964406",
+    "gold": "b"
+  },
+  {
+    "sample_index": 574,
+    "question_sha256": "de7f475a25fe9be7813011de5db626688ee686aa3664a5afc1a0c89642b3c125",
+    "gold": "b"
+  },
+  {
+    "sample_index": 575,
+    "question_sha256": "b3eb72a5f48d30c920fd7b0f1dcefa7acb35048c48f667dc02d6eb1342c9c3b3",
+    "gold": "c"
+  },
+  {
+    "sample_index": 576,
+    "question_sha256": "1a60c7e1ab360a95e7b3d43fc90b7d6b6f3fb73700e3ad01b3922680b77a2e48",
+    "gold": "a"
+  },
+  {
+    "sample_index": 577,
+    "question_sha256": "5a2ef05d579d78469d1b25f31c7bc0f54c00194ebedd69f20c33210936461494",
+    "gold": "c"
+  },
+  {
+    "sample_index": 578,
+    "question_sha256": "d3ae217d5c76b1d3050a59408565986cc34d6d7047d319978a79a47170098b30",
+    "gold": "d"
+  },
+  {
+    "sample_index": 579,
+    "question_sha256": "5c4f07f4ebf0d172e1ed52c644a7c71b21027136046cb4b8d3db22d24dc7bca3",
+    "gold": "c"
+  },
+  {
+    "sample_index": 580,
+    "question_sha256": "c67bee6dfaf8385327c27cf74b6b49df9215ead5351006f649eecc9181ec1ec7",
+    "gold": "a"
+  },
+  {
+    "sample_index": 581,
+    "question_sha256": "b7e8e8256171ae7400e31a62b46c4aa2ba0840f11e6059d58dc28ed631ba23fe",
+    "gold": "a"
+  },
+  {
+    "sample_index": 582,
+    "question_sha256": "8be62db0f753914577084c3a5a44e9719a53c63f2e42b6abfcf73ca35d71d54a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 583,
+    "question_sha256": "72bed61888e85a31b479286399e9485274aa2ddfeef5df779be5f95608a0e0da",
+    "gold": "b"
+  },
+  {
+    "sample_index": 584,
+    "question_sha256": "24a6585d8e3e57f0bdf81c46b864d6dbc43447973a7d0badaa413c50934bf1e0",
+    "gold": "a"
+  },
+  {
+    "sample_index": 585,
+    "question_sha256": "1f62ca5b3fbb3ca3c049f6dab2511f7e7fbecedbe6612a2bcdd2551d1a980320",
+    "gold": "d"
+  },
+  {
+    "sample_index": 586,
+    "question_sha256": "5e4e46bc881018e1aea61a72b634985b7e0108026a43b0d6fe8850169b6242c2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 587,
+    "question_sha256": "68f9e1b507fdf0bbcd98dbbb11c30fc840ab2c596b977ea12812f5c99b97eff1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 588,
+    "question_sha256": "8e7954ced7e283a2125831d373cd534563d0d17883c63dd7c476412d265ed533",
+    "gold": "c"
+  },
+  {
+    "sample_index": 589,
+    "question_sha256": "3c856633cb90436e228b9517e2de4ec5cc412d33d1a9c3e6d25247f42e8e269f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 590,
+    "question_sha256": "9a9963d80890f2670269cc423ddb701db9e51c3590d82acf5f6047a06c15200e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 591,
+    "question_sha256": "b303c1f4adb740609c783fefc0d67a52c03f7dc0565973d3f828e2def2088bbb",
+    "gold": "d"
+  },
+  {
+    "sample_index": 592,
+    "question_sha256": "7ec2752a8398941bc305d835415bb5e7bfd97419f9bb654d988b40fd1fbb8493",
+    "gold": "c"
+  },
+  {
+    "sample_index": 593,
+    "question_sha256": "49057d9458cbfb378ec49f3a1bac94163fc416bd143bf96c9de55c220c7f671d",
+    "gold": "a"
+  },
+  {
+    "sample_index": 594,
+    "question_sha256": "f9ff9b2461e21ebd4b736aee1cf5aa5ed69c0d34da9baa324b0532ab965f4679",
+    "gold": "d"
+  },
+  {
+    "sample_index": 595,
+    "question_sha256": "144b18c48b7c0b0b90a9fcea0971b57ec283a17fa3bb8bf7e71e58fbe392f76d",
+    "gold": "a"
+  },
+  {
+    "sample_index": 596,
+    "question_sha256": "fcf041bb3bae9957a916f153ce834ba1ec25e8af5aa93bc100ae016ff9db30cc",
+    "gold": "d"
+  },
+  {
+    "sample_index": 597,
+    "question_sha256": "6e4ee2b63cea0de0cb8c3ed6bf636e74dcc1faf7ac8d101f93c9a233ffbf0645",
+    "gold": "a"
+  },
+  {
+    "sample_index": 598,
+    "question_sha256": "12588ce8192d231cb5b2c30858fc74244de04a1bc44478128eb49b4c593beab8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 599,
+    "question_sha256": "247ce9ba612e404e38e537d0c35fe79ceaec0bc9ea5a3322667c10245ba39ac2",
+    "gold": "d"
+  },
+  {
+    "sample_index": 600,
+    "question_sha256": "835753628800c557e31e294274b1c970b742ec3ed7b2f7120c0131e3ca3fc966",
+    "gold": "b"
+  },
+  {
+    "sample_index": 601,
+    "question_sha256": "1b1b49d3b9edd52b028dd9a8d14df27d5c97c82e2854150814debfe75f4afdfc",
+    "gold": "d"
+  },
+  {
+    "sample_index": 602,
+    "question_sha256": "136dbcc2b5921b43ad7401970102c7c8a5e3048d820fa988f58dd7b6ce8b8408",
+    "gold": "a"
+  },
+  {
+    "sample_index": 603,
+    "question_sha256": "f2d21e89f4926260cf8950125888e08f0d4b518f22c670eac633f95bdb98bd69",
+    "gold": "d"
+  },
+  {
+    "sample_index": 604,
+    "question_sha256": "dccc0b5ab991ec4de112d4bfdde6d89b2d73777970b9891b3b4db98f619e73f7",
+    "gold": "d"
+  },
+  {
+    "sample_index": 605,
+    "question_sha256": "9e0cb40319061119d0cc1a8e45c954310bf9a57f3f05cd7df19012c59b4a7b2a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 606,
+    "question_sha256": "a435816e85205b0e13a31aec4b230ab036f412641dc1fef517b2b98449c72e20",
+    "gold": "b"
+  },
+  {
+    "sample_index": 607,
+    "question_sha256": "4f0f396473d504565fcae2a7982684e06b92125e55a1de97e00e061d62083037",
+    "gold": "b"
+  },
+  {
+    "sample_index": 608,
+    "question_sha256": "3c378820bfa7c18c32f2918ff75df33cf1cdb82d65db6576d8a7fa237a0d4ca6",
+    "gold": "d"
+  },
+  {
+    "sample_index": 609,
+    "question_sha256": "8421d3ccc16a66c556e31b14a91ca9e7e4435506b135f881cab76fe08c41820f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 610,
+    "question_sha256": "4a7ee5f1c4d3f191ef6f0a2a20427530acdfc34a75df891562e8781fbf535da1",
+    "gold": "d"
+  },
+  {
+    "sample_index": 611,
+    "question_sha256": "9a646b163ba55fe4b5286f4a6db3a31eb1dc8a1714ec8ed46495681763ef24c7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 612,
+    "question_sha256": "ceaa4fc338d6d52aeb5ef7a50ecf103ea64603686c8ca31964dfc2b12b0f17af",
+    "gold": "c"
+  },
+  {
+    "sample_index": 613,
+    "question_sha256": "f4ba0bcd0c43d359ca09ee6452ca903f8bdacfca8397f36df9c53d57dabd0aa0",
+    "gold": "a"
+  },
+  {
+    "sample_index": 614,
+    "question_sha256": "679b402c8fe11799968962543ed1398a7d3856c4c419986eb1f4606e4e269141",
+    "gold": "a"
+  },
+  {
+    "sample_index": 615,
+    "question_sha256": "ad1fc6893dda120b45235d8c27f31e67a64815cdef7d74a26072dbb28ab3cb85",
+    "gold": "a"
+  },
+  {
+    "sample_index": 616,
+    "question_sha256": "d619f3bdf39a8059169d949a2778be06cdd23f0e46c7f78b110bb5671d72b4b1",
+    "gold": "a"
+  },
+  {
+    "sample_index": 617,
+    "question_sha256": "7d567216ca58f78c13d752a586cd67d4cb48ffd46ba47465941273ea821564d2",
+    "gold": "c"
+  },
+  {
+    "sample_index": 618,
+    "question_sha256": "645a23fdc42a843c4f8c37d19750a44fe618f6e6d36bcf592640efe73e1bafe1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 619,
+    "question_sha256": "5a414bd47af35819acd54543115d20578b8ad4e87ed786a4f810ea894d3f4e43",
+    "gold": "c"
+  },
+  {
+    "sample_index": 620,
+    "question_sha256": "5166eae4511f501d568f259ba2afd2ba04f8263aae9ab273152d94bdab803029",
+    "gold": "d"
+  },
+  {
+    "sample_index": 621,
+    "question_sha256": "66d66f4256b48f30040f9d1ebc80fae2c5828dafdb17b9e91a0262d1eab1df3a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 622,
+    "question_sha256": "fb76c1ed1cc5406d9ac5df35deaf021942a1376edb34edc4c4d5d182f2179239",
+    "gold": "b"
+  },
+  {
+    "sample_index": 623,
+    "question_sha256": "0ff61eb4679f9cdc30a8b9c3f1dbcbd0f401a160a569ebe4a7a8d83106b209a4",
+    "gold": "c"
+  },
+  {
+    "sample_index": 624,
+    "question_sha256": "ad0e788d2aac93649ed67f543f9b1a70aaa7d28530659017e6f1f6aa38aaf126",
+    "gold": "b"
+  },
+  {
+    "sample_index": 625,
+    "question_sha256": "10604d39484a68e8f9a73732816198c643aaefa7a90c351ba230ca3a88125a38",
+    "gold": "b"
+  },
+  {
+    "sample_index": 626,
+    "question_sha256": "62c52152dd6de4c4405d29dc49707c84d40c8c6e1a15436706b488f30c4eb43f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 627,
+    "question_sha256": "fba251289f6e6bc9d9984f98a9706b103aa1ba161da9845bae152afa7eeccca3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 628,
+    "question_sha256": "abea6db3986361c90a1a62dcdaab5c1507e66ed0fc64cdc18283118655bb47dd",
+    "gold": "c"
+  },
+  {
+    "sample_index": 629,
+    "question_sha256": "8c9d1800f207bcef9eb373e994ace98b57ffeef5003805858c5ee4f5767baacd",
+    "gold": "b"
+  },
+  {
+    "sample_index": 630,
+    "question_sha256": "743b23b3367a79543314dc8e090c46dc56618582c408be234b82191fe7f37e25",
+    "gold": "b"
+  },
+  {
+    "sample_index": 631,
+    "question_sha256": "9e930f10dbc3307248bb3f60d9d7cf2620212b2e791b0d312d5c544f5fee0ae0",
+    "gold": "a"
+  },
+  {
+    "sample_index": 632,
+    "question_sha256": "7559162189ad775c2c34c8f7bbbdcf75150255306ed4b12e87f6b96759db2e94",
+    "gold": "d"
+  },
+  {
+    "sample_index": 633,
+    "question_sha256": "161e23f92065f4a2827406c7971da6b05cbfa86ff820f299dc182781cebfcb96",
+    "gold": "b"
+  },
+  {
+    "sample_index": 634,
+    "question_sha256": "0b297690c8acc168aa17b2ad5569ce313f1e207467bdcb6934c31325136f92b8",
+    "gold": "d"
+  },
+  {
+    "sample_index": 635,
+    "question_sha256": "6c8800b04e1b620a6fe15b7287ee2c02da815db1d822cd244f78e787846c6412",
+    "gold": "b"
+  },
+  {
+    "sample_index": 636,
+    "question_sha256": "06a3ec8e8dea07cf59fea496b63cccad6d62e07c5f2d3592787c0ea21a085beb",
+    "gold": "b"
+  },
+  {
+    "sample_index": 637,
+    "question_sha256": "18a0eedc3e86118627ebdf2a0b7ff38c662130e0e5b599d25bba8e2ff8e59ae8",
+    "gold": "d"
+  },
+  {
+    "sample_index": 638,
+    "question_sha256": "1e5f8a4beb86881d7ffab3332ff17f94334c7374cb0704434ad8cf669572e238",
+    "gold": "c"
+  },
+  {
+    "sample_index": 639,
+    "question_sha256": "1532f8c8442470fffec1ec84feb312d661e0345ac021f8014afcc28a67893276",
+    "gold": "d"
+  },
+  {
+    "sample_index": 640,
+    "question_sha256": "7bcbce2685f709b349f1de4e01885dcdb937a875fb48e4f344c783a56c6957c3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 641,
+    "question_sha256": "899d6c316e51a523e93fa731f6ea29b05987ad596023323442b85ca7a39906d0",
+    "gold": "c"
+  },
+  {
+    "sample_index": 642,
+    "question_sha256": "db3ce3789414bec9ccda1765ccd022eb56a8f6924718ad9e76485fa74b73e2a0",
+    "gold": "c"
+  },
+  {
+    "sample_index": 643,
+    "question_sha256": "fae855706c9f7546d399e04ca41d6e7aa705eea706032b06534a23bcedc697eb",
+    "gold": "b"
+  },
+  {
+    "sample_index": 644,
+    "question_sha256": "2e74d83e7304b38c4e1e279628c83f63b0f264b2de79a15cc751ec9a6e047d05",
+    "gold": "a"
+  },
+  {
+    "sample_index": 645,
+    "question_sha256": "477d8cc9eec3b24549c247723015ae924b2155d7679cdf29a3844123c727e86a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 646,
+    "question_sha256": "453bc49f4bbc771b1a616d3a2d8056d38173ecb03e71d151c41272274401d402",
+    "gold": "c"
+  },
+  {
+    "sample_index": 647,
+    "question_sha256": "aa5a83fcee5a5e1e50977aa2a38d7a5d17ebddf1fe5487a5deda63610973102f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 648,
+    "question_sha256": "cb272e3c0ebba5d5bea69a9094288c11faee6740d6f51718b41d31896c0e3de0",
+    "gold": "b"
+  },
+  {
+    "sample_index": 649,
+    "question_sha256": "c4956bf52ae8b9c7c6413067949a8c4f61d4c7bde21989aea9201c59cd370b59",
+    "gold": "a"
+  },
+  {
+    "sample_index": 650,
+    "question_sha256": "6fcd720f005f22e50853bfde8e09c7c6cb013adbefb9327cf90fe4ed08aeaf25",
+    "gold": "a"
+  },
+  {
+    "sample_index": 651,
+    "question_sha256": "c64789ecb186f34914875a91dd6ee058d56db5f4f56391a7834548262923017c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 652,
+    "question_sha256": "13331f461dbae7b7e629b226732b5d7e308d76b778b37b6c0ba99bb5428fb3f1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 653,
+    "question_sha256": "fd65610b93fc791a996075aa56414dcc88f58c0e5046aac5f70dfc0eb3389b6e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 654,
+    "question_sha256": "cd8dc7ca2eaea4995d0c881660115ad2d9f09335cd4d77ed416844e09ed16fe1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 655,
+    "question_sha256": "e6c8f92b359a2a741db5769af93add37c92cf13c1cfb76022964ea4e4820387d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 656,
+    "question_sha256": "2bf6de0cdeb0181185787730152753fdabc831d2150a9dbf09e953fa53bd744d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 657,
+    "question_sha256": "cd0b653c42e15bd6062d8c93252b048ec8e9f06dcabaa34a1f03c9c86b53e875",
+    "gold": "d"
+  },
+  {
+    "sample_index": 658,
+    "question_sha256": "ad5207d9ad41e336b9dd5435ebd0a5ab8b5f4b5c2a6f708832cb6b7dc95fb5e0",
+    "gold": "c"
+  },
+  {
+    "sample_index": 659,
+    "question_sha256": "73b366e71c91ffe2f98efc834dd39627feca2c6d4ed7486b3c7986f6a7ddc2e0",
+    "gold": "b"
+  },
+  {
+    "sample_index": 660,
+    "question_sha256": "dd5297e83d1cda176d8519bb8841b0fa808e8e887725e927a3ff37ff7d00e2da",
+    "gold": "b"
+  },
+  {
+    "sample_index": 661,
+    "question_sha256": "d232684f7f83b1a28c6ae166d6f443e5fa021ee82c76736640149c715bfb8944",
+    "gold": "c"
+  },
+  {
+    "sample_index": 662,
+    "question_sha256": "d5646f4897c049167aaeef662bdb66c0c5af2e2bce45a3db0c0fcb7cf9ac45bd",
+    "gold": "c"
+  },
+  {
+    "sample_index": 663,
+    "question_sha256": "469e8dcc5f8bf6611104a426f45033a3b68fc13e967e18630ede49a6de0f233e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 664,
+    "question_sha256": "f094806727978a4d11606df998fcd873e4a63c91fe1b26fac1a5ed883b634c61",
+    "gold": "c"
+  },
+  {
+    "sample_index": 665,
+    "question_sha256": "4de44d39b2dc014115a4f48e148ab0e5a26dcd1e34301550f6d4797eb659f1b8",
+    "gold": "d"
+  },
+  {
+    "sample_index": 666,
+    "question_sha256": "64817ae92ee05ef35bc5b03cb8217f4b011261209a0832c00f01dbca0a7dd389",
+    "gold": "a"
+  },
+  {
+    "sample_index": 667,
+    "question_sha256": "4bae3ee70506f8c23214fdf282dd327abf6fe51d2934ffab30d9cc2c2178897f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 668,
+    "question_sha256": "ab47e9c0ead7c9b12f87fc15b53e61be7de1da7d3d494872b089afdfe8bd4704",
+    "gold": "c"
+  },
+  {
+    "sample_index": 669,
+    "question_sha256": "b509f082188eb8ad72f9b5ecb305b209e6f38b93db725c71183c40d8f6fa8984",
+    "gold": "c"
+  },
+  {
+    "sample_index": 670,
+    "question_sha256": "5226408fbc8afaac879a2e41b21c0d6ea3504978812f1d09e9b7719ea9c0d3bd",
+    "gold": "c"
+  },
+  {
+    "sample_index": 671,
+    "question_sha256": "52e5b80b37417816ae2ce7fc6839844cf34726fd551219d0618bfa08c3d5d070",
+    "gold": "c"
+  },
+  {
+    "sample_index": 672,
+    "question_sha256": "4c529a973b9b32a41d96b87e078e00acca067a8fcb9c05a91917b4d7a002ff84",
+    "gold": "d"
+  },
+  {
+    "sample_index": 673,
+    "question_sha256": "86e327a1bfad7771c49ecd9ce3ea7e778c93bddc9ae513d6acde2223692247ef",
+    "gold": "c"
+  },
+  {
+    "sample_index": 674,
+    "question_sha256": "c17550b290415ad46ed6a91e91ca85c30786cd165ec50fb89843aefecd4c77d7",
+    "gold": "a"
+  },
+  {
+    "sample_index": 675,
+    "question_sha256": "f7c68dd1650f9b3ce803b81c91c03b53938ad8e2c2a17562d74a92bd6acfb2cc",
+    "gold": "c"
+  },
+  {
+    "sample_index": 676,
+    "question_sha256": "7caece07daac5417d7da091a06bb64aefbb01e258c3ba97f603b7dac53e0f41d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 677,
+    "question_sha256": "50c9994eaae32b0073f8a3ab90b092f0fc691fad5970e748ed4d95405883827f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 678,
+    "question_sha256": "251934adc8beebeca813e01c6d19b1192bbd328ca16b514b856c9b3143388d14",
+    "gold": "d"
+  },
+  {
+    "sample_index": 679,
+    "question_sha256": "51a75212c2027c7acb14d82879be0c7796800b05a9bc482b28b713789f6d24cc",
+    "gold": "c"
+  },
+  {
+    "sample_index": 680,
+    "question_sha256": "06601da89161bf3939a49ca315758662a74d1aaa76c526341899f8b9dbfb2e48",
+    "gold": "d"
+  },
+  {
+    "sample_index": 681,
+    "question_sha256": "3a04dceca61b7aaa9e442740ed59a41ebb80fe5d603d154b3ef5a91b8c314571",
+    "gold": "b"
+  },
+  {
+    "sample_index": 682,
+    "question_sha256": "9c6d24264628d6be873e658babe5a97589f6c5678547fa384694bdec099a6b39",
+    "gold": "a"
+  },
+  {
+    "sample_index": 683,
+    "question_sha256": "6b09756cee0a542cf49c0df20f82934ea55de13bc331c7a1099c659b189c08df",
+    "gold": "c"
+  },
+  {
+    "sample_index": 684,
+    "question_sha256": "34f5ee5ffd5efe72a11d5e4f4b70470ba8e9f2c322240cabb2d3dd8df031eb5a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 685,
+    "question_sha256": "b3283f5dc41d9a4bfdec651b2673b9a4244bf3bae6d7c6f1841ab98e0026d35c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 686,
+    "question_sha256": "d8c862c5bd8799cd35e314d7b511c9aa514f713c0b4818ff11face1793aa20f2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 687,
+    "question_sha256": "eb706c2e5755c6419d6aa11614efd065bd9cb0f1345f2e2890498158a4d7ae77",
+    "gold": "b"
+  },
+  {
+    "sample_index": 688,
+    "question_sha256": "d16f555ed446f58f65fad77dbd41d6e2b14f25566e355f4de23f455a0cff3315",
+    "gold": "b"
+  },
+  {
+    "sample_index": 689,
+    "question_sha256": "a6d8954d0cdcf072fcce3c469d1d59891dd68dc1af68f5e0b97eb8e68a6414a2",
+    "gold": "d"
+  },
+  {
+    "sample_index": 690,
+    "question_sha256": "3cb23cc426f4f18f4112259f4e1976f5a47dfdcd011c185c99e92b3e821fd931",
+    "gold": "d"
+  },
+  {
+    "sample_index": 691,
+    "question_sha256": "7ea8592dc6d71c59a3ce18a797f3c1471dc53328008a476425c994e3df10bc5c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 692,
+    "question_sha256": "9e026d9068c3474bff7429221d75f0d3cea2be66551ecffa843ad9a1419fce5f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 693,
+    "question_sha256": "f4f8701c63299fea609bedb6862d2d30ba97d3a7b2ed4872f9ee8dc49b50009e",
+    "gold": "c"
+  },
+  {
+    "sample_index": 694,
+    "question_sha256": "50ac20b8d01924de416e5e09f154dffe8ea03871881b1d96a728ad83b9847e39",
+    "gold": "a"
+  },
+  {
+    "sample_index": 695,
+    "question_sha256": "17cd40fb62fd7f09c974d94f2b30589d4e0ddb112ea5e75fdd955023245b7e5d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 696,
+    "question_sha256": "f46742552855066153edf1c37ebe7eba6fc4744b6e039926a85c812d6623d0fb",
+    "gold": "c"
+  },
+  {
+    "sample_index": 697,
+    "question_sha256": "e28215ec5b230ca1255ed539c6701ede5ee0087f3116ddbe468afba63f74204a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 698,
+    "question_sha256": "c591622ea3c68a3c869f66261c60c2cb4c2ccba86626e2a7f3b7ee1e760d061c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 699,
+    "question_sha256": "c809bcf155eb06c28fd76d96666a28643648916ef236b6be2f95113521453a50",
+    "gold": "c"
+  },
+  {
+    "sample_index": 700,
+    "question_sha256": "c1dc645cfe68c1ed5290f7bc00b11e47fa792b4b9a3c7ae58940b676cf4a534d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 701,
+    "question_sha256": "6a16805bd3d8b97b47150f49d53eb55689d93be36575ddd8f6e3fbcd7d1b112f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 702,
+    "question_sha256": "dbd03dce1f168aa1826dcdf68ad670bcf32c410e99d22e25bdfd30045cf259bb",
+    "gold": "c"
+  },
+  {
+    "sample_index": 703,
+    "question_sha256": "cd7e0492474f80f70f7c797832c7ec7cb6e8d50f5f8017d7fb157d67d810e2df",
+    "gold": "d"
+  },
+  {
+    "sample_index": 704,
+    "question_sha256": "d74858e15137703f3350c8d25e87450c734fcc855947e0b04155800724a00134",
+    "gold": "b"
+  },
+  {
+    "sample_index": 705,
+    "question_sha256": "888bd8b048e9ca5759eff3f12ca7ea3352932b1d6263dadd8275c0fec59db14d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 706,
+    "question_sha256": "c978ebefff1c30a77b7080acc9154cda1aa5552b853cb6ec54f1eb2a65dd23d6",
+    "gold": "a"
+  },
+  {
+    "sample_index": 707,
+    "question_sha256": "390d1b00e61b970db9580055fac8269bcc4c11a30cbb3b3d751ee8cb5a9deaa6",
+    "gold": "b"
+  },
+  {
+    "sample_index": 708,
+    "question_sha256": "6322583152cda2756e9a2d8b0a2d3ae255ad577db413b3dcf2ec2d6c7974631a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 709,
+    "question_sha256": "9567284e9263c0fe92891c0c3a3fdbce6beccca44d0c96c1528613f7c27d067f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 710,
+    "question_sha256": "7bf771cf0d5092e959742e2784c285894c605e4e9915971679b9320f98366f82",
+    "gold": "d"
+  },
+  {
+    "sample_index": 711,
+    "question_sha256": "c0936053f023a25e0bd3a1d5e471b7b39af16b97fab76e1e8111cce5c02d37b8",
+    "gold": "c"
+  },
+  {
+    "sample_index": 712,
+    "question_sha256": "c3593e5a4e243d914bfbb66ca8ccac45158ea1cd968b97443146fc797ef85488",
+    "gold": "a"
+  },
+  {
+    "sample_index": 713,
+    "question_sha256": "3b44e4d989ee28857d1245e292d5a367eac3013969f1d3a43d530af03273db0e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 714,
+    "question_sha256": "f45c19a3b0170fc297a2be0afa904edfa9a02165eeddf953f49d2304edaf6f08",
+    "gold": "c"
+  },
+  {
+    "sample_index": 715,
+    "question_sha256": "84b708deadee8f50965aaf179bda7f24ed3130cb33b89901ea1cc03d00722a35",
+    "gold": "d"
+  },
+  {
+    "sample_index": 716,
+    "question_sha256": "64b5e1818f471cceffc4a6719ec2a80e72af3832fc27cf1e5bb07ef62a96be34",
+    "gold": "b"
+  },
+  {
+    "sample_index": 717,
+    "question_sha256": "b33478ba30f1556d3ff592d6182d61c004affa328bbec2071fc29d619795792a",
+    "gold": "c"
+  },
+  {
+    "sample_index": 718,
+    "question_sha256": "306bb5bd7a6fde2204f11801a3ab7d8f93cf7f638de1c9f6499ae64dbb0ba018",
+    "gold": "a"
+  },
+  {
+    "sample_index": 719,
+    "question_sha256": "d2d07f3974df157aa91f4583ac3286a93b7863a4822b58d4eb58020c3ffc7fca",
+    "gold": "d"
+  },
+  {
+    "sample_index": 720,
+    "question_sha256": "3b5e98badc56a7835f78babb8b7724f64c86451c352933dbe708e18df9acd5e0",
+    "gold": "b"
+  },
+  {
+    "sample_index": 721,
+    "question_sha256": "57cab59d89780249ddf63f375f80fd17fb353c932b86217f74cc1010ed9e69c6",
+    "gold": "b"
+  },
+  {
+    "sample_index": 722,
+    "question_sha256": "7086193bc29d2e57a38fa1caa588de727c9859d20557b657bc91eed184774091",
+    "gold": "d"
+  },
+  {
+    "sample_index": 723,
+    "question_sha256": "43e0a35e263027b1afaa759778a17101defa4443589e1330b973e355c9c53079",
+    "gold": "b"
+  },
+  {
+    "sample_index": 724,
+    "question_sha256": "0f8490fe6fbc880363adf715343da4138c73d7cc3627ddba1b9f393b34310b89",
+    "gold": "d"
+  },
+  {
+    "sample_index": 725,
+    "question_sha256": "9402d595f3912fbfa575e3d05d86772437e371e076d3785c1185daed4cefe60a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 726,
+    "question_sha256": "5d254948e370b3411b06e6daea2bf6686d85e4425c0be2e248ea5a2e25c8d116",
+    "gold": "d"
+  },
+  {
+    "sample_index": 727,
+    "question_sha256": "3e3e4352cb33b97a837d3c8ed0b58222ac74593d55e58d7dfa9f5e83ddf0c09a",
+    "gold": "c"
+  },
+  {
+    "sample_index": 728,
+    "question_sha256": "9fe97a4e51ececf116aa45caf76a9307be7c1ed387dd27a25aeb1bded44c4fb3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 729,
+    "question_sha256": "31fafb7a8d5e089efa0cf6d9b2f3b399ef2eb42553a9c4886b8d2a5f9318a1cc",
+    "gold": "c"
+  },
+  {
+    "sample_index": 730,
+    "question_sha256": "b41669201b11ddda0798d6f491975a5db18cb311e912355bb302d19402461b6f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 731,
+    "question_sha256": "14392e7a0fe2611b723c10d871cc47444865cb1d21d03bea1e4f87168a0b2919",
+    "gold": "b"
+  },
+  {
+    "sample_index": 732,
+    "question_sha256": "7736d276b5d68cf493dc5a63bacbc94597861aac00c001bea66c6e4904ab4d3a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 733,
+    "question_sha256": "5796403caeb5770a72abcd4fd81d04ec31c85ec51e991203a2b22d6acf23fd02",
+    "gold": "c"
+  },
+  {
+    "sample_index": 734,
+    "question_sha256": "e2adbf326b8c1a13d93afc2576c16a851aa69eaa368701c52ecb75ee07c0ac47",
+    "gold": "d"
+  },
+  {
+    "sample_index": 735,
+    "question_sha256": "3ba5bf04d8f31feee6e4e5a280a82e3c0bab24e9656d6ed15e6d7be698c91a26",
+    "gold": "d"
+  },
+  {
+    "sample_index": 736,
+    "question_sha256": "c20f0ab21090c4b583d60ce715689748355879f9dbe05876f56479470abda66f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 737,
+    "question_sha256": "874f1a643f2a72af9cfd15ee8289eb996a6ee6c2bfab9a35eec0cea0dfd55327",
+    "gold": "d"
+  },
+  {
+    "sample_index": 738,
+    "question_sha256": "59c6d1396a0b21e68e64b192085f80a964162f9111cd9c853066df97a95e1469",
+    "gold": "d"
+  },
+  {
+    "sample_index": 739,
+    "question_sha256": "4ab9784b381689af6684968c9ccfa041b4cfd98910c63aafd43ed8746d3cf33c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 740,
+    "question_sha256": "0c724c8496650c7f321f70338aaf8e06f2cd75eb89743c98ace322acff09cedd",
+    "gold": "b"
+  },
+  {
+    "sample_index": 741,
+    "question_sha256": "5b16711722eae718a38ff09b0518522896447ac18fca3f8ac4bbff2882677062",
+    "gold": "d"
+  },
+  {
+    "sample_index": 742,
+    "question_sha256": "69bc65dbf6d8aa46a529132155e3a8c7eadfe25786b1324385170d6ca3460b44",
+    "gold": "b"
+  },
+  {
+    "sample_index": 743,
+    "question_sha256": "d2ae0f763603e1272c5b4add3259e7f21d3105824fd093c2d39cec52593f6502",
+    "gold": "d"
+  },
+  {
+    "sample_index": 744,
+    "question_sha256": "fa3c57e72c07fe47d83588b23dc5cde475989d270785ab0e3ab2f31e539a56a1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 745,
+    "question_sha256": "9649c2168ad1340318d3cc3648aee2e3ff67c84f7a77f0efeea393b8dfdf915d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 746,
+    "question_sha256": "186b34af0f2a36735cc763276afc637bdf724201e0d8a8aec7a4eba78d8dc7f8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 747,
+    "question_sha256": "36b13493cfea4536b1ad0a91d9872b51e07dcdb455cb55c5bbb493dd3005f744",
+    "gold": "c"
+  },
+  {
+    "sample_index": 748,
+    "question_sha256": "c4ec4f0e6c1290cf9863dcf88fce2e30fd5369fb927b13a380cf52039202c3f3",
+    "gold": "a"
+  },
+  {
+    "sample_index": 749,
+    "question_sha256": "27fba20cfa6b1576fd63b357079637b784005ea3493c3eba34722b1ce95acbad",
+    "gold": "c"
+  },
+  {
+    "sample_index": 750,
+    "question_sha256": "08072800ec9110d89fca18345dca9e26fff97f7fcb48b48d778cefa71732e826",
+    "gold": "d"
+  },
+  {
+    "sample_index": 751,
+    "question_sha256": "44fedc3ac818f4da3780c480666622f2400d275408d2dcc54533f40ae5dd93ca",
+    "gold": "d"
+  },
+  {
+    "sample_index": 752,
+    "question_sha256": "6d04f6a2883502f3a188659e997036a95974f85a393e3e89bb856b113439a709",
+    "gold": "d"
+  },
+  {
+    "sample_index": 753,
+    "question_sha256": "7b9ef5bbd5f975f9b8741fb798529c1f06c3585a5a70fa75a155cdb735372ea3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 754,
+    "question_sha256": "dd8a1c10d82ed4e2a742c8fbf0377017e38ea9508d64c5e0ab035d243a4d5ec5",
+    "gold": "a"
+  },
+  {
+    "sample_index": 755,
+    "question_sha256": "9f4b2494d775f05ec8a3b05ea5e571d0993464f9cae5359cca19b94f48c79a9a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 756,
+    "question_sha256": "a978c8c8b5f435cdd894e1e5306e02d899b6d638ed5e3748693274d2a7e06dfb",
+    "gold": "d"
+  },
+  {
+    "sample_index": 757,
+    "question_sha256": "f8bd83743ac5e6d7a2d689b83a4184d658631fe4510ae0fb831b333466e48e07",
+    "gold": "c"
+  },
+  {
+    "sample_index": 758,
+    "question_sha256": "923585f7139d2825ada87a0798f6736e67120c06d6f042ea2b6ba8c3ed7632fc",
+    "gold": "a"
+  },
+  {
+    "sample_index": 759,
+    "question_sha256": "25705c09741ff0afaa1d3ab2fdda440c2d5ca9b4aec39b06f6f133936ecb4e1e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 760,
+    "question_sha256": "b295d559943bb5a3dffcac9b9ab4f406403e48b7945b600f6ad31fc501d35c8e",
+    "gold": "c"
+  },
+  {
+    "sample_index": 761,
+    "question_sha256": "b5ff1b7660af6c516cb2735862e36609ce5b7879498c0d1352b55f6682dfecca",
+    "gold": "c"
+  },
+  {
+    "sample_index": 762,
+    "question_sha256": "bccea17da15eb246b7eb51a9d69e2eddd46f5af4a1687da66f2df11c47d3a537",
+    "gold": "a"
+  },
+  {
+    "sample_index": 763,
+    "question_sha256": "e34f25c89e1a8e53f73629855bc2342207160f382f38bdff1d967dc52ee90b93",
+    "gold": "a"
+  },
+  {
+    "sample_index": 764,
+    "question_sha256": "a86f02bf12670ebcb9df5d539f4cabfea8d978d5c7750b95d80ba00ff6fd8724",
+    "gold": "b"
+  },
+  {
+    "sample_index": 765,
+    "question_sha256": "d87c09c9a3f6c81ac48ca014aec8546115b11d701b0c0e96a6d58ac729b561bc",
+    "gold": "a"
+  },
+  {
+    "sample_index": 766,
+    "question_sha256": "d4f5c86b163c3dbd19011c91203d5a272f94c541602c6535b34fb948de14a778",
+    "gold": "d"
+  },
+  {
+    "sample_index": 767,
+    "question_sha256": "1f4197248939f9aa74d0dff96bc6ed55a0a7826ea5a19a27adf1f93151cab524",
+    "gold": "c"
+  },
+  {
+    "sample_index": 768,
+    "question_sha256": "5d06afd874c16cf8a8ec914703b4f3348df2b3f71dff494156875ab264ca2067",
+    "gold": "a"
+  },
+  {
+    "sample_index": 769,
+    "question_sha256": "4476521f869f4fdd18c19a520f85cb815ffa77992cb6712889974530e099993c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 770,
+    "question_sha256": "d5885601bdcef2365c5e3bc83fd86ce26fb4cd78b01f7db115baea21177ec498",
+    "gold": "d"
+  },
+  {
+    "sample_index": 771,
+    "question_sha256": "60c5ed4db60f3bd84cee3b0d67a739417de28194efee84a0355a27b15c98b541",
+    "gold": "b"
+  },
+  {
+    "sample_index": 772,
+    "question_sha256": "ffc9fb08d59e2e9fc48b787fce50a27ee3faa548b28b3ea99692ead5e9081931",
+    "gold": "c"
+  },
+  {
+    "sample_index": 773,
+    "question_sha256": "1977e707b34242347264796ed978734c54dcfd1f697b8aba85efe729d265d25f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 774,
+    "question_sha256": "3322db8d76784ca31e036a7f69a47019f81a24f951d1b3f66193317158c3cec6",
+    "gold": "c"
+  },
+  {
+    "sample_index": 775,
+    "question_sha256": "ddd4130c9cfb9815bfd8dd290be6fa745c0cf7e7e3282d6ef27670e740dd25e3",
+    "gold": "a"
+  },
+  {
+    "sample_index": 776,
+    "question_sha256": "d1a7f911954efcd807c81b3d28e68c06ca8eee3bf07da850a4b51c2863839bec",
+    "gold": "a"
+  },
+  {
+    "sample_index": 777,
+    "question_sha256": "4aacfb8c111437a53330e2b7077c89a9c2f1f4b1b777c2c4f066e74361f1bd6d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 778,
+    "question_sha256": "6d1a42437501340518e5aa490959b2931762bf8d002fcccc1d7c64ec0fc934dc",
+    "gold": "b"
+  },
+  {
+    "sample_index": 779,
+    "question_sha256": "a0f676d9d6685e2cbfdcaf6601ccf44e3cf4d4346e4ec277eca55dba7ca84624",
+    "gold": "a"
+  },
+  {
+    "sample_index": 780,
+    "question_sha256": "7d645fc687dd60180efffd658445b801ba781c61de6a793226d015fc316c2611",
+    "gold": "c"
+  },
+  {
+    "sample_index": 781,
+    "question_sha256": "9263231999aa685a67a7f9f510be4d3b8835f9d143037a07638f91b2aa78b66f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 782,
+    "question_sha256": "7e03600f88fca56d5ce9327c5b48482adc7f6d782326cf6252b74e4792646336",
+    "gold": "b"
+  },
+  {
+    "sample_index": 783,
+    "question_sha256": "09afecbcc08abd5c9f593514d9ff2dcc69db693dc1e9304de69b8144c6fa4db1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 784,
+    "question_sha256": "7865039d5f2c060ea4533f3b837a338c932e7ce0da840aeb0bfcd69bcff6c750",
+    "gold": "d"
+  },
+  {
+    "sample_index": 785,
+    "question_sha256": "5c9ec01cfac3a9aab46cc9a2871668af14d6b6b5396831ba0b081e82ff31c0a2",
+    "gold": "d"
+  },
+  {
+    "sample_index": 786,
+    "question_sha256": "129c042c9d87dac4286d56411cedfbc24b297a181e0a53625d72a3607ea558f0",
+    "gold": "c"
+  },
+  {
+    "sample_index": 787,
+    "question_sha256": "a4262c012f3ddd4234b035883505e6d91d1e9c388dd86e430ed324fdba889e13",
+    "gold": "c"
+  },
+  {
+    "sample_index": 788,
+    "question_sha256": "d42fc6db154f2cbd2562f43efa3645c25c282ae412b93c132fdfc59b8fe840ef",
+    "gold": "c"
+  },
+  {
+    "sample_index": 789,
+    "question_sha256": "58a78b3fd1c89d2a8cb5736198be3cb72cd8f85313635542c6377bd742b12eca",
+    "gold": "a"
+  },
+  {
+    "sample_index": 790,
+    "question_sha256": "9ec7a687cf1db8806dd3e5a50c53701b24aafe8390ec5470e2d9d142cc98891c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 791,
+    "question_sha256": "e8e0d66b35f3a6a88860523b37b8517cd125ef34be7a17d115baec0c55663403",
+    "gold": "d"
+  },
+  {
+    "sample_index": 792,
+    "question_sha256": "95035d17d1b5c0be05341979a2e932101046a396214422c966d28ffa8f15d579",
+    "gold": "b"
+  },
+  {
+    "sample_index": 793,
+    "question_sha256": "837b36ab336ea071ab7eb1f4e6007fffad220e6f566e9d60d1cde19810a07b02",
+    "gold": "b"
+  },
+  {
+    "sample_index": 794,
+    "question_sha256": "585af019226722f8eb12a421525c1c74b9cb08ce3ff8a0ccc62e7da370635d85",
+    "gold": "c"
+  },
+  {
+    "sample_index": 795,
+    "question_sha256": "4187ef141382df1f0e87c6605d686de08533c884a7ae219a99e97a6c03fba169",
+    "gold": "d"
+  },
+  {
+    "sample_index": 796,
+    "question_sha256": "57f695ac7ef883663e6cd12744083c1e58f16d97f8cf2ffbbd4a3e6149f46c05",
+    "gold": "b"
+  },
+  {
+    "sample_index": 797,
+    "question_sha256": "878b9c64ca4ccd6c075141a6bb0860010dbca11563786ffa631552ed1d733697",
+    "gold": "d"
+  },
+  {
+    "sample_index": 798,
+    "question_sha256": "a4870c0b6f013a1ccba97d25074cbf9db6fe4d12510e8c53e881115eee579085",
+    "gold": "c"
+  },
+  {
+    "sample_index": 799,
+    "question_sha256": "c7cd9eed6af4ec528c685d9e36487d79049e1d7772fce914ff73231c4cfcbaf9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 800,
+    "question_sha256": "d1e000f78434f5a5c072a33565f9034934c137d78a9595cf03dbb32c3d8d4ce1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 801,
+    "question_sha256": "2a00f052b05093f3c5055c2fa8073d7c9b60e7df01be27ae3b4189fb0d3ed948",
+    "gold": "c"
+  },
+  {
+    "sample_index": 802,
+    "question_sha256": "899642a8872cdb1a27efb5c7cf1af0e7a799c0cf472e7679b0193d7b599f89e7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 803,
+    "question_sha256": "d666a8ac288d7b27b436a5e5c246c15e0cf910843b37e895f0ed0b3d38a38750",
+    "gold": "d"
+  },
+  {
+    "sample_index": 804,
+    "question_sha256": "60089c94164c58fcc25a3ceb371618a324653b5fbafbb641a8d5594c85091aa3",
+    "gold": "c"
+  },
+  {
+    "sample_index": 805,
+    "question_sha256": "f71ebcfe620ef399e702a1cb8a91fed52a7f6f30d34c4a84e9992dd3bba29efb",
+    "gold": "b"
+  },
+  {
+    "sample_index": 806,
+    "question_sha256": "f6e15df4a5752ef8b942a1d1c1332cb015f5013759ecb8a0cfc84809d6b74d86",
+    "gold": "c"
+  },
+  {
+    "sample_index": 807,
+    "question_sha256": "07a027b1ac739103de1572da4cb86dd81d72753ed07e326fc0eb27f5b3bc0cd9",
+    "gold": "d"
+  },
+  {
+    "sample_index": 808,
+    "question_sha256": "7678002556e6a29933f272a51aece62a346f70f52ec9b7ee936ed0b21776c783",
+    "gold": "d"
+  },
+  {
+    "sample_index": 809,
+    "question_sha256": "d4a81be0faa04d3547dd9a6661abc5c4bddec7349509a769323806be03c5c560",
+    "gold": "d"
+  },
+  {
+    "sample_index": 810,
+    "question_sha256": "0c711101c1bc8596fb642a9bc493fd7a244134e56b074f4bb0f72f2d878f0cd9",
+    "gold": "c"
+  },
+  {
+    "sample_index": 811,
+    "question_sha256": "bc75fd4638d27c923ad7ee41adb19d83d176a1d19e0fdcdd584dd4fb40f71c09",
+    "gold": "a"
+  },
+  {
+    "sample_index": 812,
+    "question_sha256": "c828f0923183a18028caaf06d199e3de837c68033a1883321375d5c9fd08c6de",
+    "gold": "c"
+  },
+  {
+    "sample_index": 813,
+    "question_sha256": "ff08d3c8fbac42b9bb15501f8b90c583f24c4c3d2143f0f7200b0c1965bd50b7",
+    "gold": "d"
+  },
+  {
+    "sample_index": 814,
+    "question_sha256": "ba6682926e9d8d286526ec268d8679b11237e43e74371c548a97805a1fa7bb83",
+    "gold": "b"
+  },
+  {
+    "sample_index": 815,
+    "question_sha256": "02a50de906e382b64c883a56a55a51045c9a362519a208aee1df936a5cc511e3",
+    "gold": "a"
+  },
+  {
+    "sample_index": 816,
+    "question_sha256": "714c5e07324d78678460700a16d9db740cd00929a142b6a926dd67ffff429140",
+    "gold": "a"
+  },
+  {
+    "sample_index": 817,
+    "question_sha256": "26652f03156275e2847edb9c7911e72e6ea81f234996f24462c824906995e0ff",
+    "gold": "d"
+  },
+  {
+    "sample_index": 818,
+    "question_sha256": "e7ce15dbf5365c4cb3c058d399b2c457a3f168bb6fb3cb55cab33596b6363a2e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 819,
+    "question_sha256": "ff482d9b50f3b4adf9bfac23cef3139652e05ae4d97f314d0cae32320d622e67",
+    "gold": "c"
+  },
+  {
+    "sample_index": 820,
+    "question_sha256": "55e47173f7ff8d5addf01374d63c8bb015a67175d863df7e2ac13ea4af772560",
+    "gold": "d"
+  },
+  {
+    "sample_index": 821,
+    "question_sha256": "a50b3763e7c16bd0eb412c6d091444411eefaae1cb1a313961e5f46b025c9fd5",
+    "gold": "a"
+  },
+  {
+    "sample_index": 822,
+    "question_sha256": "99bda9b797f8adc7e0a9c8bb157fa597999352f1e3ba9cd80d29ad0d46f45f49",
+    "gold": "d"
+  },
+  {
+    "sample_index": 823,
+    "question_sha256": "08cdf9aab7c19890db2339c356b737007f19752299f75612b8d82be011b34cc2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 824,
+    "question_sha256": "0ff732dddb606982ec581c7aec9bd854ef5bd694fe955b928cbe3e7c65204931",
+    "gold": "d"
+  },
+  {
+    "sample_index": 825,
+    "question_sha256": "28a3ade777a0471449d0e721503feb287be27f063df4750f613ecadb99866b93",
+    "gold": "b"
+  },
+  {
+    "sample_index": 826,
+    "question_sha256": "d0ded161f003af2801edf6f7a3577f6da045841abf7e730668fa611107b57d68",
+    "gold": "a"
+  },
+  {
+    "sample_index": 827,
+    "question_sha256": "b89de4132ea8485c17efba3f36417abce7730707f86c0947e4e4052839372718",
+    "gold": "d"
+  },
+  {
+    "sample_index": 828,
+    "question_sha256": "5d7897401af1c308c09e58c881c6b9f389e7b219a90488c6498dbe8256d18dd8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 829,
+    "question_sha256": "f2cd8963fb97934e5f81728329d1378250786f9542b06ab29883f0dbf6f0bdc0",
+    "gold": "a"
+  },
+  {
+    "sample_index": 830,
+    "question_sha256": "aa6da393022bab1e79c6b73a2bf136062b320c2c1ae9da4a28ca93969c5043b0",
+    "gold": "d"
+  },
+  {
+    "sample_index": 831,
+    "question_sha256": "4813f2fd7cb83949b83d339b5b1e1ab7de1d4c4190e0666b05136153abbb331e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 832,
+    "question_sha256": "ff4451303cd2a3e5536fdfb382e5e1118fe5ca1a66c81971bba176e466376494",
+    "gold": "b"
+  },
+  {
+    "sample_index": 833,
+    "question_sha256": "293dc5eb58d962cb8a984cde0d40db01a26460c9d87fb0a6d923a0f666933a08",
+    "gold": "d"
+  },
+  {
+    "sample_index": 834,
+    "question_sha256": "1a5f73bd57e2a3cb7413a5f0c4997e5d4c9ba4c54a309977288b71da0dc619b8",
+    "gold": "a"
+  },
+  {
+    "sample_index": 835,
+    "question_sha256": "ab762b8ef6ae22077eca5ac79acc13b320a052014779d7c55569453618f77928",
+    "gold": "a"
+  },
+  {
+    "sample_index": 836,
+    "question_sha256": "95d4cb01e79bb34d340d19cb8b9cae91f8d6c8c47b1c703d69484b59e9e5504e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 837,
+    "question_sha256": "0582e36782963220f2e39229be8a14e682f1566add444ead529e926b63f6611a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 838,
+    "question_sha256": "b31ea5c6b5c4eef1251da5d8ed233165d8d9ddbec2daec7f7c4a99f1585162d8",
+    "gold": "d"
+  },
+  {
+    "sample_index": 839,
+    "question_sha256": "54f0b72c4ed984399814cecffadab2c25ba28973ad6526a3eef1d5dd5124661b",
+    "gold": "d"
+  },
+  {
+    "sample_index": 840,
+    "question_sha256": "4454de8b305c708e0d51dd1e786e2da3728cddb34e0dcddeb6a6f2d20e58c4ea",
+    "gold": "c"
+  },
+  {
+    "sample_index": 841,
+    "question_sha256": "2d69d962f4a9835ffe65005528739d5c773dc8dd6f4b700e299166b48577e4f3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 842,
+    "question_sha256": "fb7c5824e0e6b1d3ace913ef4b0e7ebb8e9241117f645da37b0be15450e8cdb2",
+    "gold": "b"
+  },
+  {
+    "sample_index": 843,
+    "question_sha256": "022c5c6036b474a73d8f8aa5519bcec29fbfdbe61203bd9fe659c2ab64240a78",
+    "gold": "d"
+  },
+  {
+    "sample_index": 844,
+    "question_sha256": "345f5396330e24076f3b157c1f1ac5c9d316ec669eb69c1cbf5b29875805b6a7",
+    "gold": "a"
+  },
+  {
+    "sample_index": 845,
+    "question_sha256": "99e1dede3427b19dfdcff312009942db7d5883362a73eb640245d4674d72432c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 846,
+    "question_sha256": "605f1d9c438dbd421d0d2446f06798afdc1fe1662650ddd069bfff7abe698fc4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 847,
+    "question_sha256": "6a9c9009e7746c366ad2c589a5ae999ef59b2da60b7ebf47effa655f94d51d1e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 848,
+    "question_sha256": "d6afaa043f49fdff53b30127ecce5d887cd2e71982aaf4a21169a37bf212f8f8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 849,
+    "question_sha256": "88c99983f25aff685667004b57378c0197626c93e4026f46e91bdf0f82a88689",
+    "gold": "d"
+  },
+  {
+    "sample_index": 850,
+    "question_sha256": "f5288c0252dc5a62fa982e92d47e1e6be4c786647e90a4e1098f05a75305c8a1",
+    "gold": "d"
+  },
+  {
+    "sample_index": 851,
+    "question_sha256": "c0a03f3dd52f711e3fb4152e28bbcdf2a5f4304126bc5d6657d13bc76a7ea667",
+    "gold": "c"
+  },
+  {
+    "sample_index": 852,
+    "question_sha256": "1baf4e17a2935c9f9053c387880ca1eab84981f6a83452e6797588367770288c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 853,
+    "question_sha256": "7572d0e95ffb729e769b5c79c878ae3cc8a3fc777537b2d7916d0147eca16991",
+    "gold": "b"
+  },
+  {
+    "sample_index": 854,
+    "question_sha256": "32c33b4038a52ee6b2acb1a442b81cfbbeef33a380f9ab6c75207d3c00e02049",
+    "gold": "b"
+  },
+  {
+    "sample_index": 855,
+    "question_sha256": "9a88afabc1661202439dadb0c6f01c0f56c91e25651b5cbe2fad7b8962cfe854",
+    "gold": "c"
+  },
+  {
+    "sample_index": 856,
+    "question_sha256": "812e99929ecfaa29306bec0056201dc36fe9d4effd6cebc8828232da4fbab9f9",
+    "gold": "a"
+  },
+  {
+    "sample_index": 857,
+    "question_sha256": "43e5c5a15b8837dda7e81baf7194b4de8dcc5cea565ce6738e1fe93d79646f58",
+    "gold": "c"
+  },
+  {
+    "sample_index": 858,
+    "question_sha256": "07451142f3f89cbfbe137ba649037493253b5c8ba4672a98abc64bb50cc3c317",
+    "gold": "a"
+  },
+  {
+    "sample_index": 859,
+    "question_sha256": "438408ae72d532a421d907b54fceb68c7a070aaee6a4c5ac290713c8754660ef",
+    "gold": "b"
+  },
+  {
+    "sample_index": 860,
+    "question_sha256": "667ea12dc7717d9dc8963668a25e0d5e58f7d626dc519925925f82a13726beb8",
+    "gold": "c"
+  },
+  {
+    "sample_index": 861,
+    "question_sha256": "977abdc75482b1d9a0c4394388524034439dd8da00247e41591ece82167b4fc4",
+    "gold": "b"
+  },
+  {
+    "sample_index": 862,
+    "question_sha256": "26f697cc92c3895db5c5908a5e150d178208fc38d361bc66cd88a04562a7ebb1",
+    "gold": "d"
+  },
+  {
+    "sample_index": 863,
+    "question_sha256": "474adc69fce567c535ae918f1f70d7042cabaa6c665fa88cf5bc1b8e677d34ac",
+    "gold": "d"
+  },
+  {
+    "sample_index": 864,
+    "question_sha256": "8ab3299774c33d55d3a4222ffc319879f18c61f01f67a77207450f45b1c90480",
+    "gold": "d"
+  },
+  {
+    "sample_index": 865,
+    "question_sha256": "b263d072291e9ea6eecbbf63c58e7440ba61266ad4063e2ff73082773e40a6ae",
+    "gold": "c"
+  },
+  {
+    "sample_index": 866,
+    "question_sha256": "e84c3e8554326aeb0111e32270d8c78e0f3ce62a634e7844918b4f4acee80612",
+    "gold": "b"
+  },
+  {
+    "sample_index": 867,
+    "question_sha256": "7b84171cb2c307a6aa13634303e6cd040add6b5bfb2cf4f6de1e9ac08872af26",
+    "gold": "c"
+  },
+  {
+    "sample_index": 868,
+    "question_sha256": "379060111a5929b6eb0f49e33e9133f92140e8a7f62fde038c03e68beb5b958b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 869,
+    "question_sha256": "bb8f8297e9c55861231cde4b68d615cf1f8bc0bec30585aa06a617bbd6cbc414",
+    "gold": "d"
+  },
+  {
+    "sample_index": 870,
+    "question_sha256": "c246c2d235de5212a87e1f7bbc217a42ae2e8adef8ca7b703d3e3a4662a50285",
+    "gold": "d"
+  },
+  {
+    "sample_index": 871,
+    "question_sha256": "bfcadd3715d379dd64817b07a2119fd1ed75104e0270ccec7b05977170204cf1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 872,
+    "question_sha256": "4a42a66ae20f8fd890486615fec0e4fa4a1b7b5f66e343cad7602c26132428bb",
+    "gold": "c"
+  },
+  {
+    "sample_index": 873,
+    "question_sha256": "a15524ff857e35c563ef8bb2cad3b28b56c08da84aca760adafa3fe9fd113790",
+    "gold": "b"
+  },
+  {
+    "sample_index": 874,
+    "question_sha256": "0f49a187da67cbe57cf32bf0bf6750819f3f4df1d7d048d58b80430f5dc2e90c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 875,
+    "question_sha256": "aae4f7e621160dda28f54ac33b9892a0812cb8ff4bafc8ca7a893cc9e78eb574",
+    "gold": "a"
+  },
+  {
+    "sample_index": 876,
+    "question_sha256": "dd635a4084288b6b609ce5248e8e51fc5d562acbe477226598cbb6972c1cc100",
+    "gold": "a"
+  },
+  {
+    "sample_index": 877,
+    "question_sha256": "a4a71f8b5b0c869540557a47f06ce8708b2b7c99a44e77223de5f195d62c0cf7",
+    "gold": "a"
+  },
+  {
+    "sample_index": 878,
+    "question_sha256": "3b552e34dd5ca0fc8531c193c888251b06a1fa804a5858bdc2d587927b7911b8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 879,
+    "question_sha256": "6d2cee2298502c9e7f3d039aaae73f2443ac23407997c193125af22c9bb7a885",
+    "gold": "b"
+  },
+  {
+    "sample_index": 880,
+    "question_sha256": "1045763874b5b0c953c88b6832984cb48025096f3da85222afce95728d156542",
+    "gold": "a"
+  },
+  {
+    "sample_index": 881,
+    "question_sha256": "7f36f4f44117e631142ed9d825408e960441d61214d91d54211af060234a049e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 882,
+    "question_sha256": "e6df39be86945968d391c0f83cd7fcef8b7638b83ee600c42ca1e6d3dcdfb869",
+    "gold": "d"
+  },
+  {
+    "sample_index": 883,
+    "question_sha256": "6f8c04590e6d8470a1900f21711b3993830c25e24de74bc3e7c5dba4d6001be8",
+    "gold": "c"
+  },
+  {
+    "sample_index": 884,
+    "question_sha256": "7e7ed8380f25e67b5963b0621af139b1621084ad73067b3715f5e033cfd8a35e",
+    "gold": "c"
+  },
+  {
+    "sample_index": 885,
+    "question_sha256": "80a606dc0d39da89882bf5756b8fb7b680a41146b759ddbbfe72f9afd17108a8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 886,
+    "question_sha256": "5b5e063b874a19d1406884cb75d82d1b428906f87c519664573e69d7a9aae95a",
+    "gold": "a"
+  },
+  {
+    "sample_index": 887,
+    "question_sha256": "5b9e0d986393a72d75a34b192d4c173a6f1580a1058315a65ecfb1d02f00dc99",
+    "gold": "c"
+  },
+  {
+    "sample_index": 888,
+    "question_sha256": "3f13cf3de361d561737557b199bdbc303963085a6ab7e0bfb9811b39be1cf2d1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 889,
+    "question_sha256": "6465e1cae76a2c9091c72ba354074f3b4622388bb177ad7a5c51ad0e74b26260",
+    "gold": "c"
+  },
+  {
+    "sample_index": 890,
+    "question_sha256": "193dea97909cb15547483423e5f560a34f49e10c254c928c1e10520a04e29ac1",
+    "gold": "b"
+  },
+  {
+    "sample_index": 891,
+    "question_sha256": "24eb5e9afce0ba1e12ec8f5d0d7b1bc50b2606d359e5283336a6782213a3e07f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 892,
+    "question_sha256": "f4c4723bf214fb30e508e8abf6660a7db35932aa5f23b403bbb5bd040bf63e92",
+    "gold": "b"
+  },
+  {
+    "sample_index": 893,
+    "question_sha256": "45e7c7fcd6269b622a189e8b11ce5dc9014fcd01c2851a9862371b6affee86af",
+    "gold": "c"
+  },
+  {
+    "sample_index": 894,
+    "question_sha256": "76984176b47664f19f7eb4d69541269dfbde9698fd88ac59ec7c3d5a2c8fa3cf",
+    "gold": "b"
+  },
+  {
+    "sample_index": 895,
+    "question_sha256": "fb338170773a29eb09167af3bde83ae226708c92cf5d3eb9acd623476df2dc4c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 896,
+    "question_sha256": "5c9261cda77177a341a247e280c16c58d38287a3e0199cc7179268795db11f2c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 897,
+    "question_sha256": "547826ee22903a52e7010ed4efcf5cd66719a30f7231c525f4d825bb97bc9cb4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 898,
+    "question_sha256": "f73b8f3c9465a57906d07c179ca23c3b1956f248e4c3467d191e486beb718ee4",
+    "gold": "a"
+  },
+  {
+    "sample_index": 899,
+    "question_sha256": "351988065ef30a818aedfa6cd2786b288ee6eeefdb183be6a2c1ebd1e1ed7721",
+    "gold": "a"
+  },
+  {
+    "sample_index": 900,
+    "question_sha256": "3597aabf2b9a4c0445096aa8aafb74c24eb151e21b45ecebdc16c8d062c4a67a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 901,
+    "question_sha256": "c4208be768d60da437d54ab6de7e50965c91a54fa94a5aba1b91cb3493e2b847",
+    "gold": "b"
+  },
+  {
+    "sample_index": 902,
+    "question_sha256": "0a699c5a5a3b6d3c8a7f886aa94e72a9e34da12090b39cd02738fe95bd7c8559",
+    "gold": "b"
+  },
+  {
+    "sample_index": 903,
+    "question_sha256": "13cc87ea3d4ea0bcd60655aff9df0c88b918457df260481aba21ebd658c47ab1",
+    "gold": "a"
+  },
+  {
+    "sample_index": 904,
+    "question_sha256": "7c26931e8eb877982b54bc5f3953f32704cb519a1b58e05a6ec7bde05a8f3790",
+    "gold": "c"
+  },
+  {
+    "sample_index": 905,
+    "question_sha256": "18630c372449a733259a5bc0a2f567159d99f79950623817a5d4ed2409efa1be",
+    "gold": "d"
+  },
+  {
+    "sample_index": 906,
+    "question_sha256": "a697f99d34a3d0b6532a1fa5961ffb13d1d1b3816364c590dd0fd1dbb14d7b3f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 907,
+    "question_sha256": "5b880c9d7c4d1dbfe961f537b4ce7cba94aecbffebec1630a762477eedee303c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 908,
+    "question_sha256": "7af79f96aa45850fe081cd2045714cc440fe380a79938c2416b515063ad561de",
+    "gold": "a"
+  },
+  {
+    "sample_index": 909,
+    "question_sha256": "83fc39a1a30be74c3fe27b47e30847eba0b19a491f2b096cd4d25510cd6f38d9",
+    "gold": "d"
+  },
+  {
+    "sample_index": 910,
+    "question_sha256": "777fe0dc5af622fa456e5d4e3921c856d4b6aa68e3db7151ab081773f675fd81",
+    "gold": "d"
+  },
+  {
+    "sample_index": 911,
+    "question_sha256": "24b68da6351e543c2b1906eb8ef8ab26a50ff837fb7a5dbaa688e802dfcbc36d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 912,
+    "question_sha256": "15dbf463ffe755ca954a1a6c5ccc938fcb757554453898797678f2a9e2aeebcd",
+    "gold": "a"
+  },
+  {
+    "sample_index": 913,
+    "question_sha256": "5344acd90f6ef03f1bfa2973c43d87a127afec50b52dfb29918de2d0bc09aee8",
+    "gold": "b"
+  },
+  {
+    "sample_index": 914,
+    "question_sha256": "9509b2c7d35658bde8c9de916b2726c2180203f8b4579010c940b226765d452a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 915,
+    "question_sha256": "b74901849f8b67873190802db6ef5f389715921435e8839184636b770a2b71cd",
+    "gold": "d"
+  },
+  {
+    "sample_index": 916,
+    "question_sha256": "6403c00c8b6b84810be219bc1d1710602c596b23ca1550228386f832f3b407cc",
+    "gold": "b"
+  },
+  {
+    "sample_index": 917,
+    "question_sha256": "3ed34c983aeae7cac39a7ab8286a71acc1b54e03c220a7c0e38178bca2f72610",
+    "gold": "a"
+  },
+  {
+    "sample_index": 918,
+    "question_sha256": "564563c8fc8dfa215c02001b6063461523da8502ad350a8263fc55346a19907c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 919,
+    "question_sha256": "6c7b7bfd9ea09ce4101903141ff18d96c051c4647c303a4a2b05cd60a9f69747",
+    "gold": "b"
+  },
+  {
+    "sample_index": 920,
+    "question_sha256": "ecc8940525f2da1d3df833f1e791abbde296eb2c52643c01e76486bfa0053a06",
+    "gold": "a"
+  },
+  {
+    "sample_index": 921,
+    "question_sha256": "5c43bb5d27e1388b06e86b13c5df6405a22a6600c8c966996cbddcd52040a3b2",
+    "gold": "c"
+  },
+  {
+    "sample_index": 922,
+    "question_sha256": "bdb36612eb5766087e321defa92163aba4dd7a990930f17698a3f3c6fd81227c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 923,
+    "question_sha256": "cbabffe1e95374ece3587c5f4f8fe7c46daa8e25e2aff882c5560458d8a4aeeb",
+    "gold": "d"
+  },
+  {
+    "sample_index": 924,
+    "question_sha256": "b052974392790d479c142d9a7e0fb5fd00ab684f1528a5438117c8863546c677",
+    "gold": "b"
+  },
+  {
+    "sample_index": 925,
+    "question_sha256": "9b4a91db953a47af18af4c769b4c06792b3365d14daf51199ef420a66cb3d434",
+    "gold": "c"
+  },
+  {
+    "sample_index": 926,
+    "question_sha256": "cf1ef9f4dffa5c83fee1b31541d400f7167eed4043699c29703b9132448289ef",
+    "gold": "a"
+  },
+  {
+    "sample_index": 927,
+    "question_sha256": "e0990ca66ae1f50918b35946282bf3b0ebfa93381144db6879ecef304d17ef8f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 928,
+    "question_sha256": "0dfc4077912c53dbf9216b164be6e35878f6ef7389534cdf4ff864a3bcdfd0fe",
+    "gold": "d"
+  },
+  {
+    "sample_index": 929,
+    "question_sha256": "d10bee6404ed5bd455171516959c99cd95ea4235ea14f736f3703d19d7a65084",
+    "gold": "a"
+  },
+  {
+    "sample_index": 930,
+    "question_sha256": "9f1554a401f863ae65cd4728fbc406eaa00f25fbaeacbd598c57b583e8a4a2c3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 931,
+    "question_sha256": "f83d3a34d205233c33c96f94e0206268d815ffb2bb1eea01dc966a1cfbf1590c",
+    "gold": "b"
+  },
+  {
+    "sample_index": 932,
+    "question_sha256": "f43489903a9e34171af253a18cec3de5b02f8a0937359b67f2d234840371b26c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 933,
+    "question_sha256": "917184f41be7b4dafac6a3bc603a8c83ec82488e7adce60b423035ea00ccda97",
+    "gold": "b"
+  },
+  {
+    "sample_index": 934,
+    "question_sha256": "b049b1ea646734bdfcfa9757fd51b0fb0c25438bf327ec03091c458bcd2b038e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 935,
+    "question_sha256": "819c71998030f14c79ef41d24256f9b0471f9eba65013aad256d79b8b1bdf838",
+    "gold": "d"
+  },
+  {
+    "sample_index": 936,
+    "question_sha256": "ec5197c383d764d11a80312a1b40f200b5a7f2c189a0716d8455bdb660fb7a88",
+    "gold": "c"
+  },
+  {
+    "sample_index": 937,
+    "question_sha256": "e2edba293d3ec42ffb5bd71dad3ff231acc519072412ad5ba2b8c912b8116eee",
+    "gold": "c"
+  },
+  {
+    "sample_index": 938,
+    "question_sha256": "6f9155bc8382eee1216a602a2a51e214c403fe5baceb5c5511ce41781176e50d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 939,
+    "question_sha256": "0be1ed742283089150c1f2b0547dbebcb0ff9680965b9a3d98baa78a91cb199b",
+    "gold": "d"
+  },
+  {
+    "sample_index": 940,
+    "question_sha256": "bfd940ebf5d25f93c6bc20a7828161d01b3a935ff515d45dc4d4c739cd0899fa",
+    "gold": "b"
+  },
+  {
+    "sample_index": 941,
+    "question_sha256": "3feccbf17bc408903bf27a3a9be38bf5a5baa4047b0ef329a24bf8e07bf13165",
+    "gold": "b"
+  },
+  {
+    "sample_index": 942,
+    "question_sha256": "d300e153925001235678b831635fcb19a71d49e58352697159ee48283aaba250",
+    "gold": "c"
+  },
+  {
+    "sample_index": 943,
+    "question_sha256": "60a124ead073c514cb1b5360fed3f863c41308ff9fc584378530aa46a985b14d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 944,
+    "question_sha256": "52a2a90043a3663911b75ee932de10a6ae8cae0db13119b50f624c8be0b49932",
+    "gold": "a"
+  },
+  {
+    "sample_index": 945,
+    "question_sha256": "c28986afc16ea0fc4396c186237dfcf26199b3bc820a18605be4d77a40dc2467",
+    "gold": "a"
+  },
+  {
+    "sample_index": 946,
+    "question_sha256": "90cc3b6a7123935a0c33500a3fc7c8f7a734215eef90a719c0356c8687847769",
+    "gold": "c"
+  },
+  {
+    "sample_index": 947,
+    "question_sha256": "d2452b4aebda5793937cb5679034e595a4d2c41ac5394511123d77e96ac9ed23",
+    "gold": "c"
+  },
+  {
+    "sample_index": 948,
+    "question_sha256": "94fd16a9fb4405f100f88c3da1cf1ff5a37444d100474428d30fbeb813204c96",
+    "gold": "d"
+  },
+  {
+    "sample_index": 949,
+    "question_sha256": "2f41ba93a72ce4ab2bb8388c0233d49fb5a7c82fa497309cf4be9243f550c079",
+    "gold": "a"
+  },
+  {
+    "sample_index": 950,
+    "question_sha256": "9ca8db69bca0bcf24f729227932a0ebc7e042372359ebf4a26866c45a7a7da68",
+    "gold": "d"
+  },
+  {
+    "sample_index": 951,
+    "question_sha256": "86b2917ec5bc0c924dd7d80c0c1c751988a1f788f1913e49854c6a50e75aaebc",
+    "gold": "b"
+  },
+  {
+    "sample_index": 952,
+    "question_sha256": "4652a6a96af84df7a0c4c3b97c27c32964ea4d34670214e066017345595cf221",
+    "gold": "c"
+  },
+  {
+    "sample_index": 953,
+    "question_sha256": "5fccf73ede89014cace9675af3971f58d293a66fa0757b2bfc350b14b09b820b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 954,
+    "question_sha256": "de0b6885240ce3b22bf820f0d2cef8ace85e4639df73faf95e8f5f5d8b299883",
+    "gold": "c"
+  },
+  {
+    "sample_index": 955,
+    "question_sha256": "8af79b284797d2a822ac7801e98dd9c06fc258c5e7911915cf63fab91b4c1163",
+    "gold": "c"
+  },
+  {
+    "sample_index": 956,
+    "question_sha256": "934a9323615d3f6f7d4dd41832619903d1d8582c2d5e82c1ea3cc08bde2e3a00",
+    "gold": "c"
+  },
+  {
+    "sample_index": 957,
+    "question_sha256": "b1ced7532a3d71f91d13732392e629b8ec94b63b512413bb92398d14573dc213",
+    "gold": "d"
+  },
+  {
+    "sample_index": 958,
+    "question_sha256": "bc86661c58071707611963709b53d84b1f4499f11917214c93b4458839fdae27",
+    "gold": "d"
+  },
+  {
+    "sample_index": 959,
+    "question_sha256": "3645470a7d93c5eebbecd023f48e7b2a4b871309615f646a5d3bbabef58ee016",
+    "gold": "c"
+  },
+  {
+    "sample_index": 960,
+    "question_sha256": "cdf0ef761525aed8fcacad96a514a0a7926bb40118a486540618103a1cbabc54",
+    "gold": "c"
+  },
+  {
+    "sample_index": 961,
+    "question_sha256": "2efde5add3ef52b4797401085b37447af892b77d480d59b996c903c2a48c7150",
+    "gold": "b"
+  },
+  {
+    "sample_index": 962,
+    "question_sha256": "0284554720bfe5ed3fd3732576095bfde1254185560cab53aaaa8fa84881661e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 963,
+    "question_sha256": "140e8209c4846707d0d7a0249e5912a0e2421fb665662005520c9c2019a94e1e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 964,
+    "question_sha256": "afbca6411e2b39c6a8b0bfc34fc8f96a4376ebf0d6a413de8de95c2e41d1e60c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 965,
+    "question_sha256": "3ece6f761c25b0da591ee41be4ebb32f7f9e56f5f5261b0c6a21c7a1e29eb555",
+    "gold": "c"
+  },
+  {
+    "sample_index": 966,
+    "question_sha256": "bc3d20e76377fb20208c2e82a462a79d7231d22f54df747e553ab4d3e950504b",
+    "gold": "c"
+  },
+  {
+    "sample_index": 967,
+    "question_sha256": "cee04027d39b08c6b0040496c729a36eeb2db79fb5f6b65be4bcb9a9087ce5c5",
+    "gold": "c"
+  },
+  {
+    "sample_index": 968,
+    "question_sha256": "afdcdd9af7e2a16cc5be1703059df886e6275ce5d8333f2aeb71310a66f348e7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 969,
+    "question_sha256": "9de214885a6be2da84aec43b67198789d0d522bf9c69011948b7611a9da11998",
+    "gold": "b"
+  },
+  {
+    "sample_index": 970,
+    "question_sha256": "15cf58701dd6e841cd6b703386662c71b0ecc5471796684d477d35f0a06e50d9",
+    "gold": "a"
+  },
+  {
+    "sample_index": 971,
+    "question_sha256": "20c40805b32bafc3aef084a231f03dc3e431a28abda2259952f83a9211dd6890",
+    "gold": "b"
+  },
+  {
+    "sample_index": 972,
+    "question_sha256": "90a7355e668f8843d50f8beadd7c214f32b6ff46eec5e6c78d1ce3f4fceaf603",
+    "gold": "b"
+  },
+  {
+    "sample_index": 973,
+    "question_sha256": "af4366f8a7d7fb4393673ccb5a09e644d95bc72fa7f53613c6ec74b054a1f026",
+    "gold": "d"
+  },
+  {
+    "sample_index": 974,
+    "question_sha256": "efe71f261b22c68758f5b9c77421683944dff65b24286fceb1f1642c4c948977",
+    "gold": "a"
+  },
+  {
+    "sample_index": 975,
+    "question_sha256": "5131932bc8fc25daecc0f82763adec8fee12af3b0a49ec3b92ea9df81cb8b410",
+    "gold": "c"
+  },
+  {
+    "sample_index": 976,
+    "question_sha256": "4e99e32a1e5665eca4b4757085c6bb3c51130929a6db66d8a646ae3f1ada6a23",
+    "gold": "b"
+  },
+  {
+    "sample_index": 977,
+    "question_sha256": "21954bc2be08274711c79638c48efaf1433b56e6c3db607229330d9e7301dc11",
+    "gold": "d"
+  },
+  {
+    "sample_index": 978,
+    "question_sha256": "cc5463d07f9c463d8ddd6e7a1a38b4af20fec4fe582f146d4b54a70e49ddcd03",
+    "gold": "b"
+  },
+  {
+    "sample_index": 979,
+    "question_sha256": "8ed28b6717ffdad802a7a6e8bc6448e6619ebf87d0f427400ff60565655a5bbb",
+    "gold": "b"
+  },
+  {
+    "sample_index": 980,
+    "question_sha256": "b8decf91db1472d9211232201f8c6141e5b626c89941274b2c072c06d50a4818",
+    "gold": "d"
+  },
+  {
+    "sample_index": 981,
+    "question_sha256": "d52d9807e3266eae5397bab88c9661d2211c0687653308a0d577298ded68c3ed",
+    "gold": "d"
+  },
+  {
+    "sample_index": 982,
+    "question_sha256": "c4dea591b2e80c7b1a0c4b8f47b9e8eacbad56cb72fea7280a37f46f2496bb67",
+    "gold": "d"
+  },
+  {
+    "sample_index": 983,
+    "question_sha256": "ba13c2a400f668c60b0e567517bdfc7025273fcfebecc606678824697addfee3",
+    "gold": "c"
+  },
+  {
+    "sample_index": 984,
+    "question_sha256": "43e0af50a7d360282e44203d3d48aefec24ac85a318789baf458e2e326eccab0",
+    "gold": "b"
+  },
+  {
+    "sample_index": 985,
+    "question_sha256": "bf08941b676be0d0ef0689558dcc5989a9e4828051341f6d804ad3f2c9f3fa3e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 986,
+    "question_sha256": "e5bacda3340314fba0aea50ff5a010134fac0af449ca31749c169ac5950221a3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 987,
+    "question_sha256": "c541718712cb541a620bf2a067d42afc091835fe0bc64c1c47d7f845ffdcc17d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 988,
+    "question_sha256": "c761f3350397fb841709533ec0889c40ff57e3e2c3b59e8a4e3e2f2a51e265c3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 989,
+    "question_sha256": "3078e8e00c4656ad03627c9b1d06a3b90b4243bb9724d79567e1d740501d763d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 990,
+    "question_sha256": "6eefdc8015e0665f62ea6d28d33c45a9195e033baa9419ac6b8a6c8b31df51c7",
+    "gold": "d"
+  },
+  {
+    "sample_index": 991,
+    "question_sha256": "2aaec17ab23f2559f49509e31ac7de70396ebee59689e5153c19b28e163f5e1c",
+    "gold": "c"
+  },
+  {
+    "sample_index": 992,
+    "question_sha256": "bbc1a2f7624daa9446b3fe6ff838ddd64914e33f8e0f9bd5317c2eeb1db8bfbd",
+    "gold": "b"
+  },
+  {
+    "sample_index": 993,
+    "question_sha256": "049d8c947a7738a544c09626455200116d8a9f734ff99d5672448cdc1e255a78",
+    "gold": "d"
+  },
+  {
+    "sample_index": 994,
+    "question_sha256": "c833dccce4c8208a9a24e7ddba4afadf7c4a8b331d500cf7ee9b2dd6728e21da",
+    "gold": "c"
+  },
+  {
+    "sample_index": 995,
+    "question_sha256": "45734abec049a968b98587b608d8591a7f51f7a495350f3c4546f2310c8a65e7",
+    "gold": "b"
+  },
+  {
+    "sample_index": 996,
+    "question_sha256": "0d1013bf004f17ed08f4cb5ed45a7186614e3fe1d992dce0c6fc9e2f33c6d26a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 997,
+    "question_sha256": "480d03580143754ed602a1035e8d7ffe2cc50450a255e5cffca43dc1cc47ebe1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 998,
+    "question_sha256": "41d091d496590983aa2545b1d3443089d751f31ddac3f69a612d715e20630eeb",
+    "gold": "c"
+  },
+  {
+    "sample_index": 999,
+    "question_sha256": "8d7563ef1bcec9862eb414efaef52b16dee1ea306a31b044928684196395dcf9",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1000,
+    "question_sha256": "f95fe4004da585d8c8bb26bd2429fcb181e78fcc1f29f5cb25062b45d12820d0",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1001,
+    "question_sha256": "d9afa500cc434ded31dce6a924fe4fe1c446d7795fa9d0b7103b741e6e3d9336",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1002,
+    "question_sha256": "6664f6c2f12af6eea7ad0b1824c442210b48854a2f5992f347d34ad158395d83",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1003,
+    "question_sha256": "932581110a86ea710de05e1238d89b035548ac9aff76fdf01a953f045928fd26",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1004,
+    "question_sha256": "0d6c59d576e8aa571bb68118c4f953a208a2caab99278e64465961d7dba2a5da",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1005,
+    "question_sha256": "7e085bdc850f21802a5d5b149e250e8c0fefe97ba840d5f4800e68b82d7ad7da",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1006,
+    "question_sha256": "119c7fa565c1b1c1b570b5a442e039df3a79a7e0f742b6dbec91fa3c6e18aa62",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1007,
+    "question_sha256": "accfb5d27f66be5f40bc037781b5e6b6c4ba3242855da7b98db2968bd4726195",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1008,
+    "question_sha256": "be41b11125f0b2f11346df626289884a7bb9e1f7d0fb70715d4f7bbc0a23dc64",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1009,
+    "question_sha256": "92d86dfb40d21f66bf2ed9a4698ef2ad1edff32d8129be38e99060c6cd6c1a8f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1010,
+    "question_sha256": "fbfc3a867ac8e3053ae76ba923953d8ac63abf5685cab769385a80c8e75b4f0c",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1011,
+    "question_sha256": "b4652e837fc0a99f2b28a8ef07d25a58ac4dd08570ebf00360e15e530f003bdf",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1012,
+    "question_sha256": "4ecd0e7ca08d0bdc8d7e9d081957f17d0589a2d1a1b7aee23ab88cc8da934c7b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1013,
+    "question_sha256": "874fd1acb134cb63ad1b2279e590c7e03e1ab7925c300f97e8cf8d735ae4a57c",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1014,
+    "question_sha256": "eccc3e10b4f7b0b150bfd58163b695821d5d5f7674410c8b9a01965071c06d6d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1015,
+    "question_sha256": "190bdd9e39a91b45a3a6075ade8511b15a240edcdda55039793715a8001c1c31",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1016,
+    "question_sha256": "371cac71088bf513b2f0d86822dbc942a03075fb5ff30ffe4c6467e658abf141",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1017,
+    "question_sha256": "451fbbccd8dbc8652d10505dbb45b85f4378d482a0f472a24e9a196837dd9196",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1018,
+    "question_sha256": "08a87df88d27aa1bb67e5387ddb7ab247267257db8909324627f22c721235045",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1019,
+    "question_sha256": "37dcf32c6b9650cff90510503722ea4ea0ce6d481af7720e8be8bc044788f583",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1020,
+    "question_sha256": "d41d34e5fbf9b5ce6bcfb14918aa3b7e60aac473e662ba8c8e4286062ea40602",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1021,
+    "question_sha256": "d6a24e00b911d07e4ba8cbd0b38c6e8d63a2286e1b8e812a919c6b43d0a4224e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1022,
+    "question_sha256": "8f7a0def22f7692f0d09c8a9c1a482a246207c18063b2f3a1fd3ea38960db473",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1023,
+    "question_sha256": "654a874e4ec7ea0ad8f3b199968865ab247df5dfb3fb664ed5dfacf65de38a35",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1024,
+    "question_sha256": "2013798e13ba15623a70b344e60dbd5f75cd32c5ca217fd873fc9bb10a825476",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1025,
+    "question_sha256": "30744dc6ee8fb32f4508f98498ce11149abf5f49a0fa1665b1adcf1cc16b3e85",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1026,
+    "question_sha256": "ab1c2e4f087baae8428876235e41f42ffc37cf24a7193bf482a2ee511c3bf1b1",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1027,
+    "question_sha256": "bb62a51fd63839c9384fb548eec5409daa48095e66288692bee3d1b102489aa5",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1028,
+    "question_sha256": "125bcc6ad97a84e2924ceddc46dbec9de210203cc4de29929b922f1185b1bffa",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1029,
+    "question_sha256": "e6fae9c61a7cc43b7cab0634415323205563e73607fa6c0d90c95f7fc891d785",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1030,
+    "question_sha256": "1233df59eb7bf6162e79389c2cd4d3c4666327cf3c27a0d83f43caf62ade17b0",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1031,
+    "question_sha256": "ca3bfe69aa116b5c2ee53db5ad8939a5c06ac0223693f07f30af0d8041024a80",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1032,
+    "question_sha256": "9360128d4566e0ff7a4882c30ae2cd28a8da3957806a0ba953a14122d02660ca",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1033,
+    "question_sha256": "215cac3fa6324262fddb34b788b320ce39134eef163d7f0c6602588e3c387e1f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1034,
+    "question_sha256": "5d8f8f78c27d8e84cceba8c11a1824902a08849e5a9db609f6e2bcdac3f53621",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1035,
+    "question_sha256": "ef16e52efc72d7c9658767b90fc26c0992c7355153f42fc7fa35773781c68d9b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1036,
+    "question_sha256": "89f07abad904e8a1a83dcb60d93eb714c98f2d02d4829cc48f096e878c205ca0",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1037,
+    "question_sha256": "e5303af88a38fe9baecb45159f42dd77c1e9fb70467a715aad1ec5aa17161c01",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1038,
+    "question_sha256": "7cd3e2134306cbea8c4dff76b5ade9010a2c9a83146a937d8348cadb0a699072",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1039,
+    "question_sha256": "0b73de676be29c87dd85e8164da134c15120ea333e74036888506142eeec9c5d",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1040,
+    "question_sha256": "66b88819d4a1aa5d2a8b826723aefdfb48d1d3f622e9a7746e86f183c101ecf9",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1041,
+    "question_sha256": "a242929f92f085ceece8844e11520daae8723627c21c6ecd41f6cc4793e808c6",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1042,
+    "question_sha256": "32243db82b271643ba7c967b332db27c35aeb89cecbb28bf1dbea2f17588a164",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1043,
+    "question_sha256": "68aea64c6f882917287f55364623b9d6b0115fc15b31f3fb506e21ac9b0ebb53",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1044,
+    "question_sha256": "29450c344e74ec5a7dda44b39974b8f89390a37f4149c86057414c4420cdc344",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1045,
+    "question_sha256": "c4ab839e73df7de833710e0a1dc996bc4cbb8e4d1debc30e8d89ddf00666fc97",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1046,
+    "question_sha256": "beec300dec4e87de95ca35329086c077d6eccd1d0ca2d9c263fe4fe402f63fa5",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1047,
+    "question_sha256": "87b8e3751f985ff89b0650c6a6bbccb7d7bf344b91bf9cf6a386a2f0f3efeaa3",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1048,
+    "question_sha256": "44a059fe2a9bbe691468a71beccafd139fc205fdd90aeb314b189b2811c68a03",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1049,
+    "question_sha256": "e1494f0bbd5748fd85d0bfc1fdd47142b4bacb72f82f105006ecad6105a3b3ac",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1050,
+    "question_sha256": "822672079a8b2b5090944c5021765c7e07c87871b46b3847605b4d77f2b6dc17",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1051,
+    "question_sha256": "21f26b7e3461c3628507299299658ccf8c071079efe56429bdf62c464affc89d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1052,
+    "question_sha256": "b1d57737f184caf1b1d66a600adc00e76fd638679d43ea4da5c065ef7b871a78",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1053,
+    "question_sha256": "89007d1c397dcca46d390482d9f99d2bd68b2f2c926c6a007593193b149140f6",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1054,
+    "question_sha256": "6a0b9b1d8001dcbdc28c141d4b1a9340ec3c388711c1dab70e7adcaeec71a432",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1055,
+    "question_sha256": "6d23740e9a28388c35fc37ecca9210f92ba72a667f3826aa1640e560e99db4c9",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1056,
+    "question_sha256": "dacc10865e0a9eacb58c01f3e74edb3ee4988cc26590e7acadeef12801d0bc4b",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1057,
+    "question_sha256": "5c1e46654505ff6e4782789cf9b8a425b1af9aeb259b6980ec6eb52b1b5a6f91",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1058,
+    "question_sha256": "a77915f5dd4d154802b9dd8e02034bbe3c5d52795ff3c8c329e3abcfe7c3e696",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1059,
+    "question_sha256": "b72bac6a6720d78584ae8837561c7ce37b098a95dd46bbc529b4b176fa4a025f",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1060,
+    "question_sha256": "fd264e4653f6756211f7e93de37412b5870c993444a8a84c6115bf273ec074a4",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1061,
+    "question_sha256": "c639136ceeaf5e8a0f09287a633c66236731805ff62fd845abb40f6bdfb7e4f2",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1062,
+    "question_sha256": "c0f9ff91348bfdad33c940ff8cbbcba4ba1b1bb2bf083891ecb3c6125152a968",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1063,
+    "question_sha256": "16c0a7ec7505d7cf462f8bb20a4ac444fb426819f50de8d5702c184d0d60e584",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1064,
+    "question_sha256": "fd83092a47c556d7ccfaa434a843e9cfeb43886bdeef05bf1e8d8eecd7836365",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1065,
+    "question_sha256": "0a42ed4e8d430c29fc0a647dc27e790bfbe05023f0096025d347d585f1ff2896",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1066,
+    "question_sha256": "93bb820284697efee70c745a74a8358838802f37b83b7f74c87fdbd980b30bc8",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1067,
+    "question_sha256": "12b233c42af83b5962bc9f14c79ce60bc511f7de6bc6b36062e9dcad91f4fd7a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1068,
+    "question_sha256": "307ae15584959bcc4e6e46b44a790a6462e400019302ac8fcd886df3120fad91",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1069,
+    "question_sha256": "23e7c353f66be1b7488dc1bc01723b0e70448d2f36fbedc980a1f68412588435",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1070,
+    "question_sha256": "3d0e57ecd1f548034786def030cbc862da9687b5390710f4f2809380aaba0c07",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1071,
+    "question_sha256": "db6a4a9302e1efabffa78282997f95c001421a216a2d4940d14cdfd3b2f5a7df",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1072,
+    "question_sha256": "8e1f34baa441cbf06ca88553e7517f34e27d97a922f9712331becdfdcd891a6e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1073,
+    "question_sha256": "dd2c10d5aabb53b114322e162e9c20debf5eae9f0c073964a97e64a62cb961b8",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1074,
+    "question_sha256": "2900bfbc55b651d053dbc395ff61112681de73db3f51a0db6c421e6ebf5842d3",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1075,
+    "question_sha256": "a712791ae5ce4bcca5a0837f3bd3f06c34a9a66f0a25a33e0605b482e07ebf1f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1076,
+    "question_sha256": "1ddc9d858e8a9e7549e48ea71bb1a28e00cee51a75f0eaa2bfd250c74a642122",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1077,
+    "question_sha256": "d096355f58e85d7709fce9277c799f752d2e4ab6205d0f102eea06bc25a8c39e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1078,
+    "question_sha256": "2d746a615be916b29601cf0407b99565f6f54fe54cdbdb1f0140a78a8a176df3",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1079,
+    "question_sha256": "f1529f5e99681d6afb758c2e58bc006781ed1f9cd8025b92effe0f1945a4a9d5",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1080,
+    "question_sha256": "60c02c3ceac43d731d2429aa5f96db5d1b8515f5de29f25120b5ea8bcfe74c26",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1081,
+    "question_sha256": "862e1bee1c806ce4fc4a67fc52bd897a16353eace446a4a8a793fea8c12becc4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1082,
+    "question_sha256": "d84ee9fed87b10e438ba6960019e22f824f14aed7d554e241a2e998275418b47",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1083,
+    "question_sha256": "17a60564bcf889419b4e393412fecdf09df93bb67e8879a09b68544cea1b71fb",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1084,
+    "question_sha256": "75a93da1a8bde9b106f7271f797fec30a76b7367d445a1c0c24a19846651ec20",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1085,
+    "question_sha256": "492ca219718c6962ee4e38a04f95c716390b473467b14ed274b9eab343ab6cd6",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1086,
+    "question_sha256": "65c0b9a4cb27ac8b30a01277ef5738256a2b15194176712855db9bc1e5dd2c36",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1087,
+    "question_sha256": "52847b322244d7dfad9e2dc2ca4a90a8f9e595f2896f50ff50268cc8410abc3e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1088,
+    "question_sha256": "b4f91d46622de38b9b88bf3f40ec8f3ad464cc5d027df4404bf7671826a424b2",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1089,
+    "question_sha256": "124f2cee431822638bd9d6dc29367968b40eeee2796d298fc9e20e8df9b9a79a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1090,
+    "question_sha256": "9068635d48b0c4060cfa7cfe53b7f60cb5ca90819bee5f1afdd4d17586587092",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1091,
+    "question_sha256": "48a205c57e82ae6685847bee28a1bc66094cbc1a142a47d131e1f6cb8fde3d05",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1092,
+    "question_sha256": "6cb1fe71eb6608044a94886f928a2d24c6b7a30f5f299b244265b84e537b6a43",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1093,
+    "question_sha256": "498c5cd75fefb7ae85ec19f4198d0e0752ee5a6b0cfe0dac0a9559db96031885",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1094,
+    "question_sha256": "eb5160f1d71ebc33b01cfded88fb93217ad1ce56c1d8a1990acc6ed96def40e4",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1095,
+    "question_sha256": "86c418921def7b26d1d99daf1f701f49bda1719ad5dfe20eb7d6785da26cf59a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1096,
+    "question_sha256": "dce7e06737dc2213391bef0e9c3bdda103eacdb59fd611c1e96841c02b925070",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1097,
+    "question_sha256": "c7f7c82f4785d179ec0399aac0befa52e1e734e6668040c828df2e89a11cea95",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1098,
+    "question_sha256": "b281437eefe1bdb97dc1ff4cd41991cc0c283aeae5654b58bf2ac25d4ff36a47",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1099,
+    "question_sha256": "cc13632c8dfcd55aa4de839677a4ee59c4e1e06994490c7afe07b1c7e0fbbca5",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1100,
+    "question_sha256": "3d2e610081761e57ab3de7e2adbe4835fb814820f0383f7c0ceeac1c67fd7857",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1101,
+    "question_sha256": "94339e329749bf6d78cd0a3ad738eb0015ab243765b0c3dff2899afc8f97660b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1102,
+    "question_sha256": "1cb79020d00d8cf973992845e27de0e7af9c022f587c8529b0b047a5eb26bcf7",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1103,
+    "question_sha256": "ee2cd171a83df62c83238322bed804ccdf5dc6e866fa05f07e4bd70b09140de4",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1104,
+    "question_sha256": "14bf7a38a8e476f668b25d8157b91ae062ce39122d37bac99af5aa2189e0447d",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1105,
+    "question_sha256": "4052b854e27d24a2c657917ad92febf670825a615de9935ea5a09beb44ef92ae",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1106,
+    "question_sha256": "209c3927c1a92549aa6f79358f381ce1a1c77c9330f37d3424518e666fc2ca91",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1107,
+    "question_sha256": "4d69805130fcb41274563e17b7bfd5346281fe3c9eea1012d1286a3ed897d683",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1108,
+    "question_sha256": "d8711d1cd598df75bfadd27fcf81409b6cd22035e1448546625e4c03f2273585",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1109,
+    "question_sha256": "fea2a0c5afcde06d9d6d7e7035b05c0c2d66c628e353ce3c602388b898120a69",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1110,
+    "question_sha256": "275d3c42aafdd535c1fd82dc88ce37fe265ebfc34a12b905038fad10563566a1",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1111,
+    "question_sha256": "b39c2f44923deb2c5632bdaf554c997b27aa92f6d940537d3062e64ec473859f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1112,
+    "question_sha256": "1e26e87011f2f7a52662876434fbabada516525b7436ca28ae319bec20ddc998",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1113,
+    "question_sha256": "a514dc361f6c842033a9280c526e531ae7c40ce662851ef630060e4ecdb4a959",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1114,
+    "question_sha256": "f316b877b1b145d6316a3dc767ed8cb8b3bdeef6a813ffc3440b9dfd9b142c5a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1115,
+    "question_sha256": "97b2410242ab4588fd5e1f223ef155a1e4d0156b6b984e751138d9ef24d6ab2b",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1116,
+    "question_sha256": "83b9cf8ff6c87183b7be259119255dfbdb1e595fa751069891a11e8c9bb402b5",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1117,
+    "question_sha256": "e47256b340c53cc266dfd97e411bba0e57b359d4902cc439dd7a9b237b112f22",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1118,
+    "question_sha256": "1b8059b82230dcfbd9c609587d274633d42f498a0d2fcb09be67c06be8df8146",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1119,
+    "question_sha256": "0e6c42698d6c6252e08ba2e43eadaaf7882b6c36bc09cf4530a2340c358fbb08",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1120,
+    "question_sha256": "11d53f0deb108fb12cfbac79d5eb054fa3713c7b22abf6e3e66973378b814b00",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1121,
+    "question_sha256": "3e676d241095479be81cd7f509e112de9f6b8989f57057d8d370425e738502b7",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1122,
+    "question_sha256": "8ab75261ea9372ca8fbf875e65cab5ae87909b98d1538d59f0efc7c81e9bbb05",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1123,
+    "question_sha256": "99f0562b014df11983e503a5214b6296885b82b4bfa5a5c062a008b170cc6a27",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1124,
+    "question_sha256": "77ff909bf841b21281f1a34d26aeb8fdad0094f61bcce64b1a104ae6d03f4058",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1125,
+    "question_sha256": "7756ccd2705249c30b644ad225cb6827f57aa7e30060c39134f5df77bfed218b",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1126,
+    "question_sha256": "aeb97ff46c873452b3a1d76f11178e87d6d161cacee139983c72c8fccdd4eb1e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1127,
+    "question_sha256": "eb63c1c97caa57c8032f969f94578fe7bde11ada86f739d44a9e85c6fcf6451f",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1128,
+    "question_sha256": "1807629bc7931d20d6a5e6a1a8aa52fe917e6ff96aeff47210873865f4f8f8ac",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1129,
+    "question_sha256": "1f0600e08bf006161283ef1a5cc3447ab8090cbeb553365c136aa7801085cb83",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1130,
+    "question_sha256": "8e45d150baf9e6061ce30bbd66bd0f0e57fc6adc05d427a11805b70e32a7cbba",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1131,
+    "question_sha256": "d8379998dee6baa47b7d1ff343bdadf763d8d131ad2f1216534ce98f08ecc72e",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1132,
+    "question_sha256": "393bf07c6f7ea268823a397217051f6da829b9c9af374c992318085c1e9912d4",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1133,
+    "question_sha256": "e6c0948fa3454b5dbd6ac88eaff911e02a76c61832111c57a5de7850700afc12",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1134,
+    "question_sha256": "8353abd23e90987cbccd4032c002fed20deb54cbb661d901174ae928443b8783",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1135,
+    "question_sha256": "25fc2af8790a26f2caa67afef9bb9ab8035ef84636f3f1c929017f2e108dc4ff",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1136,
+    "question_sha256": "00cddeaacc05b6e032f2afe1aed598cbcb04e6d3a583851867c5e9b4fb4e7a45",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1137,
+    "question_sha256": "cbb69de6aea8006fe9dbfa7a93d53db9dff0f1c0236a418a79bc18a0556fd5f7",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1138,
+    "question_sha256": "1da116b18e3451ad0f6357c15425219e27781d4287230aeef1eb27a76fe333a7",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1139,
+    "question_sha256": "bd760cd21f7ad216df5cb8a60d738852c50dc0d51882c3f033e0a54ccdb260a4",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1140,
+    "question_sha256": "43f509f41cc99345f2645c13d355f9e09635fbd0c1d26423314c637e750303fa",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1141,
+    "question_sha256": "4a6548544c9908a8d53e535ef42ff337ab796faab5897b502dece251e0c8f32b",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1142,
+    "question_sha256": "2bfafae0732a4030d883ac73b042465df3307a01880f65a64f466163bb62472f",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1143,
+    "question_sha256": "c7765f65a8f1655e0ff6591858b34b388cd938b36abea735f7b33c26647f6f9b",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1144,
+    "question_sha256": "be4839ef97701ab515a77d74b3310ccce5ad407b937e3f9c6a17aab23ec61fe5",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1145,
+    "question_sha256": "18c4c837c782d0b8129629a835108303dc95f94f0daf93a2fff5cefb34b8f3f0",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1146,
+    "question_sha256": "5baa3c2ca3eddf1d26e8e262de30d13d9d53fa49c7ad7a56c35ea50f36c00017",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1147,
+    "question_sha256": "9e6a04be342c6f7b3d39bbfbf281d7617208955a90e7da8944e431657f836702",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1148,
+    "question_sha256": "aa82dad3c359b46884ccbc558a89eff4199b53b516dd7e2768c309fa80b1248a",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1149,
+    "question_sha256": "1c5b7f6fc5654405b5ad5549471fe24d09cce99df589a141c744b3eeb46a0d58",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1150,
+    "question_sha256": "679f672342f91abe6fcba1ccfd9110ed5b2cfdc12bbf4bb9a656c7b1c2d36e2d",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1151,
+    "question_sha256": "e2ae0e0066d04a42c8c6e6e4e98c4e11e68dd1b0f112c802394b054fb1080dae",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1152,
+    "question_sha256": "ea03a33a79b5a7056614cfd1431dc7fb34a1aa74feb792f0683b059e0c8fc9d6",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1153,
+    "question_sha256": "99d0a35327cdc6de1e16b5f150effbd18de8a15f1a2178f40f69f894c6865920",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1154,
+    "question_sha256": "83402ff276c4b018734bbf84cd2ff79a9f854f68358c3ae099a4aaf2f386c75a",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1155,
+    "question_sha256": "699cb8a2c96eeef1a676b03babb842603719a47adc2a5abb975c59e619c7ac97",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1156,
+    "question_sha256": "306a90aaa1f12f891fa18466e6ee46506885490723bd2ddb8146d18c1c549b2f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1157,
+    "question_sha256": "ed03873ecdf4773f3d5a72c9fe5460c8bd7e705f3286624958eaf2faa21425e5",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1158,
+    "question_sha256": "b6ad9657822dd591975ee928ddfc996f4736313319edeca032b7416dcfa211ec",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1159,
+    "question_sha256": "a30fec19f0ade4eb66e0c6641790bd9109086878f5b4d2fff8309b66d9c3e4bb",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1160,
+    "question_sha256": "9206f8e1eaed6b22211f1a20f572415571af81b0336bdb2d19c46d614f54c42e",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1161,
+    "question_sha256": "7fc7d37c911b384811467b942628147ea04a4ddf9a2799b3af4975c84e8e17f7",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1162,
+    "question_sha256": "8005539ce4f47c4369005700cbc63b74e38725ce637f8b85623324688166b7fd",
+    "gold": "c"
+  },
+  {
+    "sample_index": 1163,
+    "question_sha256": "37b10dc287fde61d923929c177056d98eeca97d20289e8a9a658b98685daf360",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1164,
+    "question_sha256": "1de94b484665a03e6bbb78dc2842bb4142bd5524e0cbf8169bb360811662efb9",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1165,
+    "question_sha256": "d78b92fbe31194fcf35d9e2cd423b3ab0707c59613f4edf47db4b969d47e25b1",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1166,
+    "question_sha256": "0699b82b0bc41947d533460ab148c591bcdfc3e8cf910acc21b0671a1dc4d259",
+    "gold": "b"
+  },
+  {
+    "sample_index": 1167,
+    "question_sha256": "fb672e0b4e5c68bc77d20839858f2ba864512f45d65e37f15e6feebd579e3f1e",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1168,
+    "question_sha256": "ec8ee990443c3ed25d3b4b8a80bf961799cfdabb2b4dad7258cbf1630cae119f",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1169,
+    "question_sha256": "416c34208fccdd3c42b68fd7b604c8f0b03ac2799f2320e74c2396815ea74423",
+    "gold": "a"
+  },
+  {
+    "sample_index": 1170,
+    "question_sha256": "19e8fe595bef17ebf46c7890518e3c1731f63cd31de4ba2c2c1bdb8c2735b682",
+    "gold": "d"
+  },
+  {
+    "sample_index": 1171,
+    "question_sha256": "f041226547d175f25eb2fb5490941b86943f1b655d5eee8ee0192be0431c0744",
+    "gold": "a"
+  }
+]

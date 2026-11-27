@@ -1,0 +1,63 @@
+{
+  "expected": 16,
+  "reference": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z",
+  "completed": true,
+  "methods": {
+    "int8": {
+      "samples": 16,
+      "correct": 15,
+      "baseline_correct": 15,
+      "gained": 1,
+      "lost": 1,
+      "accuracy_delta_pp": 0.0,
+      "mcnemar_p_exploratory": 1.0,
+      "parse_failures": 0,
+      "nonprofiled_handoffs": 45,
+      "aggregate_wire_to_original_bytes": 0.531386651598131,
+      "aggregate_original_bytes": 2932457472,
+      "aggregate_wire_bytes": 1558268757,
+      "mean_encode_sec_per_handoff": 0.01399170168572002,
+      "mean_decode_sec_per_handoff": 0.006129775610235002,
+      "mean_total_inference_sec_nonprofiled": 39.114323892444375
+    },
+    "int4": {
+      "samples": 16,
+      "correct": 15,
+      "baseline_correct": 15,
+      "gained": 1,
+      "lost": 1,
+      "accuracy_delta_pp": 0.0,
+      "mcnemar_p_exploratory": 1.0,
+      "parse_failures": 0,
+      "nonprofiled_handoffs": 45,
+      "aggregate_wire_to_original_bytes": 0.281386651598131,
+      "aggregate_original_bytes": 2932457472,
+      "aggregate_wire_bytes": 825154389,
+      "mean_encode_sec_per_handoff": 0.022868679795000287,
+      "mean_decode_sec_per_handoff": 0.019280275122986898,
+      "mean_total_inference_sec_nonprofiled": 35.10134147182107
+    },
+    "latent_int4": {
+      "samples": 16,
+      "correct": 14,
+      "baseline_correct": 15,
+      "gained": 0,
+      "lost": 1,
+      "accuracy_delta_pp": -6.25,
+      "mcnemar_p_exploratory": 1.0,
+      "parse_failures": 1,
+      "nonprofiled_handoffs": 45,
+      "aggregate_wire_to_original_bytes": 0.4115018378005654,
+      "aggregate_original_bytes": 2932457472,
+      "aggregate_wire_bytes": 1206711639,
+      "mean_encode_sec_per_handoff": 0.02514215169681443,
+      "mean_decode_sec_per_handoff": 0.02198477288087209,
+      "mean_total_inference_sec_nonprofiled": 38.79960083489617
+    }
+  },
+  "baseline_control": {
+    "count": 16,
+    "exact_matches_saved": 16,
+    "correct": 15
+  }
+}

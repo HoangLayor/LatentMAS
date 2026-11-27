@@ -1,0 +1,3 @@
+mode,paired_samples,gained_correct,lost_correct,accuracy_difference_percentage_points,paired_bootstrap_95_difference_pp,mcnemar_exact_two_sided_p,raw_answer_exact_matches,latency_ratio_vs_original,latency_ratio_bootstrap_95
+rebuild_handoff,128,1,10,-7.03125,"[-12.5, -2.34375]",0.01171875,2,1.279926027121277,"[1.1606675230785315, 1.4232835955815917]"
+no_communication,128,3,5,-1.5625,"[-5.46875, 2.34375]",0.7265625,0,1.7081595474763442,"[1.533279689713315, 1.9161806909810635]"

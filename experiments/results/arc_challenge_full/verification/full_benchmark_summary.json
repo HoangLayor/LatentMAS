@@ -1,0 +1,52 @@
+{
+  "updated_at_utc": "2026-11-26T13:34:00.362269+00:00",
+  "expected_samples_per_method": 1172,
+  "all_complete": true,
+  "results": [
+    {
+      "method": "baseline",
+      "samples": 1172,
+      "correct": 1072,
+      "accuracy": 0.9146757679180887,
+      "wilson_95_interval": [
+        0.897295919647129,
+        0.9293461354602522
+      ],
+      "complete": true,
+      "failed": false,
+      "inference_wall_sec": 44639.14627421275,
+      "output_tokens_including_eos": 975649,
+      "parse_failure_samples": 49
+    },
+    {
+      "method": "text_mas",
+      "samples": 1172,
+      "correct": 1107,
+      "accuracy": 0.9445392491467577,
+      "wilson_95_interval": [
+        0.9299245049396895,
+        0.9562493854120507
+      ],
+      "complete": true,
+      "failed": false,
+      "inference_wall_sec": 159483.12157720327,
+      "output_tokens_including_eos": 2323211,
+      "parse_failure_samples": 1
+    },
+    {
+      "method": "latent_mas",
+      "samples": 1172,
+      "correct": 1036,
+      "accuracy": 0.8839590443686007,
+      "wilson_95_interval": [
+        0.8643556451789554,
+        0.9010536651056571
+      ],
+      "complete": true,
+      "failed": false,
+      "inference_wall_sec": 51201.85475673713,
+      "output_tokens_including_eos": 549967,
+      "parse_failure_samples": 65
+    }
+  ]
+}

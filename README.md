@@ -1,3 +1,5 @@
+> **Research branch:** [Kết quả, notebook và hướng dẫn thí nghiệm](experiments/README.md) — baseline, KV ablation, compression, Q-KVComm/PolyKV/OBF và C2C.
+
 <a name="readme-top"></a>
 
 <p align="center">

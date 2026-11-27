@@ -1,0 +1,518 @@
+[
+  {
+    "type": "file",
+    "oid": "9e26dfeeb6e641a33dae4961196235bdb965b21b",
+    "size": 2,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/aggregator_config.json"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_0.json"
+  },
+  {
+    "type": "file",
+    "oid": "cd31aaae6e28b1c427fae31a910e398f4694d0ca",
+    "size": 34145223,
+    "lfs": {
+      "oid": "b3ffcb1bcafd9595b3cd42c01e50fc1f812a04aa54e7804b7fb2dbe67ef36462",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "5ffc93a9220c1758ce3e2908f4e29283157e108a21b1d78bcdc149c399bcf9bd",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_0.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_1.json"
+  },
+  {
+    "type": "file",
+    "oid": "c163e4d826f4675d4ac8398121ef5e20707b6897",
+    "size": 34145223,
+    "lfs": {
+      "oid": "81830bc38f9d8600e30cc91ef23657c14201659eb68985342fc0d99f4b2288c8",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "87e211c7e302e0b08c18a553bc8f78bad71bf62633ffabdab28f4debc1c6021e",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_1.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_10.json"
+  },
+  {
+    "type": "file",
+    "oid": "f8464a53735c0a13c7979b438f50003ff0eb7a11",
+    "size": 34145260,
+    "lfs": {
+      "oid": "50fd2c2caf3bae0c61b110e67f07ec98ff8619d5c3e2c11fb33ce0c3dc53f886",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "f6b145bc4a65107533042ca8110c6a8b010b75553010de61787bb758734d471c",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_10.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_11.json"
+  },
+  {
+    "type": "file",
+    "oid": "d30db30424676f6c14863010323f528a6ec660aa",
+    "size": 34145260,
+    "lfs": {
+      "oid": "17558797306549f27317d41ff5b73f74a59db34d7503bc62e854c35df8e2315e",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "5334205e9dcd610257c378f40e80abd0eae1dc0663df606755ccbeee530bf82c",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_11.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_12.json"
+  },
+  {
+    "type": "file",
+    "oid": "580da927c44b67eb9f86b2cf2c2ef7178e271047",
+    "size": 34145260,
+    "lfs": {
+      "oid": "a2623ea8cac3f49063b9f78bff9a73f6f63afceecba854b246fa1d4d9fb533f1",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "635288f71c39c4129121c381a3c04bbe4ab7dc396117fe9d63defa27ec34221c",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_12.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_13.json"
+  },
+  {
+    "type": "file",
+    "oid": "d2dfc31926a5b66888892268a4f701dc9939d64a",
+    "size": 34145260,
+    "lfs": {
+      "oid": "927f645ecd97b2a39b681d21197def470ceab26265703e8134ca3a7693debf9a",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "a6f0bd1e7136ca7ca9d5365719230980d3e3e849a12058e311f3a3797288bdef",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_13.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_14.json"
+  },
+  {
+    "type": "file",
+    "oid": "a70de354a922840202d1796c9c81406aa47b2403",
+    "size": 34145260,
+    "lfs": {
+      "oid": "4d11efdf54b2c3e9e7cef8036f98d7814bbdb3260b8701b0efbcb1d0f104f4c7",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "1cfaed24c1f792787cd09db6a748244d5938ef6261be5ee5b551aa4ad72b563c",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_14.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_15.json"
+  },
+  {
+    "type": "file",
+    "oid": "cfeb51ba158853fed13b079d1501deb8b89c3890",
+    "size": 34145260,
+    "lfs": {
+      "oid": "fa38d18285736700f298357079b05338224959d74606e3ac7586b3167e424aad",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "7a569e12c6e0de181a80b8745b1f2c75b91ab0bf4262b310b69421b47397a5f2",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_15.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_16.json"
+  },
+  {
+    "type": "file",
+    "oid": "c58282e2f4fe71979d17c7f7e7195ba84d9cf43b",
+    "size": 34145260,
+    "lfs": {
+      "oid": "9d58bda06c5f9f241ef0bba45a2f8f05a67a0794bf013989d4aea0e01765ba16",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "1a70479315df82159be9cd5925c31bb7739c411959791184ebf0a00c70845fd0",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_16.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_17.json"
+  },
+  {
+    "type": "file",
+    "oid": "94d2d35366180f94ee920c59700f61f4b3ea1814",
+    "size": 34145260,
+    "lfs": {
+      "oid": "eb2ea53b60eef83b8eddc2419b40cf9c8042a5eb04c8aa6c3f6b2aed38a8c64f",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "746c2785c98f12367989be5ac8a2d80973209a62559474b03411f64cf718bd86",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_17.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_18.json"
+  },
+  {
+    "type": "file",
+    "oid": "c77c54c13f818d2e3edf19e594c746b4c4e2ac75",
+    "size": 34145260,
+    "lfs": {
+      "oid": "ba5ccbad02cb564cc419ac2894da70f523270e9f66fcab76524def7a80c78c2f",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "fe5913fe00b6dddcbccedaf24bdeb40f2c10e6fa1777763fa2d5c7edd32a8878",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_18.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_19.json"
+  },
+  {
+    "type": "file",
+    "oid": "d41dd3d9a2df85090ac76ce7f17876b9a99fa999",
+    "size": 34145260,
+    "lfs": {
+      "oid": "e5ee9c7b28a77a3c93d00382015f122e5d2e508c36a13ab960a015e0aa241cfd",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "2beea17d24f975b5058241c2fc04e40cdbada22019cd827307f7e637bb03566b",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_19.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_2.json"
+  },
+  {
+    "type": "file",
+    "oid": "c0fc9bf6d4d85ff12eb51d72b7e6ce63b1da2a08",
+    "size": 34145223,
+    "lfs": {
+      "oid": "abb288aa8a7f6a1631d1f257950a4375287518b227ac09a98f674de84aa6d5a9",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "b96c449c5dde0f942cb3b3f977381af06e9e2655978afa0a321601b85653f54d",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_2.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_20.json"
+  },
+  {
+    "type": "file",
+    "oid": "09517184db05493fc35c93fd6b9658cc1151dbd7",
+    "size": 34145260,
+    "lfs": {
+      "oid": "9a762579f0b6362a4df71b4d04c63191d4443762fe1e44611298be7475da9ce1",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "e81229e47ab84a95fa0378f2835f4e2ae577f011ea9de78ad1812dad29be275e",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_20.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_21.json"
+  },
+  {
+    "type": "file",
+    "oid": "6ccd0cc678ed5e9da07851cec40aa09e4c58473f",
+    "size": 34145260,
+    "lfs": {
+      "oid": "7e3c97f05d6d18e4d81d2e86bc5a0516f3f004786c8afaf9c0026f36b317c3f5",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "62dcad28a730a2b565e553dfb462fc78caf2a38ce743c7b84eae49d7212adabc",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_21.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_22.json"
+  },
+  {
+    "type": "file",
+    "oid": "cd55a1b23e753e132bd12d85016f2b0ea645e292",
+    "size": 34145260,
+    "lfs": {
+      "oid": "4191d257f1392ff6a1040337f7fcf51168e1aed06103e92ab195a581752935c6",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "662bfe3c6a149602a01d7edda9e10ad724041fa1371abda8567f5bbba4b5d555",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_22.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_23.json"
+  },
+  {
+    "type": "file",
+    "oid": "50ed1f1f5a55091464fa400e7d8c46aa4f94c6f4",
+    "size": 34145260,
+    "lfs": {
+      "oid": "2784f88e57a9460cca8f2c1059e4070673137c83bbfac27ec2e38c599cfd5ecd",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "cced6032e704a95c5c0715395aace9bdc1357de273c0425792d758b53d9c5a09",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_23.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_24.json"
+  },
+  {
+    "type": "file",
+    "oid": "ea59a260e326fc8a580b20aa706a83cd19537814",
+    "size": 34145260,
+    "lfs": {
+      "oid": "ebdffd4b8c2112bd64043ea23a0f05ac5ce4ebe70bfe1302bc61743cc4d0f444",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "dcabf053f947e5c27bdaebc7cb88a628093a385aadb9835efed1ec5801aa648e",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_24.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_25.json"
+  },
+  {
+    "type": "file",
+    "oid": "0490d80ff23669e584f45c072ca12cb6c87dcf40",
+    "size": 34145260,
+    "lfs": {
+      "oid": "e058b5e22d39a240f6f016dad0ceb314a40887c7c47006fd45b883e1d6218559",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "599fb6315e671a7d5f99d81016d3b04a93e176fea9f0a16f79316919ec9c150d",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_25.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_26.json"
+  },
+  {
+    "type": "file",
+    "oid": "7d250f7d622cca4546e42d756b6c351ca54317bc",
+    "size": 34145260,
+    "lfs": {
+      "oid": "09e0fe14b7a05602f01a4d299ac39f8adac7dd4f2f729ad5f81a318647bfd14f",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "209b37c46301fa780a058fb719c2bf11c6e43f43b488e9bc5923b12c8ca11070",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_26.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_27.json"
+  },
+  {
+    "type": "file",
+    "oid": "2a8d08ed35ab4c9ab7639035395b93b0d24fed18",
+    "size": 34145260,
+    "lfs": {
+      "oid": "4e04e43fee29dda4eb5cdca463aa67a4cf9b8d076e3dcfed18ae1bebed3883e2",
+      "size": 34145260,
+      "pointerSize": 133
+    },
+    "xetHash": "fba625dbe208c2d71f339454a9244770749cdd14dfa8930ad81400ba5cdf4101",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_27.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_3.json"
+  },
+  {
+    "type": "file",
+    "oid": "ba4b9a4e317c4a32db59750eb59f6b24e96782ac",
+    "size": 34145223,
+    "lfs": {
+      "oid": "412f4da6bb70e3314b6f82b05279018a1cf8e4ba7028f76206b31b4b17d499f6",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "704cac008a2438bb68faa6123e42c5c8a9d5a972089f9cea720d57cf97f2a586",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_3.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_4.json"
+  },
+  {
+    "type": "file",
+    "oid": "772fe23642283ca4a202916a2d6e6cdb00ce7d2f",
+    "size": 34145223,
+    "lfs": {
+      "oid": "4a277663d1a631b60f28b04a09f1c8cd450c1d16cd9b9444f71feb25f9cd9ca8",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "c4b5e9d502554b9162077786751aed45d892e207e3ed9d9ae31c71b7252899af",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_4.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_5.json"
+  },
+  {
+    "type": "file",
+    "oid": "ca90478d22efd0e39d1943ff4fc2e1510c1d5171",
+    "size": 34145223,
+    "lfs": {
+      "oid": "45806b09dbfe7f4cadcead2897b4da4f269f1b13ad1edc8cd8a44d309e16cbe8",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "598449468623168061d18a265caccc6cda064d2ca9ca32f0a3c506e69c0288b9",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_5.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_6.json"
+  },
+  {
+    "type": "file",
+    "oid": "04e5c72d6db8143a7a9840b5bee6ea8b218393ce",
+    "size": 34145223,
+    "lfs": {
+      "oid": "7a1cae8c255f7e4fae5798f3ec6b2343d82bd219d8c4978edfc3dda89bee7cdb",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "1d1462a977353bba1bf929b020110cf3c5e8f1a1ce982cdbd909ac05e8c32289",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_6.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_7.json"
+  },
+  {
+    "type": "file",
+    "oid": "17f0f590115aab4cfe4cca620d27f21982d2982e",
+    "size": 34145223,
+    "lfs": {
+      "oid": "18e5261371844aa0053d8bb878767b3efeff54106b3850c4606b54872369ee83",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "dd8744fb04928c644061992ab3cee112dd49fe4b72efd116fcf368516a9f7139",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_7.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_8.json"
+  },
+  {
+    "type": "file",
+    "oid": "2e426c12ab8158096e67d08673fc403ac9b0009b",
+    "size": 34145223,
+    "lfs": {
+      "oid": "4b5bbe634334ab04c0d11f13a2f5404fa76e0471cb4f6c17dccc401df2ba0462",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "3ab479e40b16f976aac2c25720b2b46fce3bbd1c7277336a351b4885b6eab4eb",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_8.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b942eef195982b74acd5fa3d3740c3033205172b",
+    "size": 415,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_9.json"
+  },
+  {
+    "type": "file",
+    "oid": "0254bb800cf129e46bc2b4b48e126d8b024965fc",
+    "size": 34145223,
+    "lfs": {
+      "oid": "a27ebf1c12b6b05f900a996c60e3a8c465cc395716a8298eea8ec1cc2e2203da",
+      "size": 34145223,
+      "pointerSize": 133
+    },
+    "xetHash": "28c61b7a32eb4b78faa7b9514eae5e5ef1f9793e8bf8975f4440585a80c2278e",
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_9.pt"
+  },
+  {
+    "type": "file",
+    "oid": "b8855e2b55e739e458d295cbffb5f0fd35229238",
+    "size": 484,
+    "path": "qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_config.json"
+  }
+]

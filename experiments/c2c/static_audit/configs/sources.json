@@ -1,0 +1,42 @@
+[
+  {
+    "file": "qwen3_0.6b_config.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-0.6B/raw/main/config.json",
+    "sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd"
+  },
+  {
+    "file": "qwen2.5_0.5b_config.json",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/raw/main/config.json",
+    "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45"
+  },
+  {
+    "file": "qwen3_0.6b_api.json",
+    "url": "https://huggingface.co/api/models/Qwen/Qwen3-0.6B",
+    "sha256": "fa99d8194e9d882f93b3600b7a679954328ca0404f17a95f8ddd0f421ce83862"
+  },
+  {
+    "file": "qwen2.5_0.5b_api.json",
+    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct",
+    "sha256": "476bdaa6e24cd264f9f68b19674c7609cb7a2509c432a3f8c79bd5d7ae02ebbd"
+  },
+  {
+    "file": "fuser_api.json",
+    "url": "https://huggingface.co/api/models/nics-efc/C2C_Fuser",
+    "sha256": "4c947c33e587fd632a42153b327473e8cc8432a9d4b596664a0e1b034c3b80b6"
+  },
+  {
+    "file": "fuser_projector_0.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/main/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_0.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_config.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/main/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_config.json",
+    "sha256": "67e3b5d030530aa922ab1676abaed2278c74cb2c5a701f33c8f3d0962948475b"
+  },
+  {
+    "file": "fuser_training_config.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/main/qwen3_0.6b+qwen2.5_0.5b_Fuser/config.json",
+    "sha256": "e1efc0775c2c1daba6ba616576969e515aa5e7691814c2c279ddbc492df3b3b9"
+  }
+]

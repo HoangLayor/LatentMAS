@@ -1,0 +1,2934 @@
+{
+  "base_commit": "9a9e4d331eb11430bd9e64754c6b252b06d73031",
+  "upstream": "https://github.com/Gen-Verse/LatentMAS",
+  "run_directories": {
+    "baseline128": "/home/hoangu/latentmas-repro-4803113",
+    "baseline256": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z",
+    "arc_challenge_full": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z",
+    "ablation128": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z",
+    "ablation256": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z",
+    "compression16": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z",
+    "transfer_p2p": "/home/hoangu/latentmas-ablation-runs/kv-transfer-p2p-20261126T190052Z-rqkNgU"
+  },
+  "policy": "Export scripts, configs, reports, all prediction JSONL (gzip), compact provenance. Keep original raw logs, RNG/tape tensors, datasets and weights on the server. No .env credentials or third-party source trees.",
+  "entries": [
+    {
+      "source": "/home/hoangu/scripts/SuperCon/README_VI.md",
+      "path": "scripts/SuperCon/README_VI.md",
+      "source_bytes": 9916,
+      "source_sha256": "7acd323ba98f51927fe04f9fa37a0f53fb6f2b145a7ab9d0118fd705e2583ea4",
+      "export_bytes": 9916,
+      "export_sha256": "7acd323ba98f51927fe04f9fa37a0f53fb6f2b145a7ab9d0118fd705e2583ea4"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/checkpoint.py",
+      "path": "scripts/SuperCon/ablation_kv/checkpoint.py",
+      "source_bytes": 6193,
+      "source_sha256": "72cdaedf36df5ca86b2612f744db7c2166f4b4979222594f0f3194ab6fd6b55f",
+      "export_bytes": 6193,
+      "export_sha256": "72cdaedf36df5ca86b2612f744db7c2166f4b4979222594f0f3194ab6fd6b55f"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/engine.py",
+      "path": "scripts/SuperCon/ablation_kv/engine.py",
+      "source_bytes": 14358,
+      "source_sha256": "e818765456a5f6bc87bca1c5e67b9d0caf466eab7c173d1310957616f42ffa40",
+      "export_bytes": 14358,
+      "export_sha256": "e818765456a5f6bc87bca1c5e67b9d0caf466eab7c173d1310957616f42ffa40"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/experiment.py",
+      "path": "scripts/SuperCon/ablation_kv/experiment.py",
+      "source_bytes": 18752,
+      "source_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12",
+      "export_bytes": 18752,
+      "export_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/finalize_subset.py",
+      "path": "scripts/SuperCon/ablation_kv/finalize_subset.py",
+      "source_bytes": 8321,
+      "source_sha256": "dc0471b06dff949f663a8590bb36817c019b0d93e341311df19ddec7fdec8f5e",
+      "export_bytes": 8321,
+      "export_sha256": "dc0471b06dff949f663a8590bb36817c019b0d93e341311df19ddec7fdec8f5e"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/report_results.py",
+      "path": "scripts/SuperCon/ablation_kv/report_results.py",
+      "source_bytes": 10948,
+      "source_sha256": "e190d4bddb224020b10440f727cb93b28156d5602413a24acad3bb01c7940cfd",
+      "export_bytes": 10948,
+      "export_sha256": "e190d4bddb224020b10440f727cb93b28156d5602413a24acad3bb01c7940cfd"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/run_gpu.sh",
+      "path": "scripts/SuperCon/ablation_kv/run_gpu.sh",
+      "source_bytes": 729,
+      "source_sha256": "e7d36055b3ee6172837f14099447fa73a26fa1e059f3f3b0853e9267de996b12",
+      "export_bytes": 729,
+      "export_sha256": "e7d36055b3ee6172837f14099447fa73a26fa1e059f3f3b0853e9267de996b12"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/run_report.sh",
+      "path": "scripts/SuperCon/ablation_kv/run_report.sh",
+      "source_bytes": 373,
+      "source_sha256": "56bb8b92bf6b26cf6ea7a1f45ccab06be12c59c4fb2a9a11078d5948acee86b9",
+      "export_bytes": 373,
+      "export_sha256": "56bb8b92bf6b26cf6ea7a1f45ccab06be12c59c4fb2a9a11078d5948acee86b9"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/submit.py",
+      "path": "scripts/SuperCon/ablation_kv/submit.py",
+      "source_bytes": 14208,
+      "source_sha256": "52ca0836c35e6f9c44e38062bba7cbf24954da78a28b1841688f9bae6716a13b",
+      "export_bytes": 14208,
+      "export_sha256": "52ca0836c35e6f9c44e38062bba7cbf24954da78a28b1841688f9bae6716a13b"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/summarize.py",
+      "path": "scripts/SuperCon/ablation_kv/summarize.py",
+      "source_bytes": 27594,
+      "source_sha256": "4e2a4d7cce102d85b91f11d67e393541a018359fc3617ebe52428c35c65f77ae",
+      "export_bytes": 27594,
+      "export_sha256": "4e2a4d7cce102d85b91f11d67e393541a018359fc3617ebe52428c35c65f77ae"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/ablation_kv/test_ablation.py",
+      "path": "scripts/SuperCon/ablation_kv/test_ablation.py",
+      "source_bytes": 15167,
+      "source_sha256": "928e8f603f0a76d5c84d8e04f602a5ed0e6a27e58e7ef88393d1f688a04ad8a6",
+      "export_bytes": 15167,
+      "export_sha256": "928e8f603f0a76d5c84d8e04f602a5ed0e6a27e58e7ef88393d1f688a04ad8a6"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/config.env",
+      "path": "scripts/SuperCon/config.env",
+      "source_bytes": 1868,
+      "source_sha256": "d54df95228a567dd993a4ac551c214bed8d2c6f7fe698671fe9a2c6aa474f450",
+      "export_bytes": 1868,
+      "export_sha256": "d54df95228a567dd993a4ac551c214bed8d2c6f7fe698671fe9a2c6aa474f450"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/config.env.example",
+      "path": "scripts/SuperCon/config.env.example",
+      "source_bytes": 1868,
+      "source_sha256": "d54df95228a567dd993a4ac551c214bed8d2c6f7fe698671fe9a2c6aa474f450",
+      "export_bytes": 1868,
+      "export_sha256": "d54df95228a567dd993a4ac551c214bed8d2c6f7fe698671fe9a2c6aa474f450"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/config_arc_challenge_full.env",
+      "path": "scripts/SuperCon/config_arc_challenge_full.env",
+      "source_bytes": 2086,
+      "source_sha256": "038324f608c997b5ca62760747e2e79d2b9301b7304c1c58391c4fc2b7daa74d",
+      "export_bytes": 2086,
+      "export_sha256": "038324f608c997b5ca62760747e2e79d2b9301b7304c1c58391c4fc2b7daa74d"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/job_runner.py",
+      "path": "scripts/SuperCon/job_runner.py",
+      "source_bytes": 15900,
+      "source_sha256": "0a549d625ef14112087db9befad575607bf9f3840a07977a3dc9d271275993dd",
+      "export_bytes": 15900,
+      "export_sha256": "0a549d625ef14112087db9befad575607bf9f3840a07977a3dc9d271275993dd"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/TRANSFER_README.md",
+      "path": "scripts/SuperCon/kv_compression/TRANSFER_README.md",
+      "source_bytes": 2338,
+      "source_sha256": "881c113838d92b5538ed8903fe50fd73330a8b7aa6f00437ce126979db2dedd2",
+      "export_bytes": 2338,
+      "export_sha256": "881c113838d92b5538ed8903fe50fd73330a8b7aa6f00437ce126979db2dedd2"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/codec.py",
+      "path": "scripts/SuperCon/kv_compression/codec.py",
+      "source_bytes": 8021,
+      "source_sha256": "c97a6ca132fd4f9da6013764b08af534aadac12c155d25104cb37ad1b62748a2",
+      "export_bytes": 8021,
+      "export_sha256": "c97a6ca132fd4f9da6013764b08af534aadac12c155d25104cb37ad1b62748a2"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/engine.py",
+      "path": "scripts/SuperCon/kv_compression/engine.py",
+      "source_bytes": 10930,
+      "source_sha256": "3281fffcc13fce4b7967555f46fd3a8f4632b542debb43657a7e2dd5df145e4d",
+      "export_bytes": 10928,
+      "export_sha256": "e399fec8a0703b6dedf0324cc5ec2969ede85f756aa4166b95f58baff86ca09c",
+      "export_transformation": "Portable notebook/default path, refreshed report index, or trailing whitespace cleanup; historical source hash retained."
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/experiment_support.py",
+      "path": "scripts/SuperCon/kv_compression/experiment_support.py",
+      "source_bytes": 18752,
+      "source_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12",
+      "export_bytes": 18752,
+      "export_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/gpu_smoke.py",
+      "path": "scripts/SuperCon/kv_compression/gpu_smoke.py",
+      "source_bytes": 1305,
+      "source_sha256": "6f96f4ffddfb648a04c04fe859b2de2f4036f141523aa76eefcad048f7fb9f17",
+      "export_bytes": 1305,
+      "export_sha256": "6f96f4ffddfb648a04c04fe859b2de2f4036f141523aa76eefcad048f7fb9f17"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/prepare_transfer.sh",
+      "path": "scripts/SuperCon/kv_compression/prepare_transfer.sh",
+      "source_bytes": 1327,
+      "source_sha256": "e07acd3c0c459a510d7e4325859a9f6390a7a141e92dfe94cfd4bdf07313e31b",
+      "export_bytes": 1327,
+      "export_sha256": "e07acd3c0c459a510d7e4325859a9f6390a7a141e92dfe94cfd4bdf07313e31b"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/report.py",
+      "path": "scripts/SuperCon/kv_compression/report.py",
+      "source_bytes": 5648,
+      "source_sha256": "b40121cc2faf4a0c646a0b9de4852bf162c2ca9ecbb6376a2fcd775020cab470",
+      "export_bytes": 5648,
+      "export_sha256": "b40121cc2faf4a0c646a0b9de4852bf162c2ca9ecbb6376a2fcd775020cab470"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/report_job.sh",
+      "path": "scripts/SuperCon/kv_compression/report_job.sh",
+      "source_bytes": 281,
+      "source_sha256": "721db0af55892b3d7edb0776a9debe39e1fed6baa0092ef6e37cbde491e510c9",
+      "export_bytes": 281,
+      "export_sha256": "721db0af55892b3d7edb0776a9debe39e1fed6baa0092ef6e37cbde491e510c9"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/run.py",
+      "path": "scripts/SuperCon/kv_compression/run.py",
+      "source_bytes": 4880,
+      "source_sha256": "4208aa0defaa73eea1f50f76399bc10af783f87a5832db5582af45e8954f4843",
+      "export_bytes": 4880,
+      "export_sha256": "4208aa0defaa73eea1f50f76399bc10af783f87a5832db5582af45e8954f4843"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/run_gpu.sh",
+      "path": "scripts/SuperCon/kv_compression/run_gpu.sh",
+      "source_bytes": 671,
+      "source_sha256": "d557430d0b308602ac5b927701b414dbd516a8eed922be2a734280942eb5191c",
+      "export_bytes": 671,
+      "export_sha256": "d557430d0b308602ac5b927701b414dbd516a8eed922be2a734280942eb5191c"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/run_transfer.sh",
+      "path": "scripts/SuperCon/kv_compression/run_transfer.sh",
+      "source_bytes": 265,
+      "source_sha256": "85ed47abcb88a4a0108d6b96160c431ebe84b115a2a7956fc78714687284a398",
+      "export_bytes": 265,
+      "export_sha256": "85ed47abcb88a4a0108d6b96160c431ebe84b115a2a7956fc78714687284a398"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/run_transfer_job.sh",
+      "path": "scripts/SuperCon/kv_compression/run_transfer_job.sh",
+      "source_bytes": 843,
+      "source_sha256": "03f90acfc7a5be9322f354b8f799250914f4b9c4ab2c529b8591d46b7c51da13",
+      "export_bytes": 843,
+      "export_sha256": "03f90acfc7a5be9322f354b8f799250914f4b9c4ab2c529b8591d46b7c51da13"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/submit.py",
+      "path": "scripts/SuperCon/kv_compression/submit.py",
+      "source_bytes": 3191,
+      "source_sha256": "3123a98991d837ea072d82cc8ecb0625a88002dad18c8dfc5ea98ebf1f50325f",
+      "export_bytes": 3191,
+      "export_sha256": "3123a98991d837ea072d82cc8ecb0625a88002dad18c8dfc5ea98ebf1f50325f"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/test_codec.py",
+      "path": "scripts/SuperCon/kv_compression/test_codec.py",
+      "source_bytes": 1830,
+      "source_sha256": "960cbb0b18a953e4fe5a4cd31384b362608f2aeada326fabcc66041d24788a69",
+      "export_bytes": 1830,
+      "export_sha256": "960cbb0b18a953e4fe5a4cd31384b362608f2aeada326fabcc66041d24788a69"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/kv_compression/transfer_benchmark.py",
+      "path": "scripts/SuperCon/kv_compression/transfer_benchmark.py",
+      "source_bytes": 13822,
+      "source_sha256": "2ce210a92795bbb0c2ca3f4a3d69845009edfdcdec8bc7ebdf9c5cd50eba65d7",
+      "export_bytes": 13822,
+      "export_sha256": "2ce210a92795bbb0c2ca3f4a3d69845009edfdcdec8bc7ebdf9c5cd50eba65d7"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/run_common.sh",
+      "path": "scripts/SuperCon/run_common.sh",
+      "source_bytes": 5129,
+      "source_sha256": "a83d6c6b5a3f63c09594d35d5018aae3911c4a0fb5bebd9e73b534bcdee41f30",
+      "export_bytes": 5119,
+      "export_sha256": "659c5b27113a78bf26b84f92c47ba92a1e05fd045a25bba2437fdf4fb62ce94d",
+      "export_transformation": "Portable notebook/default path or updated report index; historical source hash retained."
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/submit_all.sh",
+      "path": "scripts/SuperCon/submit_all.sh",
+      "source_bytes": 1479,
+      "source_sha256": "f3cd52976f5af802d814d48c3a3d98beedf6326b0e02a980b62b2e5bcaf8c992",
+      "export_bytes": 1479,
+      "export_sha256": "f3cd52976f5af802d814d48c3a3d98beedf6326b0e02a980b62b2e5bcaf8c992"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/test_scripts.py",
+      "path": "scripts/SuperCon/test_scripts.py",
+      "source_bytes": 9362,
+      "source_sha256": "5c9a28eead647435430c89d44ef9b06da3b14bf5be290c5c263628cdf35bd131",
+      "export_bytes": 9321,
+      "export_sha256": "eb02d9cfeac59da7e87b40d7e8bce75ec97661d142967890cea2e04be8d07902",
+      "export_transformation": "Portable notebook/default path or updated report index; historical source hash retained."
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/train_1.sh",
+      "path": "scripts/SuperCon/train_1.sh",
+      "source_bytes": 606,
+      "source_sha256": "a582bebabcdbf6567021e997a9b65905eb12c61bc68afb6c49e0d9df4344f356",
+      "export_bytes": 606,
+      "export_sha256": "a582bebabcdbf6567021e997a9b65905eb12c61bc68afb6c49e0d9df4344f356"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/train_2.sh",
+      "path": "scripts/SuperCon/train_2.sh",
+      "source_bytes": 604,
+      "source_sha256": "6dffe9d1aee34210d0034aa86c5373ebfcdc5708d0508e14ba32d40598c97c71",
+      "export_bytes": 604,
+      "export_sha256": "6dffe9d1aee34210d0034aa86c5373ebfcdc5708d0508e14ba32d40598c97c71"
+    },
+    {
+      "source": "/home/hoangu/scripts/SuperCon/train_3.sh",
+      "path": "scripts/SuperCon/train_3.sh",
+      "source_bytes": 608,
+      "source_sha256": "7596da669eb928dfa305910c88f1642b898f4f6d2c2769b5ed0e06296522338a",
+      "export_bytes": 608,
+      "export_sha256": "7596da669eb928dfa305910c88f1642b898f4f6d2c2769b5ed0e06296522338a"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/evaluate_original.py",
+      "path": "scripts/reproduction_128/evaluate_original.py",
+      "source_bytes": 6033,
+      "source_sha256": "db4dfb643d973e57742102e071f05dfc6c81e53bb38fa0a88a5cdf1898ac428a",
+      "export_bytes": 6033,
+      "export_sha256": "db4dfb643d973e57742102e071f05dfc6c81e53bb38fa0a88a5cdf1898ac428a"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/prepare_data.py",
+      "path": "scripts/reproduction_128/prepare_data.py",
+      "source_bytes": 1177,
+      "source_sha256": "3d4de08aa50e99ec15699ef7114ba0432e8f5c585dfc9a8513b7f21fd82c0e9b",
+      "export_bytes": 1177,
+      "export_sha256": "3d4de08aa50e99ec15699ef7114ba0432e8f5c585dfc9a8513b7f21fd82c0e9b"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/preflight.py",
+      "path": "scripts/reproduction_128/preflight.py",
+      "source_bytes": 1251,
+      "source_sha256": "3d3e08a30ced0e7d6c5916a5cd3242b29a507eae3cc19c077484255e3514da53",
+      "export_bytes": 1251,
+      "export_sha256": "3d3e08a30ced0e7d6c5916a5cd3242b29a507eae3cc19c077484255e3514da53"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/summarize.py",
+      "path": "scripts/reproduction_128/summarize.py",
+      "source_bytes": 3627,
+      "source_sha256": "a884f6e25b4844c2bf1c31fd0cda9054dfecba2c35114fd123e306eed2902aa9",
+      "export_bytes": 3627,
+      "export_sha256": "a884f6e25b4844c2bf1c31fd0cda9054dfecba2c35114fd123e306eed2902aa9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/run_on_node.sh",
+      "path": "scripts/reproduction_128/run_on_node.sh",
+      "source_bytes": 1349,
+      "source_sha256": "2bab4383fd715555b472129b3b56535abedc39cf3b47ee41a307810f0e387024",
+      "export_bytes": 1349,
+      "export_sha256": "2bab4383fd715555b472129b3b56535abedc39cf3b47ee41a307810f0e387024"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/check_and_run.sh",
+      "path": "scripts/reproduction_128/check_and_run.sh",
+      "source_bytes": 1490,
+      "source_sha256": "53c9eca24a66444d765ec96e61472b673886b24a9da86f5f03502fd3f09ba5c2",
+      "export_bytes": 1490,
+      "export_sha256": "53c9eca24a66444d765ec96e61472b673886b24a9da86f5f03502fd3f09ba5c2"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/LatentMAS_128_samples_analysis.ipynb",
+      "path": "notebooks/LatentMAS_128_samples_analysis.ipynb",
+      "source_bytes": 434065,
+      "source_sha256": "7d414f6840c1a0a4337cb2beb24f4d9b1d17594bc48f2bc4de81ff01f4d9d862",
+      "export_bytes": 432041,
+      "export_sha256": "dcd71e95ead66b50aee5bff5c7749921dc01f28eebe46f458f411e42afc41862",
+      "export_transformation": "Portable notebook/default path or updated report index; historical source hash retained."
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/notebook-requirements.txt",
+      "path": "notebooks/notebook-requirements.txt",
+      "source_bytes": 102,
+      "source_sha256": "454dbe7e74ad2e95cf87a1db321841c0e4c2dfd841174f9490d9b9b7dc07c7b1",
+      "export_bytes": 102,
+      "export_sha256": "454dbe7e74ad2e95cf87a1db321841c0e4c2dfd841174f9490d9b9b7dc07c7b1"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/NOTEBOOK_README_VI.md",
+      "path": "notebooks/NOTEBOOK_README_VI.md",
+      "source_bytes": 3414,
+      "source_sha256": "e259cef92bbc7bab9e942b95822e7f63b66ecf632273e1e34bcab9df95763249",
+      "export_bytes": 3414,
+      "export_sha256": "e259cef92bbc7bab9e942b95822e7f63b66ecf632273e1e34bcab9df95763249"
+    },
+    {
+      "source": "/home/hoangu/LatentMAS/experiments/reports/ablation_kv_256.md",
+      "path": "experiments/reports/ablation_kv_256.md",
+      "source_bytes": 5202,
+      "source_sha256": "c0d089d9a77d274307648a196a773b415530a2e4cea2aa3eb0e2f5f4385394c7",
+      "export_bytes": 5202,
+      "export_sha256": "c0d089d9a77d274307648a196a773b415530a2e4cea2aa3eb0e2f5f4385394c7"
+    },
+    {
+      "source": "/home/hoangu/LatentMAS/experiments/reports/arc_challenge_full.md",
+      "path": "experiments/reports/arc_challenge_full.md",
+      "source_bytes": 1884,
+      "source_sha256": "91841e716a750d57f06e5fcc7300e7750dc600fd347fbf12e00343dd3b06a5f3",
+      "export_bytes": 1884,
+      "export_sha256": "91841e716a750d57f06e5fcc7300e7750dc600fd347fbf12e00343dd3b06a5f3"
+    },
+    {
+      "source": "/home/hoangu/LatentMAS/experiments/reports/kv_compression_research.md",
+      "path": "experiments/reports/kv_compression_research.md",
+      "source_bytes": 9821,
+      "source_sha256": "655dfbc790ecc24e29374be84ce17a50146cd8ada586a3c13f537901d0f79317",
+      "export_bytes": 9821,
+      "export_sha256": "655dfbc790ecc24e29374be84ce17a50146cd8ada586a3c13f537901d0f79317"
+    },
+    {
+      "source": "/home/hoangu/LatentMAS/experiments/reports/kv_handoff_profile_256.json",
+      "path": "experiments/reports/kv_handoff_profile_256.json",
+      "source_bytes": 1710,
+      "source_sha256": "e5edfa25059c5d50764af133762f7667038aaab60e25b86330e582150d79d7bb",
+      "export_bytes": 1710,
+      "export_sha256": "e5edfa25059c5d50764af133762f7667038aaab60e25b86330e582150d79d7bb"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/REPORT_VI.md",
+      "path": "experiments/reports/baseline128/REPORT_VI.md",
+      "source_bytes": 2499,
+      "source_sha256": "09b18e111760923f461437c033cf897068971be7af3a0e26add754fce418b888",
+      "export_bytes": 2499,
+      "export_sha256": "09b18e111760923f461437c033cf897068971be7af3a0e26add754fce418b888"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/DETAILED_REPORT_VI.md",
+      "path": "experiments/reports/baseline128/DETAILED_REPORT_VI.md",
+      "source_bytes": 6835,
+      "source_sha256": "5abd363a459e4569c453e62233cb366f5b4efeb924e00ab1720deb5f4bb0aa67",
+      "export_bytes": 6835,
+      "export_sha256": "5abd363a459e4569c453e62233cb366f5b4efeb924e00ab1720deb5f4bb0aa67"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/README_VI.md",
+      "path": "experiments/reports/baseline128/README_VI.md",
+      "source_bytes": 3285,
+      "source_sha256": "8cf116f3f3a9ec4302968619e2cd2eab3b3fe03f2f9bbdb8871d70dcf9c00b1c",
+      "export_bytes": 3285,
+      "export_sha256": "8cf116f3f3a9ec4302968619e2cd2eab3b3fe03f2f9bbdb8871d70dcf9c00b1c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/behavior_analysis_20261120/REPORT_VI.md",
+      "path": "experiments/reports/behavior128/REPORT_VI.md",
+      "source_bytes": 15378,
+      "source_sha256": "84cda729d03f76aa760b7eb618ace7c4b40c568ba8dcb0de22afa950f30dfd44",
+      "export_bytes": 15378,
+      "export_sha256": "84cda729d03f76aa760b7eb618ace7c4b40c568ba8dcb0de22afa950f30dfd44"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/behavior_analysis_20261120/build_evidence.py",
+      "path": "experiments/reports/behavior128/build_evidence.py",
+      "source_bytes": 16304,
+      "source_sha256": "d145099fccd4bdd3ac8d6c2179e171ff16a00320da278c91c5c9f1a64542aa42",
+      "export_bytes": 16304,
+      "export_sha256": "d145099fccd4bdd3ac8d6c2179e171ff16a00320da278c91c5c9f1a64542aa42"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/behavior_analysis_20261120/casebook.html",
+      "path": "experiments/reports/behavior128/casebook.html",
+      "source_bytes": 1640734,
+      "source_sha256": "8f0183aaabf1f0dd764cd90d3d3c934af50a38a8fed20666c21884c6d75e0c48",
+      "export_bytes": 1640734,
+      "export_sha256": "8f0183aaabf1f0dd764cd90d3d3c934af50a38a8fed20666c21884c6d75e0c48"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/behavior_analysis_20261120/error_catalogue_128.csv",
+      "path": "experiments/reports/behavior128/error_catalogue_128.csv",
+      "source_bytes": 10834,
+      "source_sha256": "00be649db08e2efee8623e468810b07d6a92a15376925048803323a99f84caa1",
+      "export_bytes": 10834,
+      "export_sha256": "00be649db08e2efee8623e468810b07d6a92a15376925048803323a99f84caa1"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/behavior_analysis_20261120/findings.json",
+      "path": "experiments/reports/behavior128/findings.json",
+      "source_bytes": 500226,
+      "source_sha256": "6341e84679d3f761d924575b64e83ef37dfdb679ace4a6318c7fde5eb33f195d",
+      "export_bytes": 500226,
+      "export_sha256": "6341e84679d3f761d924575b64e83ef37dfdb679ace4a6318c7fde5eb33f195d"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/AUDIT.json",
+      "path": "experiments/results/baseline128/AUDIT.json",
+      "source_bytes": 858,
+      "source_sha256": "32144233c4cf679e41eed9736a67f3aa397594c53c9716a0681187e8a739d7d9",
+      "export_bytes": 858,
+      "export_sha256": "32144233c4cf679e41eed9736a67f3aa397594c53c9716a0681187e8a739d7d9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/DETAILED_REPORT_VI.md",
+      "path": "experiments/results/baseline128/DETAILED_REPORT_VI.md",
+      "source_bytes": 6835,
+      "source_sha256": "5abd363a459e4569c453e62233cb366f5b4efeb924e00ab1720deb5f4bb0aa67",
+      "export_bytes": 6835,
+      "export_sha256": "5abd363a459e4569c453e62233cb366f5b4efeb924e00ab1720deb5f4bb0aa67"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/DONE",
+      "path": "experiments/results/baseline128/DONE",
+      "source_bytes": 21,
+      "source_sha256": "e9d33d69be07db8f69efdb1b5931bce80a3140b72c5386a2c74bc52f06e5770c",
+      "export_bytes": 21,
+      "export_sha256": "e9d33d69be07db8f69efdb1b5931bce80a3140b72c5386a2c74bc52f06e5770c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/NOTEBOOK_README_VI.md",
+      "path": "experiments/results/baseline128/NOTEBOOK_README_VI.md",
+      "source_bytes": 3414,
+      "source_sha256": "e259cef92bbc7bab9e942b95822e7f63b66ecf632273e1e34bcab9df95763249",
+      "export_bytes": 3414,
+      "export_sha256": "e259cef92bbc7bab9e942b95822e7f63b66ecf632273e1e34bcab9df95763249"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/README_VI.md",
+      "path": "experiments/results/baseline128/README_VI.md",
+      "source_bytes": 3285,
+      "source_sha256": "8cf116f3f3a9ec4302968619e2cd2eab3b3fe03f2f9bbdb8871d70dcf9c00b1c",
+      "export_bytes": 3285,
+      "export_sha256": "8cf116f3f3a9ec4302968619e2cd2eab3b3fe03f2f9bbdb8871d70dcf9c00b1c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/REPORT_VI.md",
+      "path": "experiments/results/baseline128/REPORT_VI.md",
+      "source_bytes": 2499,
+      "source_sha256": "09b18e111760923f461437c033cf897068971be7af3a0e26add754fce418b888",
+      "export_bytes": 2499,
+      "export_sha256": "09b18e111760923f461437c033cf897068971be7af3a0e26add754fce418b888"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/dataset.json",
+      "path": "experiments/results/baseline128/dataset.json",
+      "source_bytes": 571,
+      "source_sha256": "e83c0d9b68cfaa69cf347012de89a519dbf8f61ce24dc87e100f1305a02d2848",
+      "export_bytes": 571,
+      "export_sha256": "e83c0d9b68cfaa69cf347012de89a519dbf8f61ce24dc87e100f1305a02d2848"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/error_cases.json",
+      "path": "experiments/results/baseline128/error_cases.json",
+      "source_bytes": 6816357,
+      "source_sha256": "1f2357d3c64d4d1b24685a50495b9a8541c5b9cf9108726be85d54639a09ee6d",
+      "export_bytes": 6816357,
+      "export_sha256": "1f2357d3c64d4d1b24685a50495b9a8541c5b9cf9108726be85d54639a09ee6d"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/gpu-info.json",
+      "path": "experiments/results/baseline128/gpu-info.json",
+      "source_bytes": 123,
+      "source_sha256": "ba6687f8c08f0d2038488819331854fa41d77aa821d6f27fc8efa74a86475344",
+      "export_bytes": 123,
+      "export_sha256": "ba6687f8c08f0d2038488819331854fa41d77aa821d6f27fc8efa74a86475344"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/model.json",
+      "path": "experiments/results/baseline128/model.json",
+      "source_bytes": 224,
+      "source_sha256": "15ae43944396214dde2303453efbe98a81032ac353c794615b1598c7c21b29c4",
+      "export_bytes": 224,
+      "export_sha256": "15ae43944396214dde2303453efbe98a81032ac353c794615b1598c7c21b29c4"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/notebook_validation.json",
+      "path": "experiments/results/baseline128/notebook_validation.json",
+      "source_bytes": 498,
+      "source_sha256": "c43c13d41b464e2c2b7dee6b12f38bc9a7628f21deaa01c28ecac2142cfba710",
+      "export_bytes": 498,
+      "export_sha256": "c43c13d41b464e2c2b7dee6b12f38bc9a7628f21deaa01c28ecac2142cfba710"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/per_sample_comparison.csv",
+      "path": "experiments/results/baseline128/per_sample_comparison.csv",
+      "source_bytes": 60336,
+      "source_sha256": "321f405514b1f4f6dd76fa6f2d8c6fbe70b4456f5a269065f752c66120ea5171",
+      "export_bytes": 60336,
+      "export_sha256": "321f405514b1f4f6dd76fa6f2d8c6fbe70b4456f5a269065f752c66120ea5171"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/baseline/command.json",
+      "path": "experiments/results/baseline128/results/baseline/command.json",
+      "source_bytes": 372,
+      "source_sha256": "f41147017f8d1cdb33572910672708c7b69b0b391d7c8118532df598bdfa4ce3",
+      "export_bytes": 372,
+      "export_sha256": "f41147017f8d1cdb33572910672708c7b69b0b391d7c8118532df598bdfa4ce3"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/baseline/metrics.json",
+      "path": "experiments/results/baseline128/results/baseline/metrics.json",
+      "source_bytes": 897,
+      "source_sha256": "f17f0705fac6c42b32305caeeb1b848a5b8401e08f8dbc02da2d80d6f88c3d18",
+      "export_bytes": 897,
+      "export_sha256": "f17f0705fac6c42b32305caeeb1b848a5b8401e08f8dbc02da2d80d6f88c3d18"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/baseline/predictions.jsonl",
+      "path": "experiments/results/baseline128/results/baseline/predictions.jsonl.gz",
+      "source_bytes": 1568059,
+      "source_sha256": "3e4a795dd45c5fadcf397c0b372050665a1ad1401032f54486a03562fa92a049",
+      "export_bytes": 207205,
+      "export_sha256": "28df5d0252765df2d1853d484a1d4dfe41a1e850735185850a744d46c3b2e280"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/latent_mas/command.json",
+      "path": "experiments/results/baseline128/results/latent_mas/command.json",
+      "source_bytes": 402,
+      "source_sha256": "01cd0f2cdd900b3129f58d2818b0bd23e4689e332d1251bc67f64433e81d3d01",
+      "export_bytes": 402,
+      "export_sha256": "01cd0f2cdd900b3129f58d2818b0bd23e4689e332d1251bc67f64433e81d3d01"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/latent_mas/metrics.json",
+      "path": "experiments/results/baseline128/results/latent_mas/metrics.json",
+      "source_bytes": 898,
+      "source_sha256": "47deb8395cbfa2f81d2aba8beee75ee957a762665bf17c49199e5aeb2e6eef4c",
+      "export_bytes": 898,
+      "export_sha256": "47deb8395cbfa2f81d2aba8beee75ee957a762665bf17c49199e5aeb2e6eef4c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/latent_mas/predictions.jsonl",
+      "path": "experiments/results/baseline128/results/latent_mas/predictions.jsonl.gz",
+      "source_bytes": 2554319,
+      "source_sha256": "ca29022855e6058526bd899c05b644cd258d794dbecb109e4eed789247bbb484",
+      "export_bytes": 166621,
+      "export_sha256": "8216a1bf299d550188548f39f62ff068d0c3e3e86b51412b19a344f43473e504"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/text_mas/command.json",
+      "path": "experiments/results/baseline128/results/text_mas/command.json",
+      "source_bytes": 372,
+      "source_sha256": "d811ed050d521091c4fc9f41ff4a59fbf0c3a32593e8f633931a33fe089bc6f4",
+      "export_bytes": 372,
+      "export_sha256": "d811ed050d521091c4fc9f41ff4a59fbf0c3a32593e8f633931a33fe089bc6f4"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/text_mas/metrics.json",
+      "path": "experiments/results/baseline128/results/text_mas/metrics.json",
+      "source_bytes": 900,
+      "source_sha256": "9f205df0a0a6fb252b7f9201c6f2751c2d7f6edb3fe7d67fecb8564bf54de879",
+      "export_bytes": 900,
+      "export_sha256": "9f205df0a0a6fb252b7f9201c6f2751c2d7f6edb3fe7d67fecb8564bf54de879"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/results/text_mas/predictions.jsonl",
+      "path": "experiments/results/baseline128/results/text_mas/predictions.jsonl.gz",
+      "source_bytes": 13417054,
+      "source_sha256": "e4838c0b57ddc799319c262381db49e1207bb8d31d1f058eee6131f1d960e851",
+      "export_bytes": 1944665,
+      "export_sha256": "2cec382cae02332666712650f6c0c84a4325ab78987967f133def5a2fb58741c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/samples.json",
+      "path": "experiments/results/baseline128/samples.json",
+      "source_bytes": 57518,
+      "source_sha256": "568371267a0d80acdaf9a6321bae8b970043f360d673083fddcaa02ff6b1530d",
+      "export_bytes": 57518,
+      "export_sha256": "568371267a0d80acdaf9a6321bae8b970043f360d673083fddcaa02ff6b1530d"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/schedule.json",
+      "path": "experiments/results/baseline128/schedule.json",
+      "source_bytes": 357,
+      "source_sha256": "37c4793f50b44ceb59f638203d0e1c7d00bee2137a15af79279e6ed2d9c5f87e",
+      "export_bytes": 357,
+      "export_sha256": "37c4793f50b44ceb59f638203d0e1c7d00bee2137a15af79279e6ed2d9c5f87e"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/summary.json",
+      "path": "experiments/results/baseline128/summary.json",
+      "source_bytes": 2891,
+      "source_sha256": "4b9e80c53ef249125204341497a937bab09f2144e86f13081f56c86419147e06",
+      "export_bytes": 2891,
+      "export_sha256": "4b9e80c53ef249125204341497a937bab09f2144e86f13081f56c86419147e06"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/AUDIT.json",
+      "path": "experiments/results/baseline128/AUDIT.json",
+      "source_bytes": 858,
+      "source_sha256": "32144233c4cf679e41eed9736a67f3aa397594c53c9716a0681187e8a739d7d9",
+      "export_bytes": 858,
+      "export_sha256": "32144233c4cf679e41eed9736a67f3aa397594c53c9716a0681187e8a739d7d9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/environment.txt",
+      "path": "experiments/results/baseline128/environment.txt",
+      "source_bytes": 4181,
+      "source_sha256": "ae28bbd4f48781dbf286fe37e88f8b6714c9d178633c3728623f5256f5ac8868",
+      "export_bytes": 4181,
+      "export_sha256": "ae28bbd4f48781dbf286fe37e88f8b6714c9d178633c3728623f5256f5ac8868"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/environment-prepared.txt",
+      "path": "experiments/results/baseline128/environment-prepared.txt",
+      "source_bytes": 4181,
+      "source_sha256": "ae28bbd4f48781dbf286fe37e88f8b6714c9d178633c3728623f5256f5ac8868",
+      "export_bytes": 4181,
+      "export_sha256": "ae28bbd4f48781dbf286fe37e88f8b6714c9d178633c3728623f5256f5ac8868"
+    },
+    {
+      "source": "/home/hoangu/latentmas-repro-4803113/notebook_validation.json",
+      "path": "experiments/results/baseline128/notebook_validation.json",
+      "source_bytes": 498,
+      "source_sha256": "c43c13d41b464e2c2b7dee6b12f38bc9a7628f21deaa01c28ecac2142cfba710",
+      "export_bytes": 498,
+      "export_sha256": "c43c13d41b464e2c2b7dee6b12f38bc9a7628f21deaa01c28ecac2142cfba710"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/DONE",
+      "path": "experiments/results/baseline256/DONE",
+      "source_bytes": 33,
+      "source_sha256": "34036dd850b2332516b0819e1f05ef6b33af26f6b32bbe625ed93144ae9acc04",
+      "export_bytes": 33,
+      "export_sha256": "34036dd850b2332516b0819e1f05ef6b33af26f6b32bbe625ed93144ae9acc04"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/dataset.json",
+      "path": "experiments/results/baseline256/dataset.json",
+      "source_bytes": 178,
+      "source_sha256": "2cbd2b7e6975817d882c8fdb1e013021c615bea208f1748f0370073a71ea5b4c",
+      "export_bytes": 178,
+      "export_sha256": "2cbd2b7e6975817d882c8fdb1e013021c615bea208f1748f0370073a71ea5b4c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/model.json",
+      "path": "experiments/results/baseline256/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/baseline/DONE",
+      "path": "experiments/results/baseline256/results/baseline/DONE",
+      "source_bytes": 33,
+      "source_sha256": "deaa31b10c1527f8a2c6b46aba0bc9b7f9574567efdaee12c9c21dac183354d9",
+      "export_bytes": 33,
+      "export_sha256": "deaa31b10c1527f8a2c6b46aba0bc9b7f9574567efdaee12c9c21dac183354d9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/baseline/command.json",
+      "path": "experiments/results/baseline256/results/baseline/command.json",
+      "source_bytes": 541,
+      "source_sha256": "eeac85e5756b517ebd267ccbfad0792053f43af75a06158a8a27cb011860ffca",
+      "export_bytes": 541,
+      "export_sha256": "eeac85e5756b517ebd267ccbfad0792053f43af75a06158a8a27cb011860ffca"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/baseline/config.json",
+      "path": "experiments/results/baseline256/results/baseline/config.json",
+      "source_bytes": 3506,
+      "source_sha256": "f4aaf93cf4eb9e46a6f1875c32c91fb4f83957cf5454775d8650a85093cef036",
+      "export_bytes": 3506,
+      "export_sha256": "f4aaf93cf4eb9e46a6f1875c32c91fb4f83957cf5454775d8650a85093cef036"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/baseline/metrics.json",
+      "path": "experiments/results/baseline256/results/baseline/metrics.json",
+      "source_bytes": 1286,
+      "source_sha256": "d54f5c3bea26c132a15866d7715810b95351e197bb82fd4630bbce61b89198c9",
+      "export_bytes": 1286,
+      "export_sha256": "d54f5c3bea26c132a15866d7715810b95351e197bb82fd4630bbce61b89198c9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/baseline/model.json",
+      "path": "experiments/results/baseline256/results/baseline/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/baseline/predictions.jsonl",
+      "path": "experiments/results/baseline256/results/baseline/predictions.jsonl.gz",
+      "source_bytes": 3107413,
+      "source_sha256": "01a672d3f14674a5b46cf57057e40f3bb60c52196b314e37b7fd4507e085f24c",
+      "export_bytes": 409419,
+      "export_sha256": "3d175583fb60235fe873f664b8598c7515076d8784a354a7330ae25a6894b5f4"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/baseline/slurm.json",
+      "path": "experiments/results/baseline256/results/baseline/slurm.json",
+      "source_bytes": 249,
+      "source_sha256": "100d96d8721ecdb8734e8a73efb099ae5ce9be009c7b69393c1a9cada9c2b162",
+      "export_bytes": 249,
+      "export_sha256": "100d96d8721ecdb8734e8a73efb099ae5ce9be009c7b69393c1a9cada9c2b162"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/latent_mas/DONE",
+      "path": "experiments/results/baseline256/results/latent_mas/DONE",
+      "source_bytes": 33,
+      "source_sha256": "c77d14863da867aa09718e44b0144a3ae3a7665967292dc9e76016529a204107",
+      "export_bytes": 33,
+      "export_sha256": "c77d14863da867aa09718e44b0144a3ae3a7665967292dc9e76016529a204107"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/latent_mas/command.json",
+      "path": "experiments/results/baseline256/results/latent_mas/command.json",
+      "source_bytes": 571,
+      "source_sha256": "a4f852a0ff62867152bdc3e6c0d2f2032bf1a8b7fec66bc5f61b1c9dd8b89f96",
+      "export_bytes": 571,
+      "export_sha256": "a4f852a0ff62867152bdc3e6c0d2f2032bf1a8b7fec66bc5f61b1c9dd8b89f96"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/latent_mas/config.json",
+      "path": "experiments/results/baseline256/results/latent_mas/config.json",
+      "source_bytes": 3543,
+      "source_sha256": "f4d6c02ba1174d690810f55eaf94ea4a681527e9159802a1e1390e99c473c663",
+      "export_bytes": 3543,
+      "export_sha256": "f4d6c02ba1174d690810f55eaf94ea4a681527e9159802a1e1390e99c473c663"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/latent_mas/metrics.json",
+      "path": "experiments/results/baseline256/results/latent_mas/metrics.json",
+      "source_bytes": 1293,
+      "source_sha256": "a3515d3b378622c50688c1aee51a6643a130ee9d0718b56c00b6d48a5dab4dbc",
+      "export_bytes": 1293,
+      "export_sha256": "a3515d3b378622c50688c1aee51a6643a130ee9d0718b56c00b6d48a5dab4dbc"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/latent_mas/model.json",
+      "path": "experiments/results/baseline256/results/latent_mas/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/latent_mas/predictions.jsonl",
+      "path": "experiments/results/baseline256/results/latent_mas/predictions.jsonl.gz",
+      "source_bytes": 5177230,
+      "source_sha256": "3b6506894fb41e948fdda4fbc73d6041cd4ebec4b91eb64b019aa7bb33454f1a",
+      "export_bytes": 336808,
+      "export_sha256": "67a8ab11ef19b5ef611df15820cd0dd4477ff0483cf921fa92d4e84298e894c7"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/latent_mas/slurm.json",
+      "path": "experiments/results/baseline256/results/latent_mas/slurm.json",
+      "source_bytes": 251,
+      "source_sha256": "ec0240df5fded6e2d7516498b292486d146a9c66dfaccff3825f90c798585736",
+      "export_bytes": 251,
+      "export_sha256": "ec0240df5fded6e2d7516498b292486d146a9c66dfaccff3825f90c798585736"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/text_mas/DONE",
+      "path": "experiments/results/baseline256/results/text_mas/DONE",
+      "source_bytes": 33,
+      "source_sha256": "2b3acaed48758256cfe233747d7c6906f62a7f29d112f5c5de59e8d1c627f327",
+      "export_bytes": 33,
+      "export_sha256": "2b3acaed48758256cfe233747d7c6906f62a7f29d112f5c5de59e8d1c627f327"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/text_mas/command.json",
+      "path": "experiments/results/baseline256/results/text_mas/command.json",
+      "source_bytes": 541,
+      "source_sha256": "c3455784a393d2bc999599c942464de500d284adef814563308fcfb16a2604d2",
+      "export_bytes": 541,
+      "export_sha256": "c3455784a393d2bc999599c942464de500d284adef814563308fcfb16a2604d2"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/text_mas/config.json",
+      "path": "experiments/results/baseline256/results/text_mas/config.json",
+      "source_bytes": 3506,
+      "source_sha256": "66c07e076d9d648d90042239e660c92cab2f9554ab7473c44b23f12e60c38262",
+      "export_bytes": 3506,
+      "export_sha256": "66c07e076d9d648d90042239e660c92cab2f9554ab7473c44b23f12e60c38262"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/text_mas/metrics.json",
+      "path": "experiments/results/baseline256/results/text_mas/metrics.json",
+      "source_bytes": 1286,
+      "source_sha256": "91718804d087744ff6fca3a0d7e7f7d74b2aaabb87e11b8fb50e519180480f25",
+      "export_bytes": 1286,
+      "export_sha256": "91718804d087744ff6fca3a0d7e7f7d74b2aaabb87e11b8fb50e519180480f25"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/text_mas/model.json",
+      "path": "experiments/results/baseline256/results/text_mas/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/text_mas/predictions.jsonl",
+      "path": "experiments/results/baseline256/results/text_mas/predictions.jsonl.gz",
+      "source_bytes": 26772268,
+      "source_sha256": "46a58e7c5b1f77096d5332acf1a64c2e11b5a7245069f293a18e567621c888a9",
+      "export_bytes": 3878521,
+      "export_sha256": "40f18c25543120a19d6471dd444c53019385f2a7ecf42d212c4e4d3193dadc24"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/results/text_mas/slurm.json",
+      "path": "experiments/results/baseline256/results/text_mas/slurm.json",
+      "source_bytes": 249,
+      "source_sha256": "f8b44d9a2281836065f363d96244845b8713aef3ff8c3dea4c28eba35b4ca86e",
+      "export_bytes": 249,
+      "export_sha256": "f8b44d9a2281836065f363d96244845b8713aef3ff8c3dea4c28eba35b4ca86e"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/run_config.json",
+      "path": "experiments/results/baseline256/run_config.json",
+      "source_bytes": 674,
+      "source_sha256": "94d501da38328fd3abf501032c62955841607560d11f2fd745850ff7b7345c5a",
+      "export_bytes": 674,
+      "export_sha256": "94d501da38328fd3abf501032c62955841607560d11f2fd745850ff7b7345c5a"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/samples.json",
+      "path": "experiments/results/baseline256/samples.json",
+      "source_bytes": 113615,
+      "source_sha256": "cbaac960485d2326cbed63f74194ccb7f8d0a49ab8858d0dc84b86254c4489c8",
+      "export_bytes": 113615,
+      "export_sha256": "cbaac960485d2326cbed63f74194ccb7f8d0a49ab8858d0dc84b86254c4489c8"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/verification/results_summary.csv",
+      "path": "experiments/results/baseline256/verification/results_summary.csv",
+      "source_bytes": 645,
+      "source_sha256": "7223ec43a743bf41a0611ad5d5fc4cd0d113792b86b414723bae535b7dbede53",
+      "export_bytes": 645,
+      "export_sha256": "7223ec43a743bf41a0611ad5d5fc4cd0d113792b86b414723bae535b7dbede53"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/verification/results_summary.json",
+      "path": "experiments/results/baseline256/verification/results_summary.json",
+      "source_bytes": 3859,
+      "source_sha256": "0777c4dc9b52ce443114b48494c92c0b87b8184b6950337d5a4712eb6275cb51",
+      "export_bytes": 3859,
+      "export_sha256": "0777c4dc9b52ce443114b48494c92c0b87b8184b6950337d5a4712eb6275cb51"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/submission/config.env",
+      "path": "experiments/results/baseline256/submission/config.env",
+      "source_bytes": 1997,
+      "source_sha256": "0d3ab1b5a85998b13a1bd0cb56a57e13a34f2fd97c462171baa800bed15b3a1b",
+      "export_bytes": 1997,
+      "export_sha256": "0d3ab1b5a85998b13a1bd0cb56a57e13a34f2fd97c462171baa800bed15b3a1b"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/submission/jobs.json",
+      "path": "experiments/results/baseline256/submission/jobs.json",
+      "source_bytes": 3344,
+      "source_sha256": "4b15a451806b3c51a68d2f4873dc72bebd9071e6f964264896bd12eda13782d6",
+      "export_bytes": 3344,
+      "export_sha256": "4b15a451806b3c51a68d2f4873dc72bebd9071e6f964264896bd12eda13782d6"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/submission/launch_plan.json",
+      "path": "experiments/results/baseline256/submission/launch_plan.json",
+      "source_bytes": 12511,
+      "source_sha256": "b2c519b7ff8640f2b81709f7d9c2786fcc68a17ed3289800ecaad0d4e3e5e540",
+      "export_bytes": 12511,
+      "export_sha256": "b2c519b7ff8640f2b81709f7d9c2786fcc68a17ed3289800ecaad0d4e3e5e540"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/DONE",
+      "path": "experiments/results/arc_challenge_full/DONE",
+      "source_bytes": 33,
+      "source_sha256": "8eae8ea319e1298c6cb62d7b96b70f1d63bb82028decabbd57d439ba65c83e44",
+      "export_bytes": 33,
+      "export_sha256": "8eae8ea319e1298c6cb62d7b96b70f1d63bb82028decabbd57d439ba65c83e44"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/dataset.json",
+      "path": "experiments/results/arc_challenge_full/dataset.json",
+      "source_bytes": 177,
+      "source_sha256": "dc92fda8030a662c4a71391ce55db579addd9ebcd91d10a7a6bdeb9753fc5fdf",
+      "export_bytes": 177,
+      "export_sha256": "dc92fda8030a662c4a71391ce55db579addd9ebcd91d10a7a6bdeb9753fc5fdf"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/model.json",
+      "path": "experiments/results/arc_challenge_full/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/baseline/DONE",
+      "path": "experiments/results/arc_challenge_full/results/baseline/DONE",
+      "source_bytes": 33,
+      "source_sha256": "e1e955076b196c19cb401736aaeba38875c2c20295f3df06c7c5da3f152a0437",
+      "export_bytes": 33,
+      "export_sha256": "e1e955076b196c19cb401736aaeba38875c2c20295f3df06c7c5da3f152a0437"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/baseline/command.json",
+      "path": "experiments/results/arc_challenge_full/results/baseline/command.json",
+      "source_bytes": 512,
+      "source_sha256": "764580ab37ac92754ce9421d6c68f84869163ed145dcb0e0fb4f612782714e70",
+      "export_bytes": 512,
+      "export_sha256": "764580ab37ac92754ce9421d6c68f84869163ed145dcb0e0fb4f612782714e70"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/baseline/config.json",
+      "path": "experiments/results/arc_challenge_full/results/baseline/config.json",
+      "source_bytes": 3481,
+      "source_sha256": "58a46ab50bc8766b4b5073db2d3ff653681284d7fbb5326c492bee0ec79b40d9",
+      "export_bytes": 3481,
+      "export_sha256": "58a46ab50bc8766b4b5073db2d3ff653681284d7fbb5326c492bee0ec79b40d9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/baseline/metrics.json",
+      "path": "experiments/results/arc_challenge_full/results/baseline/metrics.json",
+      "source_bytes": 1294,
+      "source_sha256": "90c82fee9e53bd966df42c92424aa4bdd08ea60eafc580132706ce19459673ad",
+      "export_bytes": 1294,
+      "export_sha256": "90c82fee9e53bd966df42c92424aa4bdd08ea60eafc580132706ce19459673ad"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/baseline/model.json",
+      "path": "experiments/results/arc_challenge_full/results/baseline/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/baseline/predictions.jsonl",
+      "path": "experiments/results/arc_challenge_full/results/baseline/predictions.jsonl.gz",
+      "source_bytes": 14078770,
+      "source_sha256": "541d7595b875c6545a90151be6d58a7b83579538003744d97211c6e6df1dd9fc",
+      "export_bytes": 1854674,
+      "export_sha256": "d2fe185a01aece0bc909240ead00e46a956224d1e9d9a7cabdbff593ad4d4fad"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/baseline/slurm.json",
+      "path": "experiments/results/arc_challenge_full/results/baseline/slurm.json",
+      "source_bytes": 248,
+      "source_sha256": "388d0d62a201418c0300d9399602124c55acd24fd44784033668a5fd681f947c",
+      "export_bytes": 248,
+      "export_sha256": "388d0d62a201418c0300d9399602124c55acd24fd44784033668a5fd681f947c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/latent_mas/DONE",
+      "path": "experiments/results/arc_challenge_full/results/latent_mas/DONE",
+      "source_bytes": 33,
+      "source_sha256": "a0099663136bb90f096b909b7d5ab63418b405a1765d398e0270b7c4365932c9",
+      "export_bytes": 33,
+      "export_sha256": "a0099663136bb90f096b909b7d5ab63418b405a1765d398e0270b7c4365932c9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/latent_mas/command.json",
+      "path": "experiments/results/arc_challenge_full/results/latent_mas/command.json",
+      "source_bytes": 542,
+      "source_sha256": "e8cd49f924c1cbcb698fc8ce4148001dd8b60c3634beab40a9fd91099b66df60",
+      "export_bytes": 542,
+      "export_sha256": "e8cd49f924c1cbcb698fc8ce4148001dd8b60c3634beab40a9fd91099b66df60"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/latent_mas/config.json",
+      "path": "experiments/results/arc_challenge_full/results/latent_mas/config.json",
+      "source_bytes": 3516,
+      "source_sha256": "349e84af95022275e860300431cd2e503858bc11e00b7f86fefeb2a07801eb58",
+      "export_bytes": 3516,
+      "export_sha256": "349e84af95022275e860300431cd2e503858bc11e00b7f86fefeb2a07801eb58"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/latent_mas/metrics.json",
+      "path": "experiments/results/arc_challenge_full/results/latent_mas/metrics.json",
+      "source_bytes": 1299,
+      "source_sha256": "542b8b7835362e0157d9be6edb5237c6845ebea504f14d18a8c3c67287d1ac16",
+      "export_bytes": 1299,
+      "export_sha256": "542b8b7835362e0157d9be6edb5237c6845ebea504f14d18a8c3c67287d1ac16"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/latent_mas/model.json",
+      "path": "experiments/results/arc_challenge_full/results/latent_mas/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/latent_mas/predictions.jsonl",
+      "path": "experiments/results/arc_challenge_full/results/latent_mas/predictions.jsonl.gz",
+      "source_bytes": 23660247,
+      "source_sha256": "9ef2f62f87147825df6f8f5a2a6574ffbe032636ae71d4f1f93fbaa83c15f365",
+      "export_bytes": 1566955,
+      "export_sha256": "098305af05af020ec85517542a7fbe5c686ff7d17bc8314f81ef091bec433666"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/latent_mas/slurm.json",
+      "path": "experiments/results/arc_challenge_full/results/latent_mas/slurm.json",
+      "source_bytes": 249,
+      "source_sha256": "d4b43ee550b8fffa6f31bfcc0417d2fbf9537cb2db29d5d4cd699c947cd0f47d",
+      "export_bytes": 249,
+      "export_sha256": "d4b43ee550b8fffa6f31bfcc0417d2fbf9537cb2db29d5d4cd699c947cd0f47d"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/text_mas/DONE",
+      "path": "experiments/results/arc_challenge_full/results/text_mas/DONE",
+      "source_bytes": 33,
+      "source_sha256": "255cb429c06edf320fbc5d5bfb79634a84044c6da8462fe02c1536bacc3c0af2",
+      "export_bytes": 33,
+      "export_sha256": "255cb429c06edf320fbc5d5bfb79634a84044c6da8462fe02c1536bacc3c0af2"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/text_mas/command.json",
+      "path": "experiments/results/arc_challenge_full/results/text_mas/command.json",
+      "source_bytes": 512,
+      "source_sha256": "f64fa6119176a208768f70b153880e69e13bd5f4d9ae4650ad71aef9180fe355",
+      "export_bytes": 512,
+      "export_sha256": "f64fa6119176a208768f70b153880e69e13bd5f4d9ae4650ad71aef9180fe355"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/text_mas/config.json",
+      "path": "experiments/results/arc_challenge_full/results/text_mas/config.json",
+      "source_bytes": 3481,
+      "source_sha256": "ca5150a1c629f350e69be90357ae4d7bf5969a6067f2e86dd3dbe954169be039",
+      "export_bytes": 3481,
+      "export_sha256": "ca5150a1c629f350e69be90357ae4d7bf5969a6067f2e86dd3dbe954169be039"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/text_mas/metrics.json",
+      "path": "experiments/results/arc_challenge_full/results/text_mas/metrics.json",
+      "source_bytes": 1298,
+      "source_sha256": "8afc2c0cb0e68c59ed2a4f8a6dd815c80fd5690ac4065eee718c9f3ae5b109f5",
+      "export_bytes": 1298,
+      "export_sha256": "8afc2c0cb0e68c59ed2a4f8a6dd815c80fd5690ac4065eee718c9f3ae5b109f5"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/text_mas/model.json",
+      "path": "experiments/results/arc_challenge_full/results/text_mas/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/text_mas/predictions.jsonl",
+      "path": "experiments/results/arc_challenge_full/results/text_mas/predictions.jsonl.gz",
+      "source_bytes": 122183383,
+      "source_sha256": "cc79c659ded2411e8bfcf715073f2e23afa0e479abcccfd3e22639c96a652ef5",
+      "export_bytes": 17536539,
+      "export_sha256": "f76881116dba4b3d4a50972532c56a062b69bc390469855c2143df8e2bf7537f"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/results/text_mas/slurm.json",
+      "path": "experiments/results/arc_challenge_full/results/text_mas/slurm.json",
+      "source_bytes": 249,
+      "source_sha256": "63802faba4d21d23aa8152bbd58826819606ccc7d983e7f24ca8a3a91f07bdfd",
+      "export_bytes": 249,
+      "export_sha256": "63802faba4d21d23aa8152bbd58826819606ccc7d983e7f24ca8a3a91f07bdfd"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/run_config.json",
+      "path": "experiments/results/arc_challenge_full/run_config.json",
+      "source_bytes": 673,
+      "source_sha256": "567882de1e7fd4c1ad5f568e4ed6802073f11e57d3a3eb6e706921b4c7ddbe53",
+      "export_bytes": 673,
+      "export_sha256": "567882de1e7fd4c1ad5f568e4ed6802073f11e57d3a3eb6e706921b4c7ddbe53"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/samples.json",
+      "path": "experiments/results/arc_challenge_full/samples.json",
+      "source_bytes": 527444,
+      "source_sha256": "aa29f1d836783e0d975eecbc1a02235b53da200238cd9b2ad6879c636536a6bd",
+      "export_bytes": 527444,
+      "export_sha256": "aa29f1d836783e0d975eecbc1a02235b53da200238cd9b2ad6879c636536a6bd"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/verification/FULL_BENCHMARK_VI.html",
+      "path": "experiments/results/arc_challenge_full/verification/FULL_BENCHMARK_VI.html",
+      "source_bytes": 1577,
+      "source_sha256": "4ab374197cb9e6743e131369836dacf9299fff90cffa64ff879e9a0b890bd5f1",
+      "export_bytes": 1577,
+      "export_sha256": "4ab374197cb9e6743e131369836dacf9299fff90cffa64ff879e9a0b890bd5f1"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/verification/full_benchmark_summary.csv",
+      "path": "experiments/results/arc_challenge_full/verification/full_benchmark_summary.csv",
+      "source_bytes": 502,
+      "source_sha256": "24b3fd4c6f7e62724d737ed21755926e0e9d8444ad89f54ad665d571eb2d8038",
+      "export_bytes": 502,
+      "export_sha256": "24b3fd4c6f7e62724d737ed21755926e0e9d8444ad89f54ad665d571eb2d8038"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/verification/full_benchmark_summary.json",
+      "path": "experiments/results/arc_challenge_full/verification/full_benchmark_summary.json",
+      "source_bytes": 1319,
+      "source_sha256": "c6bb1462fffaf0c4a51fdc6a31b680576b38e5c6461e6f2f184331d244608cda",
+      "export_bytes": 1319,
+      "export_sha256": "c6bb1462fffaf0c4a51fdc6a31b680576b38e5c6461e6f2f184331d244608cda"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/config.env",
+      "path": "experiments/results/arc_challenge_full/submission/config.env",
+      "source_bytes": 2261,
+      "source_sha256": "28cfde376460c80b301014f68a328c8c0d02a48db1f0a02e873ddd032fb7a335",
+      "export_bytes": 2261,
+      "export_sha256": "28cfde376460c80b301014f68a328c8c0d02a48db1f0a02e873ddd032fb7a335"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/dataset_preflight.json",
+      "path": "experiments/results/arc_challenge_full/submission/dataset_preflight.json",
+      "source_bytes": 350,
+      "source_sha256": "abefa42eb51d1b86bc62d5b91b21ca42dbf097ea63993177a027d42a60c8bde9",
+      "export_bytes": 350,
+      "export_sha256": "abefa42eb51d1b86bc62d5b91b21ca42dbf097ea63993177a027d42a60c8bde9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/expected_samples.json",
+      "path": "experiments/results/arc_challenge_full/submission/expected_samples.json",
+      "source_bytes": 165317,
+      "source_sha256": "ff4c1c9c2ce15f77ab7f60a0e68f4e9a48064da4032141631bd1af21cb28d404",
+      "export_bytes": 165317,
+      "export_sha256": "ff4c1c9c2ce15f77ab7f60a0e68f4e9a48064da4032141631bd1af21cb28d404"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/jobs.json",
+      "path": "experiments/results/arc_challenge_full/submission/jobs.json",
+      "source_bytes": 5570,
+      "source_sha256": "2d242dd87b3abadb84fa4923041ec8a2094e3c265d00c468bc9c7279e4aa4f8e",
+      "export_bytes": 5570,
+      "export_sha256": "2d242dd87b3abadb84fa4923041ec8a2094e3c265d00c468bc9c7279e4aa4f8e"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launch_plan.json",
+      "path": "experiments/results/arc_challenge_full/submission/launch_plan.json",
+      "source_bytes": 13653,
+      "source_sha256": "4583e1965b005f4ce33b00bbc86c15795e74a1d9c6aad8907e203004f2810da5",
+      "export_bytes": 13653,
+      "export_sha256": "4583e1965b005f4ce33b00bbc86c15795e74a1d9c6aad8907e203004f2810da5"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/job_runner.py",
+      "path": "experiments/results/arc_challenge_full/submission/launchers/job_runner.py",
+      "source_bytes": 15900,
+      "source_sha256": "0a549d625ef14112087db9befad575607bf9f3840a07977a3dc9d271275993dd",
+      "export_bytes": 15900,
+      "export_sha256": "0a549d625ef14112087db9befad575607bf9f3840a07977a3dc9d271275993dd"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/run_common.sh",
+      "path": "experiments/results/arc_challenge_full/submission/launchers/run_common.sh",
+      "source_bytes": 5129,
+      "source_sha256": "a83d6c6b5a3f63c09594d35d5018aae3911c4a0fb5bebd9e73b534bcdee41f30",
+      "export_bytes": 5129,
+      "export_sha256": "a83d6c6b5a3f63c09594d35d5018aae3911c4a0fb5bebd9e73b534bcdee41f30"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/submit_all.sh",
+      "path": "experiments/results/arc_challenge_full/submission/launchers/submit_all.sh",
+      "source_bytes": 1479,
+      "source_sha256": "f3cd52976f5af802d814d48c3a3d98beedf6326b0e02a980b62b2e5bcaf8c992",
+      "export_bytes": 1479,
+      "export_sha256": "f3cd52976f5af802d814d48c3a3d98beedf6326b0e02a980b62b2e5bcaf8c992"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/train_1.sh",
+      "path": "experiments/results/arc_challenge_full/submission/launchers/train_1.sh",
+      "source_bytes": 606,
+      "source_sha256": "a582bebabcdbf6567021e997a9b65905eb12c61bc68afb6c49e0d9df4344f356",
+      "export_bytes": 606,
+      "export_sha256": "a582bebabcdbf6567021e997a9b65905eb12c61bc68afb6c49e0d9df4344f356"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/train_2.sh",
+      "path": "experiments/results/arc_challenge_full/submission/launchers/train_2.sh",
+      "source_bytes": 604,
+      "source_sha256": "6dffe9d1aee34210d0034aa86c5373ebfcdc5708d0508e14ba32d40598c97c71",
+      "export_bytes": 604,
+      "export_sha256": "6dffe9d1aee34210d0034aa86c5373ebfcdc5708d0508e14ba32d40598c97c71"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/train_3.sh",
+      "path": "experiments/results/arc_challenge_full/submission/launchers/train_3.sh",
+      "source_bytes": 608,
+      "source_sha256": "7596da669eb928dfa305910c88f1642b898f4f6d2c2769b5ed0e06296522338a",
+      "export_bytes": 608,
+      "export_sha256": "7596da669eb928dfa305910c88f1642b898f4f6d2c2769b5ed0e06296522338a"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/superseded/4890506/baseline/command.json",
+      "path": "experiments/results/arc_challenge_full/submission/superseded/4890506/baseline/command.json",
+      "source_bytes": 512,
+      "source_sha256": "764580ab37ac92754ce9421d6c68f84869163ed145dcb0e0fb4f612782714e70",
+      "export_bytes": 512,
+      "export_sha256": "764580ab37ac92754ce9421d6c68f84869163ed145dcb0e0fb4f612782714e70"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/superseded/4890506/baseline/config.json",
+      "path": "experiments/results/arc_challenge_full/submission/superseded/4890506/baseline/config.json",
+      "source_bytes": 3485,
+      "source_sha256": "10709d628faae1dba9dbd60eacb03d42e6220f72620ebbf9c5babb3696c62536",
+      "export_bytes": 3485,
+      "export_sha256": "10709d628faae1dba9dbd60eacb03d42e6220f72620ebbf9c5babb3696c62536"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/superseded/4890506/baseline/failure.json",
+      "path": "experiments/results/arc_challenge_full/submission/superseded/4890506/baseline/failure.json",
+      "source_bytes": 97,
+      "source_sha256": "853286feeee6d012f65688ffc7118c86afa84e7a3bd8efbb9a6f5d53dd950293",
+      "export_bytes": 97,
+      "export_sha256": "853286feeee6d012f65688ffc7118c86afa84e7a3bd8efbb9a6f5d53dd950293"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/superseded/4890506/baseline/model.json",
+      "path": "experiments/results/arc_challenge_full/submission/superseded/4890506/baseline/model.json",
+      "source_bytes": 120,
+      "source_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777",
+      "export_bytes": 120,
+      "export_sha256": "444fdd7f91fbb02b6868f6789e792fe8513c34b07593e354169d5050c54a1777"
+    },
+    {
+      "source": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/superseded/4890506/baseline/slurm.json",
+      "path": "experiments/results/arc_challenge_full/submission/superseded/4890506/baseline/slurm.json",
+      "source_bytes": 252,
+      "source_sha256": "6ff9a0214da60fc6a047b37c727608d4d522abb4b733feccdd3247e621b437ac",
+      "export_bytes": 252,
+      "export_sha256": "6ff9a0214da60fc6a047b37c727608d4d522abb4b733feccdd3247e621b437ac"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/DONE",
+      "path": "experiments/results/ablation128/DONE",
+      "source_bytes": 215,
+      "source_sha256": "6c87d50d70913e92dce9a2b1be7fa255607cabce7c4d1a7df0781cb87bc07f8e",
+      "export_bytes": 215,
+      "export_sha256": "6c87d50d70913e92dce9a2b1be7fa255607cabce7c4d1a7df0781cb87bc07f8e"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/PLAN_VI.html",
+      "path": "experiments/results/ablation128/PLAN_VI.html",
+      "source_bytes": 8306,
+      "source_sha256": "9bc21bb3b351f2a2b9a503c4f7ad9badf72a39bcba98ec8d45b33b8981c984ab",
+      "export_bytes": 8306,
+      "export_sha256": "9bc21bb3b351f2a2b9a503c4f7ad9badf72a39bcba98ec8d45b33b8981c984ab"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/config.json",
+      "path": "experiments/results/ablation128/config.json",
+      "source_bytes": 4716,
+      "source_sha256": "923a9eaef617028732f9e837d7e8231eeb0df51db177181daeb5cf2d10f779a4",
+      "export_bytes": 4716,
+      "export_sha256": "923a9eaef617028732f9e837d7e8231eeb0df51db177181daeb5cf2d10f779a4"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/no_communication/DONE",
+      "path": "experiments/results/ablation128/quality/no_communication/DONE",
+      "source_bytes": 198,
+      "source_sha256": "77e1d7a7357926a565af36f3c588176b133e6c28a41c98400d7b00c7a2a47192",
+      "export_bytes": 198,
+      "export_sha256": "77e1d7a7357926a565af36f3c588176b133e6c28a41c98400d7b00c7a2a47192"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/no_communication/model.json",
+      "path": "experiments/results/ablation128/quality/no_communication/model.json",
+      "source_bytes": 265,
+      "source_sha256": "daf7e712d8e4169c0d9d6716b92f81feab24e05bd51f6440a8b7a1a9bde894dd",
+      "export_bytes": 265,
+      "export_sha256": "daf7e712d8e4169c0d9d6716b92f81feab24e05bd51f6440a8b7a1a9bde894dd"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/no_communication/predictions.jsonl",
+      "path": "experiments/results/ablation128/quality/no_communication/predictions.jsonl.gz",
+      "source_bytes": 3014841,
+      "source_sha256": "f7357aff709271e2611f19f0d497ee47d0098e5ca4db7e4eb293a43ff91d0a38",
+      "export_bytes": 238231,
+      "export_sha256": "0e43a54400d030648a0bb843e38d517f18d9b066735b8f36dc88e8c41484f4ac"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/no_communication/progress.json",
+      "path": "experiments/results/ablation128/quality/no_communication/progress.json",
+      "source_bytes": 66,
+      "source_sha256": "9f45f1e5dc99cacde32f17852191f1537030efe50bcd306d1482fe2126f3b1a0",
+      "export_bytes": 66,
+      "export_sha256": "9f45f1e5dc99cacde32f17852191f1537030efe50bcd306d1482fe2126f3b1a0"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/original/DONE",
+      "path": "experiments/results/ablation128/quality/original/DONE",
+      "source_bytes": 198,
+      "source_sha256": "7248b666447d6da5f4317c398f7424a6cda0d2b955b536bccdf4ba6fd10ca66f",
+      "export_bytes": 198,
+      "export_sha256": "7248b666447d6da5f4317c398f7424a6cda0d2b955b536bccdf4ba6fd10ca66f"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/original/model.json",
+      "path": "experiments/results/ablation128/quality/original/model.json",
+      "source_bytes": 264,
+      "source_sha256": "b142551cfcd1238ed3099f6598dd1183e39a03bd72f2eec9a7d014e875f485e5",
+      "export_bytes": 264,
+      "export_sha256": "b142551cfcd1238ed3099f6598dd1183e39a03bd72f2eec9a7d014e875f485e5"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/original/predictions.jsonl",
+      "path": "experiments/results/ablation128/quality/original/predictions.jsonl.gz",
+      "source_bytes": 2627593,
+      "source_sha256": "ae17ac08ec149362b814e2a0ebaef019cc1c1ba551999703c0c98855c92e3ac6",
+      "export_bytes": 179932,
+      "export_sha256": "1e88647a8d6fc74638333e3a8d88fe36782af9c3172fdcb959dd2d2297da6fb9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/original/progress.json",
+      "path": "experiments/results/ablation128/quality/original/progress.json",
+      "source_bytes": 66,
+      "source_sha256": "3ab14d954f32581d24167e1d5c712217b86d6d54a163cb87688bbf2b62cf1f25",
+      "export_bytes": 66,
+      "export_sha256": "3ab14d954f32581d24167e1d5c712217b86d6d54a163cb87688bbf2b62cf1f25"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/rebuild_handoff/DONE",
+      "path": "experiments/results/ablation128/quality/rebuild_handoff/DONE",
+      "source_bytes": 198,
+      "source_sha256": "c700ecfc318447d0785785c4d90a285b6568b9ca2e7462b204956c0820a9fcd1",
+      "export_bytes": 198,
+      "export_sha256": "c700ecfc318447d0785785c4d90a285b6568b9ca2e7462b204956c0820a9fcd1"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/rebuild_handoff/model.json",
+      "path": "experiments/results/ablation128/quality/rebuild_handoff/model.json",
+      "source_bytes": 265,
+      "source_sha256": "1c251fdc671f9e8b735d3d8a12d46bca5cb49a29a4c68da82594dbdf939fe596",
+      "export_bytes": 265,
+      "export_sha256": "1c251fdc671f9e8b735d3d8a12d46bca5cb49a29a4c68da82594dbdf939fe596"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/rebuild_handoff/predictions.jsonl",
+      "path": "experiments/results/ablation128/quality/rebuild_handoff/predictions.jsonl.gz",
+      "source_bytes": 2690159,
+      "source_sha256": "44e40d7c4a018accc7afe06a5a25b93de8693252ea8bd508003ccd7d784c1b95",
+      "export_bytes": 183244,
+      "export_sha256": "19115dfddf686d3a39ba43c85af6a23d510df2fb6372c64b2ef81dcbdecb42a4"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/quality/rebuild_handoff/progress.json",
+      "path": "experiments/results/ablation128/quality/rebuild_handoff/progress.json",
+      "source_bytes": 66,
+      "source_sha256": "f1147fb3368c04ddd54d35346e8261ac781087694ccf1c2e58e1068743221716",
+      "export_bytes": 66,
+      "export_sha256": "f1147fb3368c04ddd54d35346e8261ac781087694ccf1c2e58e1068743221716"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/replay/DONE",
+      "path": "experiments/results/ablation128/replay/DONE",
+      "source_bytes": 84,
+      "source_sha256": "a4a700821f13d3b3c2dcc315c42877f9324b48efafaf227040c43e62dfd8997e",
+      "export_bytes": 84,
+      "export_sha256": "a4a700821f13d3b3c2dcc315c42877f9324b48efafaf227040c43e62dfd8997e"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/replay/measurements.jsonl",
+      "path": "experiments/results/ablation128/replay/measurements.jsonl.gz",
+      "source_bytes": 127494,
+      "source_sha256": "af71c3cdd7c73022f40304165045f1798c8f1409b6ab74bbe8237c63705e0bc1",
+      "export_bytes": 12371,
+      "export_sha256": "7f95cc10c83515e975709d356087007761285b768f57886d29857557d4af01ac"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/replay/model.json",
+      "path": "experiments/results/ablation128/replay/model.json",
+      "source_bytes": 264,
+      "source_sha256": "dbc2364dea3eaac1a7036f049130ffa51b789f0d9375465aabff7db4443367b6",
+      "export_bytes": 264,
+      "export_sha256": "dbc2364dea3eaac1a7036f049130ffa51b789f0d9375465aabff7db4443367b6"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/BRIEF_VI.html",
+      "path": "experiments/results/ablation128/report/BRIEF_VI.html",
+      "source_bytes": 4772,
+      "source_sha256": "fe31f33ff2be0ec4c37ec2e723badc9606aeb6395277c90a8f487b52225d1ee6",
+      "export_bytes": 4772,
+      "export_sha256": "fe31f33ff2be0ec4c37ec2e723badc9606aeb6395277c90a8f487b52225d1ee6"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/REPORT_VI.html",
+      "path": "experiments/results/ablation128/report/REPORT_VI.html",
+      "source_bytes": 16744,
+      "source_sha256": "fd1033de46c7eb13b6456b40a10697345dc500c6550b0dec4b8ddc4978d55551",
+      "export_bytes": 16744,
+      "export_sha256": "fd1033de46c7eb13b6456b40a10697345dc500c6550b0dec4b8ddc4978d55551"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/analysis_provenance.json",
+      "path": "experiments/results/ablation128/report/analysis_provenance.json",
+      "source_bytes": 489,
+      "source_sha256": "2477fcd238141c2238ba187c87f7893e84e15aa2143aa8ac4cb268d3e8ee8c6b",
+      "export_bytes": 489,
+      "export_sha256": "2477fcd238141c2238ba187c87f7893e84e15aa2143aa8ac4cb268d3e8ee8c6b"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/answer_comparison.csv",
+      "path": "experiments/results/ablation128/report/answer_comparison.csv",
+      "source_bytes": 37896,
+      "source_sha256": "324d14379ce641e8146f165583e9519515ed6de48577338bfa303ce5669756b2",
+      "export_bytes": 37896,
+      "export_sha256": "324d14379ce641e8146f165583e9519515ed6de48577338bfa303ce5669756b2"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/paired_quality.csv",
+      "path": "experiments/results/ablation128/report/paired_quality.csv",
+      "source_bytes": 483,
+      "source_sha256": "5f516045da49ea93fb2e2115bb6ab465cf21de47b2cc05a0af5d7e9a2b7298b6",
+      "export_bytes": 483,
+      "export_sha256": "5f516045da49ea93fb2e2115bb6ab465cf21de47b2cc05a0af5d7e9a2b7298b6"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/paired_replay.csv",
+      "path": "experiments/results/ablation128/report/paired_replay.csv",
+      "source_bytes": 236,
+      "source_sha256": "586680926a8f0956d47b3b30ebc78a9bc0cdfd9d73129538152ed16c22c57be8",
+      "export_bytes": 236,
+      "export_sha256": "586680926a8f0956d47b3b30ebc78a9bc0cdfd9d73129538152ed16c22c57be8"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/quality_summary.csv",
+      "path": "experiments/results/ablation128/report/quality_summary.csv",
+      "source_bytes": 835,
+      "source_sha256": "a0dc1becfcf6c1fe7f0268cc1fa718f729a6bbde29da8877c96932be2aeb8cf2",
+      "export_bytes": 835,
+      "export_sha256": "a0dc1becfcf6c1fe7f0268cc1fa718f729a6bbde29da8877c96932be2aeb8cf2"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/replay_summary.csv",
+      "path": "experiments/results/ablation128/report/replay_summary.csv",
+      "source_bytes": 992,
+      "source_sha256": "e020e9fd26f1ec40e1f98e9d66f5475cf73ef2623ff1f9c7da2b0637635be2fc",
+      "export_bytes": 992,
+      "export_sha256": "e020e9fd26f1ec40e1f98e9d66f5475cf73ef2623ff1f9c7da2b0637635be2fc"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/report/summary.json",
+      "path": "experiments/results/ablation128/report/summary.json",
+      "source_bytes": 15665,
+      "source_sha256": "7c3eea3a7668a7295ac4dd54659f4280c11a831a271cb92426c4094d8fa527d5",
+      "export_bytes": 15665,
+      "export_sha256": "7c3eea3a7668a7295ac4dd54659f4280c11a831a271cb92426c4094d8fa527d5"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/validation/DONE",
+      "path": "experiments/results/ablation128/validation/DONE",
+      "source_bytes": 51,
+      "source_sha256": "d943973a96cc616937fc0956cf8c796202b94e85c8627bf8090b8da0c72f54b8",
+      "export_bytes": 51,
+      "export_sha256": "d943973a96cc616937fc0956cf8c796202b94e85c8627bf8090b8da0c72f54b8"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/validation/bf16_diagnostic.json",
+      "path": "experiments/results/ablation128/validation/bf16_diagnostic.json",
+      "source_bytes": 3777,
+      "source_sha256": "1ac4d0d8e8fb1716703ce2d1af5cf1973b154a3e8a5920df3e6f33b0e6cd33cf",
+      "export_bytes": 3777,
+      "export_sha256": "1ac4d0d8e8fb1716703ce2d1af5cf1973b154a3e8a5920df3e6f33b0e6cd33cf"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/validation/model.json",
+      "path": "experiments/results/ablation128/validation/model.json",
+      "source_bytes": 265,
+      "source_sha256": "5aea290d886589802c4961b40ddb0ac369cd19bd67b003c25310eb2b5ea29f39",
+      "export_bytes": 265,
+      "export_sha256": "5aea290d886589802c4961b40ddb0ac369cd19bd67b003c25310eb2b5ea29f39"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/validation/native_comparison.json",
+      "path": "experiments/results/ablation128/validation/native_comparison.json",
+      "source_bytes": 67348,
+      "source_sha256": "3baf19b3351a3ba50ff0c6f64c17102c8d56eb69bf684e11aabd9f681109bc4b",
+      "export_bytes": 67348,
+      "export_sha256": "3baf19b3351a3ba50ff0c6f64c17102c8d56eb69bf684e11aabd9f681109bc4b"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/validation/phase.json",
+      "path": "experiments/results/ablation128/validation/phase.json",
+      "source_bytes": 97,
+      "source_sha256": "2261076c0aa415998e5fde0a88e25fa401dab74e40c718fdbff116d1e2507cb6",
+      "export_bytes": 97,
+      "export_sha256": "2261076c0aa415998e5fde0a88e25fa401dab74e40c718fdbff116d1e2507cb6"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/validation/validation.json",
+      "path": "experiments/results/ablation128/validation/validation.json",
+      "source_bytes": 8616,
+      "source_sha256": "72f2af06ff4e26a672d1f5d0e322b1540c7e2c333b9f1f5bcfc23e2733193ced",
+      "export_bytes": 8616,
+      "export_sha256": "72f2af06ff4e26a672d1f5d0e322b1540c7e2c333b9f1f5bcfc23e2733193ced"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/code/engine.py",
+      "path": "experiments/results/ablation128/submission/code/engine.py",
+      "source_bytes": 14358,
+      "source_sha256": "e818765456a5f6bc87bca1c5e67b9d0caf466eab7c173d1310957616f42ffa40",
+      "export_bytes": 14358,
+      "export_sha256": "e818765456a5f6bc87bca1c5e67b9d0caf466eab7c173d1310957616f42ffa40"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/code/experiment.py",
+      "path": "experiments/results/ablation128/submission/code/experiment.py",
+      "source_bytes": 17329,
+      "source_sha256": "b87c0021fbf8ce4911e46326e26e28a1ad5657991fd306d81b8a0df89ec1987a",
+      "export_bytes": 17329,
+      "export_sha256": "b87c0021fbf8ce4911e46326e26e28a1ad5657991fd306d81b8a0df89ec1987a"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/code/finalize_subset.py",
+      "path": "experiments/results/ablation128/submission/code/finalize_subset.py",
+      "source_bytes": 8321,
+      "source_sha256": "dc0471b06dff949f663a8590bb36817c019b0d93e341311df19ddec7fdec8f5e",
+      "export_bytes": 8321,
+      "export_sha256": "dc0471b06dff949f663a8590bb36817c019b0d93e341311df19ddec7fdec8f5e"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/code/run_gpu.sh",
+      "path": "experiments/results/ablation128/submission/code/run_gpu.sh",
+      "source_bytes": 729,
+      "source_sha256": "e7d36055b3ee6172837f14099447fa73a26fa1e059f3f3b0853e9267de996b12",
+      "export_bytes": 729,
+      "export_sha256": "e7d36055b3ee6172837f14099447fa73a26fa1e059f3f3b0853e9267de996b12"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/code/run_report.sh",
+      "path": "experiments/results/ablation128/submission/code/run_report.sh",
+      "source_bytes": 373,
+      "source_sha256": "56bb8b92bf6b26cf6ea7a1f45ccab06be12c59c4fb2a9a11078d5948acee86b9",
+      "export_bytes": 373,
+      "export_sha256": "56bb8b92bf6b26cf6ea7a1f45ccab06be12c59c4fb2a9a11078d5948acee86b9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/code/submit.py",
+      "path": "experiments/results/ablation128/submission/code/submit.py",
+      "source_bytes": 12633,
+      "source_sha256": "77488369c393cc30fd058ad66f34dfa8c53830da452c65584762f179d801cf3c",
+      "export_bytes": 12633,
+      "export_sha256": "77488369c393cc30fd058ad66f34dfa8c53830da452c65584762f179d801cf3c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/code/summarize.py",
+      "path": "experiments/results/ablation128/submission/code/summarize.py",
+      "source_bytes": 21008,
+      "source_sha256": "7baf3140102f273bb32b5cb13b27ed029e023fca8386d5d3d8d6bd81750c7007",
+      "export_bytes": 21008,
+      "export_sha256": "7baf3140102f273bb32b5cb13b27ed029e023fca8386d5d3d8d6bd81750c7007"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/data_provenance.json",
+      "path": "experiments/results/ablation128/submission/data_provenance.json",
+      "source_bytes": 1624,
+      "source_sha256": "f40fb083697211e7ab4397419b424ecfea85b96ffad2ef6c4928d58fddcd28ca",
+      "export_bytes": 1624,
+      "export_sha256": "f40fb083697211e7ab4397419b424ecfea85b96ffad2ef6c4928d58fddcd28ca"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/expected_samples.json",
+      "path": "experiments/results/ablation128/submission/expected_samples.json",
+      "source_bytes": 165317,
+      "source_sha256": "ff4c1c9c2ce15f77ab7f60a0e68f4e9a48064da4032141631bd1af21cb28d404",
+      "export_bytes": 165317,
+      "export_sha256": "ff4c1c9c2ce15f77ab7f60a0e68f4e9a48064da4032141631bd1af21cb28d404"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/final_checks.json",
+      "path": "experiments/results/ablation128/submission/final_checks.json",
+      "source_bytes": 298,
+      "source_sha256": "4662f7b6c122ca99328680ff10ce56ff01dd78aa51e8b94d68820b0e4ba03665",
+      "export_bytes": 298,
+      "export_sha256": "4662f7b6c122ca99328680ff10ce56ff01dd78aa51e8b94d68820b0e4ba03665"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc128-20261126T051815Z/submission/source_config.json",
+      "path": "experiments/results/ablation128/submission/source_config.json",
+      "source_bytes": 3649,
+      "source_sha256": "926dcf974f7d896e2a14bf1fbb6907c66be7deb64cdec94daa4cbbab3a6a9d59",
+      "export_bytes": 3649,
+      "export_sha256": "926dcf974f7d896e2a14bf1fbb6907c66be7deb64cdec94daa4cbbab3a6a9d59"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/DONE",
+      "path": "experiments/results/ablation256/DONE",
+      "source_bytes": 51,
+      "source_sha256": "fa56c351a51c72e96124d504f230cfe6331e2bdcb3d4c0a1f1f4bdbe9653e426",
+      "export_bytes": 51,
+      "export_sha256": "fa56c351a51c72e96124d504f230cfe6331e2bdcb3d4c0a1f1f4bdbe9653e426"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/PLAN_VI.html",
+      "path": "experiments/results/ablation256/PLAN_VI.html",
+      "source_bytes": 11042,
+      "source_sha256": "d9e91b247660e90b0e3824cf47a00edc7db7aac7615af6344e7f3f6214d6385a",
+      "export_bytes": 11042,
+      "export_sha256": "d9e91b247660e90b0e3824cf47a00edc7db7aac7615af6344e7f3f6214d6385a"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/config.json",
+      "path": "experiments/results/ablation256/config.json",
+      "source_bytes": 4234,
+      "source_sha256": "2180012c390d7f3e14cea9ca7b4142c66f02c6f744558b5cdafa913695bd090d",
+      "export_bytes": 4234,
+      "export_sha256": "2180012c390d7f3e14cea9ca7b4142c66f02c6f744558b5cdafa913695bd090d"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/current_stage.json",
+      "path": "experiments/results/ablation256/current_stage.json",
+      "source_bytes": 95,
+      "source_sha256": "7c939afd19421fa24365eb755b634d4424c37ee377c1b78e9cfc210d9da228c3",
+      "export_bytes": 95,
+      "export_sha256": "7c939afd19421fa24365eb755b634d4424c37ee377c1b78e9cfc210d9da228c3"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/no_communication/DONE",
+      "path": "experiments/results/ablation256/quality/no_communication/DONE",
+      "source_bytes": 69,
+      "source_sha256": "01cf7d224bb9986c03195ff1fa7271edef421a305a61119a4afa802f9e29d3b1",
+      "export_bytes": 69,
+      "export_sha256": "01cf7d224bb9986c03195ff1fa7271edef421a305a61119a4afa802f9e29d3b1"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/no_communication/model.json",
+      "path": "experiments/results/ablation256/quality/no_communication/model.json",
+      "source_bytes": 265,
+      "source_sha256": "fffaeb194376a2adbdf37cd921d4fa35ff0f3488c49060dabcf1d9d261ac0589",
+      "export_bytes": 265,
+      "export_sha256": "fffaeb194376a2adbdf37cd921d4fa35ff0f3488c49060dabcf1d9d261ac0589"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/no_communication/predictions.jsonl",
+      "path": "experiments/results/ablation256/quality/no_communication/predictions.jsonl.gz",
+      "source_bytes": 5989536,
+      "source_sha256": "c6b61068a207b177d2cbcf501072a2c0968b08df9af1113022d67c58f73591f4",
+      "export_bytes": 471308,
+      "export_sha256": "ced3314f922cee478a5bfd20ae34c438e3e57fbec0e94731abc2320a23545312"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/no_communication/progress.json",
+      "path": "experiments/results/ablation256/quality/no_communication/progress.json",
+      "source_bytes": 152,
+      "source_sha256": "38eec543ce293f0bb423f69baf919d644980241cf48e7290898fd2393c43f6e9",
+      "export_bytes": 152,
+      "export_sha256": "38eec543ce293f0bb423f69baf919d644980241cf48e7290898fd2393c43f6e9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/original/DONE",
+      "path": "experiments/results/ablation256/quality/original/DONE",
+      "source_bytes": 159,
+      "source_sha256": "54e60597a926be8914bcd82d0c04aa84db90b0ad4994bfc9ab15ab745ba1445c",
+      "export_bytes": 159,
+      "export_sha256": "54e60597a926be8914bcd82d0c04aa84db90b0ad4994bfc9ab15ab745ba1445c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/original/model.json",
+      "path": "experiments/results/ablation256/quality/original/model.json",
+      "source_bytes": 264,
+      "source_sha256": "b142551cfcd1238ed3099f6598dd1183e39a03bd72f2eec9a7d014e875f485e5",
+      "export_bytes": 264,
+      "export_sha256": "b142551cfcd1238ed3099f6598dd1183e39a03bd72f2eec9a7d014e875f485e5"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/original/predictions.jsonl",
+      "path": "experiments/results/ablation256/quality/original/predictions.jsonl.gz",
+      "source_bytes": 5295918,
+      "source_sha256": "8043456eb4e2a229503c8c7e2bcc9418d276b9dc47a91e41e4bec917a0c4590b",
+      "export_bytes": 360707,
+      "export_sha256": "3d2111f11ec2ed14f9aabaf6fdaa2a459f6876a2f0527379c4fe4da3bc643038"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/original/progress.json",
+      "path": "experiments/results/ablation256/quality/original/progress.json",
+      "source_bytes": 159,
+      "source_sha256": "54e60597a926be8914bcd82d0c04aa84db90b0ad4994bfc9ab15ab745ba1445c",
+      "export_bytes": 159,
+      "export_sha256": "54e60597a926be8914bcd82d0c04aa84db90b0ad4994bfc9ab15ab745ba1445c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/rebuild_handoff/DONE",
+      "path": "experiments/results/ablation256/quality/rebuild_handoff/DONE",
+      "source_bytes": 69,
+      "source_sha256": "2cc8add8b1525de10362e080420d3e78ffa2b103e058e9ee5fe01d112f22a5cb",
+      "export_bytes": 69,
+      "export_sha256": "2cc8add8b1525de10362e080420d3e78ffa2b103e058e9ee5fe01d112f22a5cb"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/rebuild_handoff/model.json",
+      "path": "experiments/results/ablation256/quality/rebuild_handoff/model.json",
+      "source_bytes": 264,
+      "source_sha256": "02e480332d45f4d769412de0292d2c4439c76d700827bfd29f5e9da4c9f85b86",
+      "export_bytes": 264,
+      "export_sha256": "02e480332d45f4d769412de0292d2c4439c76d700827bfd29f5e9da4c9f85b86"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/rebuild_handoff/predictions.jsonl",
+      "path": "experiments/results/ablation256/quality/rebuild_handoff/predictions.jsonl.gz",
+      "source_bytes": 5293975,
+      "source_sha256": "6e4573b2183ddbd284c0aa74e8713e74d33e6c228adcb446f6f7631e376fae03",
+      "export_bytes": 361687,
+      "export_sha256": "1b4321272ffc59d65a534c302b3f1f1e7d913bc623071fa94ea7910592831946"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/quality/rebuild_handoff/progress.json",
+      "path": "experiments/results/ablation256/quality/rebuild_handoff/progress.json",
+      "source_bytes": 151,
+      "source_sha256": "bf5663b80af01f44536658d4f7e4e7dbf318db01497bff3bb1f8b15275791c2b",
+      "export_bytes": 151,
+      "export_sha256": "bf5663b80af01f44536658d4f7e4e7dbf318db01497bff3bb1f8b15275791c2b"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/replay/DONE",
+      "path": "experiments/results/ablation256/replay/DONE",
+      "source_bytes": 84,
+      "source_sha256": "a4a700821f13d3b3c2dcc315c42877f9324b48efafaf227040c43e62dfd8997e",
+      "export_bytes": 84,
+      "export_sha256": "a4a700821f13d3b3c2dcc315c42877f9324b48efafaf227040c43e62dfd8997e"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/replay/measurements.jsonl",
+      "path": "experiments/results/ablation256/replay/measurements.jsonl.gz",
+      "source_bytes": 127494,
+      "source_sha256": "af71c3cdd7c73022f40304165045f1798c8f1409b6ab74bbe8237c63705e0bc1",
+      "export_bytes": 12371,
+      "export_sha256": "7f95cc10c83515e975709d356087007761285b768f57886d29857557d4af01ac"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/replay/model.json",
+      "path": "experiments/results/ablation256/replay/model.json",
+      "source_bytes": 264,
+      "source_sha256": "dbc2364dea3eaac1a7036f049130ffa51b789f0d9375465aabff7db4443367b6",
+      "export_bytes": 264,
+      "export_sha256": "dbc2364dea3eaac1a7036f049130ffa51b789f0d9375465aabff7db4443367b6"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/BRIEF_VI.html",
+      "path": "experiments/results/ablation256/report/BRIEF_VI.html",
+      "source_bytes": 5398,
+      "source_sha256": "ae97c702d051214c3a7fb8692f7fe1bdc2c4ff2c4c7883299478b7e32f88b8de",
+      "export_bytes": 5398,
+      "export_sha256": "ae97c702d051214c3a7fb8692f7fe1bdc2c4ff2c4c7883299478b7e32f88b8de"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/FINAL_VI.html",
+      "path": "experiments/results/ablation256/report/FINAL_VI.html",
+      "source_bytes": 5699,
+      "source_sha256": "529835bd8e61feb1def51579e09902ff88da721e937f505bb88c490a14f18e63",
+      "export_bytes": 5699,
+      "export_sha256": "529835bd8e61feb1def51579e09902ff88da721e937f505bb88c490a14f18e63"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/REPORT_VI.html",
+      "path": "experiments/results/ablation256/report/REPORT_VI.html",
+      "source_bytes": 16526,
+      "source_sha256": "631a4a16fd192f095afdc95d0b8c45858e2b6ebb7772609aaff854cf3e7614d1",
+      "export_bytes": 16526,
+      "export_sha256": "631a4a16fd192f095afdc95d0b8c45858e2b6ebb7772609aaff854cf3e7614d1"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/answer_comparison.csv",
+      "path": "experiments/results/ablation256/report/answer_comparison.csv",
+      "source_bytes": 74210,
+      "source_sha256": "5381651091293ab6c089e0f13b61fb611e67595743f17d2af6326c3c63940e4b",
+      "export_bytes": 74210,
+      "export_sha256": "5381651091293ab6c089e0f13b61fb611e67595743f17d2af6326c3c63940e4b"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/disjoint_blocks.csv",
+      "path": "experiments/results/ablation256/report/disjoint_blocks.csv",
+      "source_bytes": 308,
+      "source_sha256": "53c7d3358b2f7c4000a2052bf58e703433e8ddb5253f427b461dedf729cb54a5",
+      "export_bytes": 308,
+      "export_sha256": "53c7d3358b2f7c4000a2052bf58e703433e8ddb5253f427b461dedf729cb54a5"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/error_breakdown.csv",
+      "path": "experiments/results/ablation256/report/error_breakdown.csv",
+      "source_bytes": 138,
+      "source_sha256": "d47458d526bd7ba64bcd2896a98c3036fe407f6dcf24bbb27ff4a5b4767e2dfe",
+      "export_bytes": 138,
+      "export_sha256": "d47458d526bd7ba64bcd2896a98c3036fe407f6dcf24bbb27ff4a5b4767e2dfe"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/final_analysis.json",
+      "path": "experiments/results/ablation256/report/final_analysis.json",
+      "source_bytes": 2346,
+      "source_sha256": "95ed4adb7906c1c0decaf510e326018909a738d6a2b5ec22455029f6261c3571",
+      "export_bytes": 2346,
+      "export_sha256": "95ed4adb7906c1c0decaf510e326018909a738d6a2b5ec22455029f6261c3571"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/paired_error_transitions.csv",
+      "path": "experiments/results/ablation256/report/paired_error_transitions.csv",
+      "source_bytes": 144,
+      "source_sha256": "2cb42025ae0f985e5eadc34a7346912df82f409898ca94ae46f049e595ae8e5c",
+      "export_bytes": 144,
+      "export_sha256": "2cb42025ae0f985e5eadc34a7346912df82f409898ca94ae46f049e595ae8e5c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/paired_quality.csv",
+      "path": "experiments/results/ablation256/report/paired_quality.csv",
+      "source_bytes": 506,
+      "source_sha256": "d3c5e1d8adee6c4e7cf8ce38ce61b0db2a10a484b57518caed84a749500b87ff",
+      "export_bytes": 506,
+      "export_sha256": "d3c5e1d8adee6c4e7cf8ce38ce61b0db2a10a484b57518caed84a749500b87ff"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/paired_replay.csv",
+      "path": "experiments/results/ablation256/report/paired_replay.csv",
+      "source_bytes": 236,
+      "source_sha256": "586680926a8f0956d47b3b30ebc78a9bc0cdfd9d73129538152ed16c22c57be8",
+      "export_bytes": 236,
+      "export_sha256": "586680926a8f0956d47b3b30ebc78a9bc0cdfd9d73129538152ed16c22c57be8"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/quality_summary.csv",
+      "path": "experiments/results/ablation256/report/quality_summary.csv",
+      "source_bytes": 842,
+      "source_sha256": "65e0091e0fba249dbd912d7e8c157df572480e3d533f11280a7ca6e321d1f54d",
+      "export_bytes": 842,
+      "export_sha256": "65e0091e0fba249dbd912d7e8c157df572480e3d533f11280a7ca6e321d1f54d"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/replay_summary.csv",
+      "path": "experiments/results/ablation256/report/replay_summary.csv",
+      "source_bytes": 992,
+      "source_sha256": "e020e9fd26f1ec40e1f98e9d66f5475cf73ef2623ff1f9c7da2b0637635be2fc",
+      "export_bytes": 992,
+      "export_sha256": "e020e9fd26f1ec40e1f98e9d66f5475cf73ef2623ff1f9c7da2b0637635be2fc"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/report/summary.json",
+      "path": "experiments/results/ablation256/report/summary.json",
+      "source_bytes": 15695,
+      "source_sha256": "8815cf25c9735ee328c4a429745b50b73d05f4732a4051dcdb73a7687a304d9e",
+      "export_bytes": 15695,
+      "export_sha256": "8815cf25c9735ee328c4a429745b50b73d05f4732a4051dcdb73a7687a304d9e"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/validation/DONE",
+      "path": "experiments/results/ablation256/validation/DONE",
+      "source_bytes": 51,
+      "source_sha256": "d943973a96cc616937fc0956cf8c796202b94e85c8627bf8090b8da0c72f54b8",
+      "export_bytes": 51,
+      "export_sha256": "d943973a96cc616937fc0956cf8c796202b94e85c8627bf8090b8da0c72f54b8"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/validation/bf16_diagnostic.json",
+      "path": "experiments/results/ablation256/validation/bf16_diagnostic.json",
+      "source_bytes": 3777,
+      "source_sha256": "1ac4d0d8e8fb1716703ce2d1af5cf1973b154a3e8a5920df3e6f33b0e6cd33cf",
+      "export_bytes": 3777,
+      "export_sha256": "1ac4d0d8e8fb1716703ce2d1af5cf1973b154a3e8a5920df3e6f33b0e6cd33cf"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/validation/model.json",
+      "path": "experiments/results/ablation256/validation/model.json",
+      "source_bytes": 265,
+      "source_sha256": "5aea290d886589802c4961b40ddb0ac369cd19bd67b003c25310eb2b5ea29f39",
+      "export_bytes": 265,
+      "export_sha256": "5aea290d886589802c4961b40ddb0ac369cd19bd67b003c25310eb2b5ea29f39"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/validation/native_comparison.json",
+      "path": "experiments/results/ablation256/validation/native_comparison.json",
+      "source_bytes": 67348,
+      "source_sha256": "3baf19b3351a3ba50ff0c6f64c17102c8d56eb69bf684e11aabd9f681109bc4b",
+      "export_bytes": 67348,
+      "export_sha256": "3baf19b3351a3ba50ff0c6f64c17102c8d56eb69bf684e11aabd9f681109bc4b"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/validation/phase.json",
+      "path": "experiments/results/ablation256/validation/phase.json",
+      "source_bytes": 97,
+      "source_sha256": "2261076c0aa415998e5fde0a88e25fa401dab74e40c718fdbff116d1e2507cb6",
+      "export_bytes": 97,
+      "export_sha256": "2261076c0aa415998e5fde0a88e25fa401dab74e40c718fdbff116d1e2507cb6"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/validation/validation.json",
+      "path": "experiments/results/ablation256/validation/validation.json",
+      "source_bytes": 8616,
+      "source_sha256": "72f2af06ff4e26a672d1f5d0e322b1540c7e2c333b9f1f5bcfc23e2733193ced",
+      "export_bytes": 8616,
+      "export_sha256": "72f2af06ff4e26a672d1f5d0e322b1540c7e2c333b9f1f5bcfc23e2733193ced"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/checkpoint.py",
+      "path": "experiments/results/ablation256/submission/code/checkpoint.py",
+      "source_bytes": 6193,
+      "source_sha256": "72cdaedf36df5ca86b2612f744db7c2166f4b4979222594f0f3194ab6fd6b55f",
+      "export_bytes": 6193,
+      "export_sha256": "72cdaedf36df5ca86b2612f744db7c2166f4b4979222594f0f3194ab6fd6b55f"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/engine.py",
+      "path": "experiments/results/ablation256/submission/code/engine.py",
+      "source_bytes": 14358,
+      "source_sha256": "e818765456a5f6bc87bca1c5e67b9d0caf466eab7c173d1310957616f42ffa40",
+      "export_bytes": 14358,
+      "export_sha256": "e818765456a5f6bc87bca1c5e67b9d0caf466eab7c173d1310957616f42ffa40"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/experiment.py",
+      "path": "experiments/results/ablation256/submission/code/experiment.py",
+      "source_bytes": 18752,
+      "source_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12",
+      "export_bytes": 18752,
+      "export_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/run_gpu.sh",
+      "path": "experiments/results/ablation256/submission/code/run_gpu.sh",
+      "source_bytes": 729,
+      "source_sha256": "e7d36055b3ee6172837f14099447fa73a26fa1e059f3f3b0853e9267de996b12",
+      "export_bytes": 729,
+      "export_sha256": "e7d36055b3ee6172837f14099447fa73a26fa1e059f3f3b0853e9267de996b12"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/run_report.sh",
+      "path": "experiments/results/ablation256/submission/code/run_report.sh",
+      "source_bytes": 373,
+      "source_sha256": "56bb8b92bf6b26cf6ea7a1f45ccab06be12c59c4fb2a9a11078d5948acee86b9",
+      "export_bytes": 373,
+      "export_sha256": "56bb8b92bf6b26cf6ea7a1f45ccab06be12c59c4fb2a9a11078d5948acee86b9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/submit.py",
+      "path": "experiments/results/ablation256/submission/code/submit.py",
+      "source_bytes": 14208,
+      "source_sha256": "52ca0836c35e6f9c44e38062bba7cbf24954da78a28b1841688f9bae6716a13b",
+      "export_bytes": 14208,
+      "export_sha256": "52ca0836c35e6f9c44e38062bba7cbf24954da78a28b1841688f9bae6716a13b"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/summarize.py",
+      "path": "experiments/results/ablation256/submission/code/summarize.py",
+      "source_bytes": 27594,
+      "source_sha256": "4e2a4d7cce102d85b91f11d67e393541a018359fc3617ebe52428c35c65f77ae",
+      "export_bytes": 27594,
+      "export_sha256": "4e2a4d7cce102d85b91f11d67e393541a018359fc3617ebe52428c35c65f77ae"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/expected_samples.json",
+      "path": "experiments/results/ablation256/submission/expected_samples.json",
+      "source_bytes": 165317,
+      "source_sha256": "ff4c1c9c2ce15f77ab7f60a0e68f4e9a48064da4032141631bd1af21cb28d404",
+      "export_bytes": 165317,
+      "export_sha256": "ff4c1c9c2ce15f77ab7f60a0e68f4e9a48064da4032141631bd1af21cb28d404"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/imported_environment/config.json",
+      "path": "experiments/results/ablation256/submission/imported_environment/config.json",
+      "source_bytes": 3649,
+      "source_sha256": "926dcf974f7d896e2a14bf1fbb6907c66be7deb64cdec94daa4cbbab3a6a9d59",
+      "export_bytes": 3649,
+      "export_sha256": "926dcf974f7d896e2a14bf1fbb6907c66be7deb64cdec94daa4cbbab3a6a9d59"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/jobs.json",
+      "path": "experiments/results/ablation256/submission/jobs.json",
+      "source_bytes": 1220,
+      "source_sha256": "538f40f2f8d6152228666d98a4c9b5f5a39011c2cea5e4f6f34e939cff671e15",
+      "export_bytes": 1220,
+      "export_sha256": "538f40f2f8d6152228666d98a4c9b5f5a39011c2cea5e4f6f34e939cff671e15"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/preflight_checks.json",
+      "path": "experiments/results/ablation256/submission/preflight_checks.json",
+      "source_bytes": 668,
+      "source_sha256": "7afb7f5ffaac363ce0dc376b19a0d45441067f6f9cb6d948ab8aa7897f0e6991",
+      "export_bytes": 668,
+      "export_sha256": "7afb7f5ffaac363ce0dc376b19a0d45441067f6f9cb6d948ab8aa7897f0e6991"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/resume_provenance.json",
+      "path": "experiments/results/ablation256/submission/resume_provenance.json",
+      "source_bytes": 76233,
+      "source_sha256": "d09a75882747f72e6ddb1f5d40f77a27b125ef5329dadbb81a3bb1d855143cb9",
+      "export_bytes": 76233,
+      "export_sha256": "d09a75882747f72e6ddb1f5d40f77a27b125ef5329dadbb81a3bb1d855143cb9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/startup_check.json",
+      "path": "experiments/results/ablation256/submission/startup_check.json",
+      "source_bytes": 294,
+      "source_sha256": "e023e8ccb441ede236c1e9a59f317b8fac7e9c8d735a24d63c62cbdd792b4d8d",
+      "export_bytes": 294,
+      "export_sha256": "e023e8ccb441ede236c1e9a59f317b8fac7e9c8d735a24d63c62cbdd792b4d8d"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/runtime.env",
+      "path": "experiments/results/ablation256/runtime.env",
+      "source_bytes": 333,
+      "source_sha256": "81ac14c926effbb69d6413dfb0ecea069717d6d6a05efe3b24c444612cf1610c",
+      "export_bytes": 333,
+      "export_sha256": "81ac14c926effbb69d6413dfb0ecea069717d6d6a05efe3b24c444612cf1610c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/DONE",
+      "path": "experiments/results/compression16/DONE",
+      "source_bytes": 68,
+      "source_sha256": "a4921e470214019754df5bd355078b977e6c084a491324e52b82f7eb006d5088",
+      "export_bytes": 68,
+      "export_sha256": "a4921e470214019754df5bd355078b977e6c084a491324e52b82f7eb006d5088"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/REPORT_VI.md",
+      "path": "experiments/results/compression16/REPORT_VI.md",
+      "source_bytes": 1466,
+      "source_sha256": "e52f00447304f1cd36e2f67410e516191a44efac4159d7f3f8b2e4f82701b9a0",
+      "export_bytes": 1466,
+      "export_sha256": "e52f00447304f1cd36e2f67410e516191a44efac4159d7f3f8b2e4f82701b9a0"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/config.json",
+      "path": "experiments/results/compression16/config.json",
+      "source_bytes": 2697,
+      "source_sha256": "0733e6481a78ed682fff8809de312ee26ab61db54ac15043b58cf4ca593707fc",
+      "export_bytes": 2697,
+      "export_sha256": "0733e6481a78ed682fff8809de312ee26ab61db54ac15043b58cf4ca593707fc"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/environment.json",
+      "path": "experiments/results/compression16/environment.json",
+      "source_bytes": 264,
+      "source_sha256": "18e18ba23afc200938a95a3700e6cd8513252ee63d6dc50b9922ddce1856d023",
+      "export_bytes": 264,
+      "export_sha256": "18e18ba23afc200938a95a3700e6cd8513252ee63d6dc50b9922ddce1856d023"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/int4/predictions.jsonl",
+      "path": "experiments/results/compression16/int4/predictions.jsonl.gz",
+      "source_bytes": 460131,
+      "source_sha256": "ac98c07148562d3475e309bde98503fe4c764797cf55ab561d01b28dce97abb2",
+      "export_bytes": 58304,
+      "export_sha256": "506d4ede16cbacd3718495d353e642f12113d7b3480f8a803442328c964c72b0"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/int8/predictions.jsonl",
+      "path": "experiments/results/compression16/int8/predictions.jsonl.gz",
+      "source_bytes": 469984,
+      "source_sha256": "d63fb67a0971dc8f9fc5cd779a662b17caf0c53527075b0cad8877241827b080",
+      "export_bytes": 57882,
+      "export_sha256": "59ec9cbbe20eb57e26b59118aed579589081c867809c690059a351b405fa24ba"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/kv_profile.csv",
+      "path": "experiments/results/compression16/kv_profile.csv",
+      "source_bytes": 179404,
+      "source_sha256": "33e63d8aaa01429bf36ebac34a5f2a0f6e846489da57d59a7a64c269e4e447c3",
+      "export_bytes": 179404,
+      "export_sha256": "33e63d8aaa01429bf36ebac34a5f2a0f6e846489da57d59a7a64c269e4e447c3"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/latent_int4/predictions.jsonl",
+      "path": "experiments/results/compression16/latent_int4/predictions.jsonl.gz",
+      "source_bytes": 463444,
+      "source_sha256": "80b7fd8e19b386e22c90ec3c11ede81d84f8133aadd0f7db6af8ecd58e6830ac",
+      "export_bytes": 55590,
+      "export_sha256": "009ce70f079c718e5905b26a784663592fb3b5060b2cde38724af79a72ef4659"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/original/predictions.jsonl",
+      "path": "experiments/results/compression16/original/predictions.jsonl.gz",
+      "source_bytes": 356342,
+      "source_sha256": "405f75d8d143c3c02edbc5f6fbd8d7bfd3b5683d7b2bc53401be31032281b8f3",
+      "export_bytes": 27865,
+      "export_sha256": "d8b717168f7a5e72076c6a527ab6a105100664f524f2463729188746ad4e9202"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/progress.json",
+      "path": "experiments/results/compression16/progress.json",
+      "source_bytes": 168,
+      "source_sha256": "23a6db7d9ef379af17bef99235691c1370c7fe39d0d4320625da0a6a49275460",
+      "export_bytes": 168,
+      "export_sha256": "23a6db7d9ef379af17bef99235691c1370c7fe39d0d4320625da0a6a49275460"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/summary.json",
+      "path": "experiments/results/compression16/summary.json",
+      "source_bytes": 2021,
+      "source_sha256": "0e5e2bf979c5a975597588c8ed206c7f5f8002c9fcb5994df974058a03ae89d7",
+      "export_bytes": 2021,
+      "export_sha256": "0e5e2bf979c5a975597588c8ed206c7f5f8002c9fcb5994df974058a03ae89d7"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/codec.py",
+      "path": "experiments/results/compression16/submission/code/codec.py",
+      "source_bytes": 8021,
+      "source_sha256": "c97a6ca132fd4f9da6013764b08af534aadac12c155d25104cb37ad1b62748a2",
+      "export_bytes": 8021,
+      "export_sha256": "c97a6ca132fd4f9da6013764b08af534aadac12c155d25104cb37ad1b62748a2"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/engine.py",
+      "path": "experiments/results/compression16/submission/code/engine.py",
+      "source_bytes": 10930,
+      "source_sha256": "3281fffcc13fce4b7967555f46fd3a8f4632b542debb43657a7e2dd5df145e4d",
+      "export_bytes": 10930,
+      "export_sha256": "3281fffcc13fce4b7967555f46fd3a8f4632b542debb43657a7e2dd5df145e4d"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/experiment_support.py",
+      "path": "experiments/results/compression16/submission/code/experiment_support.py",
+      "source_bytes": 18752,
+      "source_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12",
+      "export_bytes": 18752,
+      "export_sha256": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/gpu_smoke.py",
+      "path": "experiments/results/compression16/submission/code/gpu_smoke.py",
+      "source_bytes": 1305,
+      "source_sha256": "6f96f4ffddfb648a04c04fe859b2de2f4036f141523aa76eefcad048f7fb9f17",
+      "export_bytes": 1305,
+      "export_sha256": "6f96f4ffddfb648a04c04fe859b2de2f4036f141523aa76eefcad048f7fb9f17"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/report.py",
+      "path": "experiments/results/compression16/submission/code/report.py",
+      "source_bytes": 5648,
+      "source_sha256": "b40121cc2faf4a0c646a0b9de4852bf162c2ca9ecbb6376a2fcd775020cab470",
+      "export_bytes": 5648,
+      "export_sha256": "b40121cc2faf4a0c646a0b9de4852bf162c2ca9ecbb6376a2fcd775020cab470"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/report_job.sh",
+      "path": "experiments/results/compression16/submission/code/report_job.sh",
+      "source_bytes": 281,
+      "source_sha256": "721db0af55892b3d7edb0776a9debe39e1fed6baa0092ef6e37cbde491e510c9",
+      "export_bytes": 281,
+      "export_sha256": "721db0af55892b3d7edb0776a9debe39e1fed6baa0092ef6e37cbde491e510c9"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/run.py",
+      "path": "experiments/results/compression16/submission/code/run.py",
+      "source_bytes": 4880,
+      "source_sha256": "4208aa0defaa73eea1f50f76399bc10af783f87a5832db5582af45e8954f4843",
+      "export_bytes": 4880,
+      "export_sha256": "4208aa0defaa73eea1f50f76399bc10af783f87a5832db5582af45e8954f4843"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/run_gpu.sh",
+      "path": "experiments/results/compression16/submission/code/run_gpu.sh",
+      "source_bytes": 671,
+      "source_sha256": "d557430d0b308602ac5b927701b414dbd516a8eed922be2a734280942eb5191c",
+      "export_bytes": 671,
+      "export_sha256": "d557430d0b308602ac5b927701b414dbd516a8eed922be2a734280942eb5191c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/submit.py",
+      "path": "experiments/results/compression16/submission/code/submit.py",
+      "source_bytes": 3191,
+      "source_sha256": "3123a98991d837ea072d82cc8ecb0625a88002dad18c8dfc5ea98ebf1f50325f",
+      "export_bytes": 3191,
+      "export_sha256": "3123a98991d837ea072d82cc8ecb0625a88002dad18c8dfc5ea98ebf1f50325f"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/test_codec.py",
+      "path": "experiments/results/compression16/submission/code/test_codec.py",
+      "source_bytes": 1830,
+      "source_sha256": "960cbb0b18a953e4fe5a4cd31384b362608f2aeada326fabcc66041d24788a69",
+      "export_bytes": 1830,
+      "export_sha256": "960cbb0b18a953e4fe5a4cd31384b362608f2aeada326fabcc66041d24788a69"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/jobs.json",
+      "path": "experiments/results/compression16/submission/jobs.json",
+      "source_bytes": 742,
+      "source_sha256": "6c7e1ccced9f91ff02d9e22bcb25a57016e80023f9a2efa4a2e1fe1fdc38943c",
+      "export_bytes": 742,
+      "export_sha256": "6c7e1ccced9f91ff02d9e22bcb25a57016e80023f9a2efa4a2e1fe1fdc38943c"
+    },
+    {
+      "source": "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/provenance.json",
+      "path": "experiments/results/compression16/submission/provenance.json",
+      "source_bytes": 2405,
+      "source_sha256": "474674709255e51723e32ddac2a7a49439aedca46af2246d82b08ce6cfcee0fe",
+      "export_bytes": 2405,
+      "export_sha256": "474674709255e51723e32ddac2a7a49439aedca46af2246d82b08ce6cfcee0fe"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-transfer-p2p-20261126T190052Z-rqkNgU/config.json",
+      "path": "experiments/results/transfer_p2p/config.json",
+      "source_bytes": 615,
+      "source_sha256": "dcea7172f74bb2dc0136163d38a53fe7ff680609db3005983c379ce9ca0931e0",
+      "export_bytes": 615,
+      "export_sha256": "dcea7172f74bb2dc0136163d38a53fe7ff680609db3005983c379ce9ca0931e0"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-transfer-p2p-20261126T190052Z-rqkNgU/loopback_l40s.json",
+      "path": "experiments/results/transfer_p2p/loopback_l40s.json",
+      "source_bytes": 12130,
+      "source_sha256": "27441be78ba0ab5b39abe9df330a36d5b0486523ccdf392483d7b1c85dfba9b8",
+      "export_bytes": 12130,
+      "export_sha256": "27441be78ba0ab5b39abe9df330a36d5b0486523ccdf392483d7b1c85dfba9b8"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-transfer-p2p-20261126T190052Z-rqkNgU/results.json",
+      "path": "experiments/results/transfer_p2p/results.json",
+      "source_bytes": 12010,
+      "source_sha256": "0abd59aea90d7815d5e784fb8bd365a26aa892a4c920380e75da1529c8f7eda8",
+      "export_bytes": 12010,
+      "export_sha256": "0abd59aea90d7815d5e784fb8bd365a26aa892a4c920380e75da1529c8f7eda8"
+    },
+    {
+      "source": "/home/hoangu/latentmas-ablation-runs/kv-transfer-p2p-20261126T190052Z-rqkNgU/smoke-frozen.json",
+      "path": "experiments/results/transfer_p2p/smoke-frozen.json",
+      "source_bytes": 8862,
+      "source_sha256": "796e8af035e304b9d681ecc635f7d7fa91819861f9142ddb232062d5e86ae7fa",
+      "export_bytes": 8862,
+      "export_sha256": "796e8af035e304b9d681ecc635f7d7fa91819861f9142ddb232062d5e86ae7fa"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/README.md",
+      "path": "experiments/paper_reproduction/README.md",
+      "source_bytes": 2937,
+      "source_sha256": "054a53e63d6578e1cea5526e07ce75c4c51838bcacfae8da82bccc54e244523d",
+      "export_bytes": 2962,
+      "export_sha256": "f9965a1cec804912be9ed06732a498e109bc7350cbe95d9cd8c213885d76c508",
+      "export_transformation": "Portable notebook/default path or updated report index; historical source hash retained."
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/README.md",
+      "path": "experiments/paper_reproduction/qkvcomm/README.md",
+      "source_bytes": 5055,
+      "source_sha256": "093c1f3d3df935eeb58ea9ee2487d2f474a71d4d1e4129cd5e5972fe1f4276e0",
+      "export_bytes": 5055,
+      "export_sha256": "093c1f3d3df935eeb58ea9ee2487d2f474a71d4d1e4129cd5e5972fe1f4276e0"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/create_followup.py",
+      "path": "experiments/paper_reproduction/qkvcomm/create_followup.py",
+      "source_bytes": 963,
+      "source_sha256": "b56589a994bff679f6f079ac32496c96c852c624f600fe4b3cafa566fe7da99f",
+      "export_bytes": 963,
+      "export_sha256": "b56589a994bff679f6f079ac32496c96c852c624f600fe4b3cafa566fe7da99f"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/pilot.py",
+      "path": "experiments/paper_reproduction/qkvcomm/pilot.py",
+      "source_bytes": 8832,
+      "source_sha256": "7e89b23c9807b84fdcb0001177892eabe92edd61bfd06f27eaba62c3bd95be28",
+      "export_bytes": 8832,
+      "export_sha256": "7e89b23c9807b84fdcb0001177892eabe92edd61bfd06f27eaba62c3bd95be28"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/pilot_chat.py",
+      "path": "experiments/paper_reproduction/qkvcomm/pilot_chat.py",
+      "source_bytes": 9171,
+      "source_sha256": "c1dfd26db402bd10a62ba64687c4f462655bbd0dd70bd521475590be4e959dba",
+      "export_bytes": 9171,
+      "export_sha256": "c1dfd26db402bd10a62ba64687c4f462655bbd0dd70bd521475590be4e959dba"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/results/DONE",
+      "path": "experiments/paper_reproduction/qkvcomm/results/DONE",
+      "source_bytes": 9,
+      "source_sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+      "export_bytes": 9,
+      "export_sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/results/manifest.json",
+      "path": "experiments/paper_reproduction/qkvcomm/results/manifest.json",
+      "source_bytes": 2651,
+      "source_sha256": "6efe0799aefc13d21838922af435e7ba3b31937598d03508e5e40932a7f36b82",
+      "export_bytes": 2651,
+      "export_sha256": "6efe0799aefc13d21838922af435e7ba3b31937598d03508e5e40932a7f36b82"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/results/records.jsonl",
+      "path": "experiments/paper_reproduction/qkvcomm/results/records.jsonl",
+      "source_bytes": 44565,
+      "source_sha256": "99669dcd4b686b09ca30a2e7b8f035ab7925f534dbc367da70dfe4cbf97babe0",
+      "export_bytes": 44565,
+      "export_sha256": "99669dcd4b686b09ca30a2e7b8f035ab7925f534dbc367da70dfe4cbf97babe0"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/results/summary.json",
+      "path": "experiments/paper_reproduction/qkvcomm/results/summary.json",
+      "source_bytes": 1028,
+      "source_sha256": "d10d1dd8b588e944e8efd176426a13a6952ea41c6e49b18b5b61a4f1b04e212f",
+      "export_bytes": 1028,
+      "export_sha256": "d10d1dd8b588e944e8efd176426a13a6952ea41c6e49b18b5b61a4f1b04e212f"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/results_chat/DONE",
+      "path": "experiments/paper_reproduction/qkvcomm/results_chat/DONE",
+      "source_bytes": 9,
+      "source_sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1",
+      "export_bytes": 9,
+      "export_sha256": "37a40f08d8548dba289b9b0bb35bcf63b359f6d37ee86044ebc6b6da080b9ec1"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/results_chat/manifest.json",
+      "path": "experiments/paper_reproduction/qkvcomm/results_chat/manifest.json",
+      "source_bytes": 2705,
+      "source_sha256": "a9a6cff062e2677d120947257cface9f9d11269c83e33f939fdcbb374f08bd82",
+      "export_bytes": 2705,
+      "export_sha256": "a9a6cff062e2677d120947257cface9f9d11269c83e33f939fdcbb374f08bd82"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/results_chat/records.jsonl",
+      "path": "experiments/paper_reproduction/qkvcomm/results_chat/records.jsonl",
+      "source_bytes": 34661,
+      "source_sha256": "2cf8aac075e795971bef15ee8f57874a7ff96b54867c9d28f19b53d9725f0043",
+      "export_bytes": 34661,
+      "export_sha256": "2cf8aac075e795971bef15ee8f57874a7ff96b54867c9d28f19b53d9725f0043"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/results_chat/summary.json",
+      "path": "experiments/paper_reproduction/qkvcomm/results_chat/summary.json",
+      "source_bytes": 1012,
+      "source_sha256": "3d81233a4bca4c5b90b147c4d5bd5fd6b63626cea6715b6698c22406782cb332",
+      "export_bytes": 1012,
+      "export_sha256": "3d81233a4bca4c5b90b147c4d5bd5fd6b63626cea6715b6698c22406782cb332"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/run_pilot.sh",
+      "path": "experiments/paper_reproduction/qkvcomm/run_pilot.sh",
+      "source_bytes": 672,
+      "source_sha256": "5cd44e39fe59a63dfdda2aae6d879ef3509ed9f178c6521949fcab74ffd17e01",
+      "export_bytes": 672,
+      "export_sha256": "5cd44e39fe59a63dfdda2aae6d879ef3509ed9f178c6521949fcab74ffd17e01"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/run_pilot_chat.sh",
+      "path": "experiments/paper_reproduction/qkvcomm/run_pilot_chat.sh",
+      "source_bytes": 672,
+      "source_sha256": "a68f001512fb7194bd27dd4520dcbff5752eca6477c43060f8bc27a95044ee5d",
+      "export_bytes": 672,
+      "export_sha256": "a68f001512fb7194bd27dd4520dcbff5752eca6477c43060f8bc27a95044ee5d"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/submission/SHA256SUMS.txt",
+      "path": "experiments/paper_reproduction/qkvcomm/submission/SHA256SUMS.txt",
+      "source_bytes": 603,
+      "source_sha256": "f9f8bb44584e00342289e69b17b7b392829a3356a92e029fc8fc0b184b81a2ea",
+      "export_bytes": 603,
+      "export_sha256": "f9f8bb44584e00342289e69b17b7b392829a3356a92e029fc8fc0b184b81a2ea"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/submission/pilot.py",
+      "path": "experiments/paper_reproduction/qkvcomm/submission/pilot.py",
+      "source_bytes": 8832,
+      "source_sha256": "7e89b23c9807b84fdcb0001177892eabe92edd61bfd06f27eaba62c3bd95be28",
+      "export_bytes": 8832,
+      "export_sha256": "7e89b23c9807b84fdcb0001177892eabe92edd61bfd06f27eaba62c3bd95be28"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/submission/pilot_chat.py",
+      "path": "experiments/paper_reproduction/qkvcomm/submission/pilot_chat.py",
+      "source_bytes": 9171,
+      "source_sha256": "c1dfd26db402bd10a62ba64687c4f462655bbd0dd70bd521475590be4e959dba",
+      "export_bytes": 9171,
+      "export_sha256": "c1dfd26db402bd10a62ba64687c4f462655bbd0dd70bd521475590be4e959dba"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/submission/run_pilot.sh",
+      "path": "experiments/paper_reproduction/qkvcomm/submission/run_pilot.sh",
+      "source_bytes": 672,
+      "source_sha256": "5cd44e39fe59a63dfdda2aae6d879ef3509ed9f178c6521949fcab74ffd17e01",
+      "export_bytes": 672,
+      "export_sha256": "5cd44e39fe59a63dfdda2aae6d879ef3509ed9f178c6521949fcab74ffd17e01"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/qkvcomm/submission/run_pilot_chat.sh",
+      "path": "experiments/paper_reproduction/qkvcomm/submission/run_pilot_chat.sh",
+      "source_bytes": 672,
+      "source_sha256": "a68f001512fb7194bd27dd4520dcbff5752eca6477c43060f8bc27a95044ee5d",
+      "export_bytes": 672,
+      "export_sha256": "a68f001512fb7194bd27dd4520dcbff5752eca6477c43060f8bc27a95044ee5d"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/README.md",
+      "path": "experiments/paper_reproduction/obf-experiments/README.md",
+      "source_bytes": 1717,
+      "source_sha256": "21fe323a2477856e8989b6edb66985286611c1387f9b8fa913bb7769e19cae7b",
+      "export_bytes": 1902,
+      "export_sha256": "a88b6bfa9ab1920e53feb417ea06a1e24a3e3694caf3e9165d3ec99a3858ecf6",
+      "export_transformation": "Portable notebook/default path or updated report index; historical source hash retained."
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/SUBMISSION_AUDIT.md",
+      "path": "experiments/paper_reproduction/obf-experiments/SUBMISSION_AUDIT.md",
+      "source_bytes": 1505,
+      "source_sha256": "aadec9a8c3320b1530db3e17d47b507f6be156289c6fbdf579d3bd1547cb01a5",
+      "export_bytes": 1505,
+      "export_sha256": "aadec9a8c3320b1530db3e17d47b507f6be156289c6fbdf579d3bd1547cb01a5"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/launch_offline.py",
+      "path": "experiments/paper_reproduction/obf-experiments/launch_offline.py",
+      "source_bytes": 803,
+      "source_sha256": "2dde91e6ab69f5e303dc9c40b4c4ce6f9a7444493d481639034be2acbf165e5e",
+      "export_bytes": 803,
+      "export_sha256": "2dde91e6ab69f5e303dc9c40b4c4ce6f9a7444493d481639034be2acbf165e5e"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/report_job.sh",
+      "path": "experiments/paper_reproduction/obf-experiments/report_job.sh",
+      "source_bytes": 140,
+      "source_sha256": "5b24391bdc64d903224edd38624116caae44544662c728313eb878e74070487b",
+      "export_bytes": 140,
+      "export_sha256": "5b24391bdc64d903224edd38624116caae44544662c728313eb878e74070487b"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921502/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/nvidia-smi.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921502/nvidia-smi.txt",
+      "source_bytes": 1778,
+      "source_sha256": "311b9c1b0ad190f5093f56abec434fb0efd4e58da9d99310c87b7290b4e46a29",
+      "export_bytes": 1778,
+      "export_sha256": "311b9c1b0ad190f5093f56abec434fb0efd4e58da9d99310c87b7290b4e46a29"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/pip-freeze.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921502/pip-freeze.txt",
+      "source_bytes": 1515,
+      "source_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4",
+      "export_bytes": 1515,
+      "export_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/seed-4/hobf/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921502/seed-4/hobf/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/seed-4/hobf/c4684912_20261127-063924_p142392/config.json",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921502/seed-4/hobf/c4684912_20261127-063924_p142392/config.json",
+      "source_bytes": 712,
+      "source_sha256": "a2252701b116d8fcf496bf782945a5c1dbb4b813becfa33c50d7c60dbfc93c19",
+      "export_bytes": 712,
+      "export_sha256": "a2252701b116d8fcf496bf782945a5c1dbb4b813becfa33c50d7c60dbfc93c19"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/seed-4/hobf/c4684912_20261127-063924_p142392/raw_output.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921502/seed-4/hobf/c4684912_20261127-063924_p142392/raw_output.txt",
+      "source_bytes": 188565,
+      "source_sha256": "b8a4f85a130cd9e9e34e4f92c452090156a85d88e511799a1f4eba75fae3b67e",
+      "export_bytes": 188565,
+      "export_sha256": "b8a4f85a130cd9e9e34e4f92c452090156a85d88e511799a1f4eba75fae3b67e"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/source_commit.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921502/source_commit.txt",
+      "source_bytes": 41,
+      "source_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae",
+      "export_bytes": 41,
+      "export_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921502/source_status.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921502/source_status.txt",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921509/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/nvidia-smi.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921509/nvidia-smi.txt",
+      "source_bytes": 1778,
+      "source_sha256": "93b8301a695b02932dd95fa65c639bc4ed28d94c7631ecc9369812b44fa0dcfe",
+      "export_bytes": 1778,
+      "export_sha256": "93b8301a695b02932dd95fa65c639bc4ed28d94c7631ecc9369812b44fa0dcfe"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/pip-freeze.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921509/pip-freeze.txt",
+      "source_bytes": 1515,
+      "source_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4",
+      "export_bytes": 1515,
+      "export_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/seed-4/full/8a2f8c02_20261127-062746_p140529/config.json",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921509/seed-4/full/8a2f8c02_20261127-062746_p140529/config.json",
+      "source_bytes": 712,
+      "source_sha256": "8d7dcc0a14779626d2dbec31ba4b66f8c59820c4775bce2747e21f9740de9e7d",
+      "export_bytes": 712,
+      "export_sha256": "8d7dcc0a14779626d2dbec31ba4b66f8c59820c4775bce2747e21f9740de9e7d"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/seed-4/full/8a2f8c02_20261127-062746_p140529/raw_output.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921509/seed-4/full/8a2f8c02_20261127-062746_p140529/raw_output.txt",
+      "source_bytes": 191288,
+      "source_sha256": "ff28d2cff1f80d7f5ab580cf7be5fd41f66e9f33d0fab235f1f0b1d54403ae26",
+      "export_bytes": 191288,
+      "export_sha256": "ff28d2cff1f80d7f5ab580cf7be5fd41f66e9f33d0fab235f1f0b1d54403ae26"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/seed-4/full/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921509/seed-4/full/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/source_commit.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921509/source_commit.txt",
+      "source_bytes": 41,
+      "source_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae",
+      "export_bytes": 41,
+      "export_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921509/source_status.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921509/source_status.txt",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921546/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921546/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921546/nvidia-smi.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921546/nvidia-smi.txt",
+      "source_bytes": 1778,
+      "source_sha256": "95526024abb9c42a16856cd3f776e75316b67d161a4c58cb36410d6b1246fe85",
+      "export_bytes": 1778,
+      "export_sha256": "95526024abb9c42a16856cd3f776e75316b67d161a4c58cb36410d6b1246fe85"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921546/pip-freeze.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921546/pip-freeze.txt",
+      "source_bytes": 1515,
+      "source_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4",
+      "export_bytes": 1515,
+      "export_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921546/seed-4/layerwise/822c523a_20261127-063138_p141237/config.json",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921546/seed-4/layerwise/822c523a_20261127-063138_p141237/config.json",
+      "source_bytes": 722,
+      "source_sha256": "06ddf2ef32126680af0d87cb80cd765291b2a2446fb1c855ee4f133b5d00b8da",
+      "export_bytes": 722,
+      "export_sha256": "06ddf2ef32126680af0d87cb80cd765291b2a2446fb1c855ee4f133b5d00b8da"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921546/seed-4/layerwise/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921546/seed-4/layerwise/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921546/source_commit.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921546/source_commit.txt",
+      "source_bytes": 41,
+      "source_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae",
+      "export_bytes": 41,
+      "export_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921546/source_status.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921546/source_status.txt",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921597/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/nvidia-smi.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921597/nvidia-smi.txt",
+      "source_bytes": 1778,
+      "source_sha256": "9083f70ff271337d8a2fbb507097285db860cd0883fec851b1306fb98beeb0bb",
+      "export_bytes": 1778,
+      "export_sha256": "9083f70ff271337d8a2fbb507097285db860cd0883fec851b1306fb98beeb0bb"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/pip-freeze.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921597/pip-freeze.txt",
+      "source_bytes": 1515,
+      "source_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4",
+      "export_bytes": 1515,
+      "export_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/seed-4/lobf/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921597/seed-4/lobf/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/seed-4/lobf/c708464f_20261127-063444_p141891/config.json",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921597/seed-4/lobf/c708464f_20261127-063444_p141891/config.json",
+      "source_bytes": 712,
+      "source_sha256": "c3da48eff118321e177d7c6f540c2c34e69681126b1a54818a3951e8e4fc7f8f",
+      "export_bytes": 712,
+      "export_sha256": "c3da48eff118321e177d7c6f540c2c34e69681126b1a54818a3951e8e4fc7f8f"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/seed-4/lobf/c708464f_20261127-063444_p141891/raw_output.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921597/seed-4/lobf/c708464f_20261127-063444_p141891/raw_output.txt",
+      "source_bytes": 196363,
+      "source_sha256": "2b08ac8157d45b08d5308c9b24306eb387a5a48a485c283d397ca889ec064ae8",
+      "export_bytes": 196363,
+      "export_sha256": "2b08ac8157d45b08d5308c9b24306eb387a5a48a485c283d397ca889ec064ae8"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/source_commit.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921597/source_commit.txt",
+      "source_bytes": 41,
+      "source_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae",
+      "export_bytes": 41,
+      "export_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921597/source_status.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921597/source_status.txt",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921648/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921648/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921648/nvidia-smi.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921648/nvidia-smi.txt",
+      "source_bytes": 1778,
+      "source_sha256": "5b0bb09f1d049a0b31aee097d94b8a89bffed360708e00053003a1682a2e85f5",
+      "export_bytes": 1778,
+      "export_sha256": "5b0bb09f1d049a0b31aee097d94b8a89bffed360708e00053003a1682a2e85f5"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921648/pip-freeze.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921648/pip-freeze.txt",
+      "source_bytes": 1515,
+      "source_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4",
+      "export_bytes": 1515,
+      "export_sha256": "f12cd04f82c2b58847fe669d873ef28e3fa6d33d9c1666c8b3e69c5fc8be9cf4"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921648/seed-4/headwise/8ca35ea5_20261127-063917_p1139280/config.json",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921648/seed-4/headwise/8ca35ea5_20261127-063917_p1139280/config.json",
+      "source_bytes": 720,
+      "source_sha256": "ab3efceeb4df5e57a08d68641eff710c2d5aa6a625b601763e54176eb1c479ca",
+      "export_bytes": 720,
+      "export_sha256": "ab3efceeb4df5e57a08d68641eff710c2d5aa6a625b601763e54176eb1c479ca"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921648/seed-4/headwise/DONE",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921648/seed-4/headwise/DONE",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921648/source_commit.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921648/source_commit.txt",
+      "source_bytes": 41,
+      "source_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae",
+      "export_bytes": 41,
+      "export_sha256": "9e9088ee0e2975df8f90db18b0bb7f1541ebc7b7f5c848a85a2d7d91e7ba8cae"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/pilot-4921648/source_status.txt",
+      "path": "experiments/paper_reproduction/obf-experiments/results/pilot-4921648/source_status.txt",
+      "source_bytes": 0,
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "export_bytes": 0,
+      "export_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/report-4921502/REPORT_VI.md",
+      "path": "experiments/paper_reproduction/obf-experiments/results/report-4921502/REPORT_VI.md",
+      "source_bytes": 963,
+      "source_sha256": "1b17bb8bc6e6e4becad7e3bdf0e5d925ef3b7d90089b02e4d81a54a85e2b9710",
+      "export_bytes": 963,
+      "export_sha256": "1b17bb8bc6e6e4becad7e3bdf0e5d925ef3b7d90089b02e4d81a54a85e2b9710"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/report-4921502/summary.csv",
+      "path": "experiments/paper_reproduction/obf-experiments/results/report-4921502/summary.csv",
+      "source_bytes": 828,
+      "source_sha256": "2129e50f067c7a9784ec5eb2eb0d6ffc79fabdae94fae1d6f2d6431c486f9db7",
+      "export_bytes": 828,
+      "export_sha256": "2129e50f067c7a9784ec5eb2eb0d6ffc79fabdae94fae1d6f2d6431c486f9db7"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/results/report-4921502/summary.json",
+      "path": "experiments/paper_reproduction/obf-experiments/results/report-4921502/summary.json",
+      "source_bytes": 5101,
+      "source_sha256": "74393e67af36f60c31a21b68210e17568538ac599529eb541e62a0aae5a990ef",
+      "export_bytes": 5101,
+      "export_sha256": "74393e67af36f60c31a21b68210e17568538ac599529eb541e62a0aae5a990ef"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/run_pilot.sh",
+      "path": "experiments/paper_reproduction/obf-experiments/run_pilot.sh",
+      "source_bytes": 1795,
+      "source_sha256": "5fa3227712453407802cb39787b758661ee656e12fcdcb8bedc85f0ca14d9745",
+      "export_bytes": 1795,
+      "export_sha256": "5fa3227712453407802cb39787b758661ee656e12fcdcb8bedc85f0ca14d9745"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/submit_pilot.sh",
+      "path": "experiments/paper_reproduction/obf-experiments/submit_pilot.sh",
+      "source_bytes": 431,
+      "source_sha256": "bab36e27fc2b64bb8364870be7e2866723ecd61dfc77ba78d01ab9a1b4db6931",
+      "export_bytes": 431,
+      "export_sha256": "bab36e27fc2b64bb8364870be7e2866723ecd61dfc77ba78d01ab9a1b4db6931"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/obf-experiments/summarize.py",
+      "path": "experiments/paper_reproduction/obf-experiments/summarize.py",
+      "source_bytes": 3839,
+      "source_sha256": "fabacae54e0093f17ef3d58a5b45364c635777c9c933306cf13d4e029630dc3d",
+      "export_bytes": 3839,
+      "export_sha256": "fabacae54e0093f17ef3d58a5b45364c635777c9c933306cf13d4e029630dc3d"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/REPORT_VI.md",
+      "path": "experiments/paper_reproduction/polykv/REPORT_VI.md",
+      "source_bytes": 4549,
+      "source_sha256": "fba26720a16f3d6ea53d4f5e6febcaad697121dd2b27a91b7e559fbbdc1746eb",
+      "export_bytes": 4549,
+      "export_sha256": "fba26720a16f3d6ea53d4f5e6febcaad697121dd2b27a91b7e559fbbdc1746eb"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/agents/agent_results.json",
+      "path": "experiments/paper_reproduction/polykv/run/agents/agent_results.json",
+      "source_bytes": 3014,
+      "source_sha256": "e19b5d522b25fd4bcfe428a68366b203540f76d9bfbeafb3f300102a7832e9ff",
+      "export_bytes": 3014,
+      "export_sha256": "e19b5d522b25fd4bcfe428a68366b203540f76d9bfbeafb3f300102a7832e9ff"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/agents/result.json",
+      "path": "experiments/paper_reproduction/polykv/run/agents/result.json",
+      "source_bytes": 1825,
+      "source_sha256": "46912bf0f727add6c457f9b385796ec83639949ed2a03b7e03cc6132fe76ae4a",
+      "export_bytes": 1825,
+      "export_sha256": "46912bf0f727add6c457f9b385796ec83639949ed2a03b7e03cc6132fe76ae4a"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/report_agents.py",
+      "path": "experiments/paper_reproduction/polykv/run/report_agents.py",
+      "source_bytes": 1193,
+      "source_sha256": "3850fed33deb3da9a22a3fd29fe7637015481b9c4e620ada921dfd2bfec9c8c2",
+      "export_bytes": 1193,
+      "export_sha256": "3850fed33deb3da9a22a3fd29fe7637015481b9c4e620ada921dfd2bfec9c8c2"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/report_agents.sh",
+      "path": "experiments/paper_reproduction/polykv/run/report_agents.sh",
+      "source_bytes": 336,
+      "source_sha256": "ddbbabccdfa7e43df7cedfe90b57e3d26c5fcecd2fdaf6e497b04b89e7197bf2",
+      "export_bytes": 336,
+      "export_sha256": "ddbbabccdfa7e43df7cedfe90b57e3d26c5fcecd2fdaf6e497b04b89e7197bf2"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/reproduce_agents.py",
+      "path": "experiments/paper_reproduction/polykv/run/reproduce_agents.py",
+      "source_bytes": 2623,
+      "source_sha256": "1fc4543b75edb26d464cecb6d020a1f8744b14c2e2b985168ec7f477830dfc31",
+      "export_bytes": 2623,
+      "export_sha256": "1fc4543b75edb26d464cecb6d020a1f8744b14c2e2b985168ec7f477830dfc31"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/reproduce_test4.py",
+      "path": "experiments/paper_reproduction/polykv/run/reproduce_test4.py",
+      "source_bytes": 4777,
+      "source_sha256": "3f1365742d5757d69a17ed1cf57bc6ca743883f1b925d8aeebd6acdecf19ee1a",
+      "export_bytes": 4777,
+      "export_sha256": "3f1365742d5757d69a17ed1cf57bc6ca743883f1b925d8aeebd6acdecf19ee1a"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/result.json",
+      "path": "experiments/paper_reproduction/polykv/run/result.json",
+      "source_bytes": 1824,
+      "source_sha256": "a97801493872d3fa4c7287ecad01f31319c47755c10d518adb0f388834aa9959",
+      "export_bytes": 1824,
+      "export_sha256": "a97801493872d3fa4c7287ecad01f31319c47755c10d518adb0f388834aa9959"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/run_agents.sh",
+      "path": "experiments/paper_reproduction/polykv/run/run_agents.sh",
+      "source_bytes": 766,
+      "source_sha256": "708bf4dc233539485a4d8ca557a08e9c480184c690d7ddfe9eae8f9985b06add",
+      "export_bytes": 766,
+      "export_sha256": "708bf4dc233539485a4d8ca557a08e9c480184c690d7ddfe9eae8f9985b06add"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/run_test4.sh",
+      "path": "experiments/paper_reproduction/polykv/run/run_test4.sh",
+      "source_bytes": 757,
+      "source_sha256": "7d2800168689a40f9448c4a3ebac0e5dbe2c7a04003cc012ebaeb6277025dbc7",
+      "export_bytes": 757,
+      "export_sha256": "7d2800168689a40f9448c4a3ebac0e5dbe2c7a04003cc012ebaeb6277025dbc7"
+    },
+    {
+      "source": "/home/hoangu/paper-reproduction/polykv/run/submitted_4915079.sh",
+      "path": "experiments/paper_reproduction/polykv/run/submitted_4915079.sh",
+      "source_bytes": 704,
+      "source_sha256": "97560c579e1c038e9091131b6c9e400c5b6c03d52e9d8427d1c2248b8a3221f6",
+      "export_bytes": 704,
+      "export_sha256": "97560c579e1c038e9091131b6c9e400c5b6c03d52e9d8427d1c2248b8a3221f6"
+    }
+  ],
+  "c2c_runtime": {
+    "path": "experiments/c2c/results/pilot16",
+    "source": "/home/hoangu/C2C_research/quantization/runs/pilot16-20261127T020904Z",
+    "allocation": "4902488",
+    "step": "4902488.21",
+    "completed": true
+  },
+  "exported_at_utc": "2026-11-27T02:15:06.290598+00:00"
+}

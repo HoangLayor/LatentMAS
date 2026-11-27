@@ -1,0 +1,9 @@
+{
+  "checked_at_utc": "2026-11-24T17:13:28.461995+00:00",
+  "loader": "original data.load_arc_challenge(test)",
+  "samples": 1172,
+  "unique_questions": 1172,
+  "first_256_question_gold_identical_to_previous_run": true,
+  "all_gold_labels_valid": true,
+  "ordered_samples_sha256": "0af75fa00b667c904264538b4d256f4ee7427bc728b18d1930c1f4f2c41a7c7f"
+}

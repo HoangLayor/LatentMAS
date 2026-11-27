@@ -1,0 +1,95 @@
+{
+  "complete": true,
+  "quality": [
+    {
+      "mode": "original",
+      "samples": 16,
+      "correct": 8,
+      "accuracy": 0.5,
+      "parser_failures": 0,
+      "gained": 0,
+      "lost": 0,
+      "mcnemar_p": 1.0,
+      "answer_changes": 0,
+      "wire_ratio": 1.0,
+      "wire_bytes_mean": 1719552,
+      "encode_decode_ms_mean": 0.0,
+      "fixed_work_seconds_mean": 0.3122508925540994,
+      "fixed_work_ratio": 1.0,
+      "fixed_work_ratio_bootstrap95": [
+        1.0,
+        1.0
+      ],
+      "peak_allocated_bytes": 3362085888
+    },
+    {
+      "mode": "int8",
+      "samples": 16,
+      "correct": 8,
+      "accuracy": 0.5,
+      "parser_failures": 0,
+      "gained": 0,
+      "lost": 0,
+      "mcnemar_p": 1.0,
+      "answer_changes": 0,
+      "wire_ratio": 0.5346700768572279,
+      "wire_bytes_mean": 919393,
+      "encode_decode_ms_mean": 5.686168326064944,
+      "fixed_work_seconds_mean": 0.3183736077820261,
+      "fixed_work_ratio": 1.019608319380115,
+      "fixed_work_ratio_bootstrap95": [
+        1.0150978347862556,
+        1.0254966464780684
+      ],
+      "peak_allocated_bytes": 3362176000
+    },
+    {
+      "mode": "int4",
+      "samples": 16,
+      "correct": 8,
+      "accuracy": 0.5,
+      "parser_failures": 0,
+      "gained": 0,
+      "lost": 0,
+      "mcnemar_p": 1.0,
+      "answer_changes": 0,
+      "wire_ratio": 0.28467007685722795,
+      "wire_bytes_mean": 489505,
+      "encode_decode_ms_mean": 10.11455338448286,
+      "fixed_work_seconds_mean": 0.32329830480739474,
+      "fixed_work_ratio": 1.0353799220970406,
+      "fixed_work_ratio_bootstrap95": [
+        1.0287405268356826,
+        1.044293980208944
+      ],
+      "peak_allocated_bytes": 3362176000
+    }
+  ],
+  "projector_profile_first_sample": [
+    {
+      "mode": "int8",
+      "tensor": "key",
+      "source_relative_l2_median": 0.0077299620024859905,
+      "projected_relative_l2_median": 0.000987477513263002
+    },
+    {
+      "mode": "int8",
+      "tensor": "value",
+      "source_relative_l2_median": 0.006427848944440484,
+      "projected_relative_l2_median": 0.0013168121222406626
+    },
+    {
+      "mode": "int4",
+      "tensor": "key",
+      "source_relative_l2_median": 0.13220727443695068,
+      "projected_relative_l2_median": 0.00825902447104454
+    },
+    {
+      "mode": "int4",
+      "tensor": "value",
+      "source_relative_l2_median": 0.11372343823313713,
+      "projected_relative_l2_median": 0.0037779401754960418
+    }
+  ],
+  "native_baseline_tokens_match": true
+}

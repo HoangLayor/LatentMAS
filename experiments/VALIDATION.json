@@ -1,0 +1,62 @@
+{
+  "core_unchanged": true,
+  "verified": {
+    "baseline128": {
+      "samples_per_mode": 128,
+      "correct": [
+        113,
+        118,
+        116
+      ],
+      "questions_match": true
+    },
+    "baseline256": {
+      "samples_per_mode": 256,
+      "correct": [
+        230,
+        236,
+        225
+      ],
+      "questions_match": true
+    },
+    "arc_challenge_full": {
+      "samples_per_mode": 1172,
+      "correct": [
+        1072,
+        1107,
+        1036
+      ],
+      "questions_match": true
+    },
+    "c2c": {
+      "samples_per_mode": 16,
+      "correct": [
+        8,
+        8,
+        8
+      ],
+      "native_baseline_tokens_match": true,
+      "fixed_work_replays": 144
+    }
+  },
+  "unit_tests": {
+    "launcher_observer": 7,
+    "ablation_resume": 12,
+    "codec": 4,
+    "all_passed": true
+  },
+  "notebook_execution": {
+    "cells": 22,
+    "kernel": "latentmas-analysis",
+    "all_cells_passed": true,
+    "data_source": "exported gzip predictions"
+  },
+  "syntax": {
+    "python_files": 61,
+    "bash_files": 38,
+    "all_passed": true
+  },
+  "credential_pattern_file_hits": 0,
+  "absolute_symlinks": 0,
+  "validated_at_utc": "2026-11-27T02:15:06.297276+00:00"
+}

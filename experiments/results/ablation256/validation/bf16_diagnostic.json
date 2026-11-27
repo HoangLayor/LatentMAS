@@ -1,0 +1,154 @@
+{
+  "rebuild_handoff": {
+    "checkpoints": [
+      {
+        "checkpoint": "0",
+        "max_absolute_error": 0.0,
+        "relative_l2_error": 0.0,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "40",
+        "max_absolute_error": 0.0,
+        "relative_l2_error": 0.0,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "41",
+        "max_absolute_error": 0.375,
+        "relative_l2_error": 0.009578989580182424,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "81",
+        "max_absolute_error": 0.232421875,
+        "relative_l2_error": 0.016596222285265062,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "82",
+        "max_absolute_error": 0.4375,
+        "relative_l2_error": 0.010803059703451174,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "122",
+        "max_absolute_error": 0.28125,
+        "relative_l2_error": 0.016532817636701537,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "123",
+        "max_absolute_error": 0.44921875,
+        "relative_l2_error": 0.010536268332685976,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "130",
+        "max_absolute_error": 0.5,
+        "relative_l2_error": 0.010004190057391246,
+        "top1_equal": true
+      }
+    ],
+    "max_relative_l2_error": 0.016596222285265062,
+    "top1_agreement": 1.0,
+    "forward_stats": {
+      "agent_prefill": {
+        "calls": 3,
+        "input_positions": 527
+      },
+      "latent_steps": {
+        "calls": 120,
+        "input_positions": 120
+      },
+      "handoff_rebuild": {
+        "calls": 3,
+        "input_positions": 1267
+      },
+      "judger_prefill": {
+        "calls": 1,
+        "input_positions": 205
+      },
+      "judger_decode": {
+        "calls": 7,
+        "input_positions": 7
+      }
+    },
+    "peak_kv_bytes": 126664704,
+    "within_bf16_diagnostic_tolerance": true
+  },
+  "full_recompute": {
+    "checkpoints": [
+      {
+        "checkpoint": "0",
+        "max_absolute_error": 0.0,
+        "relative_l2_error": 0.0,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "40",
+        "max_absolute_error": 0.1875,
+        "relative_l2_error": 0.015695451716473838,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "41",
+        "max_absolute_error": 0.375,
+        "relative_l2_error": 0.009578989580182424,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "81",
+        "max_absolute_error": 0.234375,
+        "relative_l2_error": 0.019263571649972947,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "82",
+        "max_absolute_error": 0.4375,
+        "relative_l2_error": 0.010803059703451174,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "122",
+        "max_absolute_error": 0.328125,
+        "relative_l2_error": 0.02086117014282842,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "123",
+        "max_absolute_error": 0.44921875,
+        "relative_l2_error": 0.010536268332685976,
+        "top1_equal": true
+      },
+      {
+        "checkpoint": "130",
+        "max_absolute_error": 0.75,
+        "relative_l2_error": 0.033011975859658184,
+        "top1_equal": true
+      }
+    ],
+    "max_relative_l2_error": 0.033011975859658184,
+    "top1_agreement": 1.0,
+    "forward_stats": {
+      "agent_prefill": {
+        "calls": 3,
+        "input_positions": 1147
+      },
+      "latent_steps": {
+        "calls": 120,
+        "input_positions": 48340
+      },
+      "judger_prefill": {
+        "calls": 1,
+        "input_positions": 852
+      },
+      "judger_decode": {
+        "calls": 7,
+        "input_positions": 5992
+      }
+    },
+    "peak_kv_bytes": 0,
+    "within_bf16_diagnostic_tolerance": false
+  }
+}

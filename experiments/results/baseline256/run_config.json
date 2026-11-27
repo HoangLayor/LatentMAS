@@ -1,0 +1,23 @@
+{
+  "configuration_signature": "d99e99a58860",
+  "common_configuration": {
+    "model_name": "Qwen/Qwen3-4B",
+    "max_samples": 256,
+    "task": "arc_challenge",
+    "prompt": "sequential",
+    "device": "cuda",
+    "split": "test",
+    "max_new_tokens": 2048,
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "generate_bs": 1,
+    "seed": 42,
+    "use_vllm": false,
+    "tensor_parallel_size": 1,
+    "gpu_memory_utilization": 0.9,
+    "source_commit": "9a9e4d331eb11430bd9e64754c6b252b06d73031",
+    "source_digest": "133e68d34b5183f2b4fc54c5983b3fdd34ecd477fae3982fa0babda96b21a579",
+    "run_mode": "observe"
+  },
+  "created_at_utc": "2026-11-20T05:39:10.299612+00:00"
+}

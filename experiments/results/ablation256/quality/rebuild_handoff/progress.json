@@ -1,0 +1,7 @@
+{
+  "updated_at_utc": "2026-11-26T06:29:45.538575+00:00",
+  "mode": "rebuild_handoff",
+  "samples": 256,
+  "expected_samples": 256,
+  "correct": 218
+}

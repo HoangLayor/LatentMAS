@@ -1,0 +1,167 @@
+{
+  "submitted_at_utc": "2026-11-24T17:13:45.172377+00:00",
+  "command": [
+    "/bin/bash",
+    "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/submit_all.sh"
+  ],
+  "config_file": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/config.env",
+  "run_dir": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z",
+  "benchmark": "ARC-Challenge",
+  "split": "test",
+  "expected_samples_per_method": 1172,
+  "requested_max_samples": -1,
+  "qos": "batch-short",
+  "time_limit": "3-00:00:00",
+  "exit_code": 0,
+  "jobs": [
+    {
+      "method": "baseline",
+      "job_id": "4890509",
+      "script": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/train_1.sh",
+      "replacement_submitted_at_utc": "2026-11-24T17:15:08.166849+00:00",
+      "replacement_command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--partition=gpu",
+        "--account=hpc",
+        "--qos=batch-short",
+        "--gres=gpu:v100:1",
+        "--cpus-per-task=4",
+        "--mem=24G",
+        "--time=3-00:00:00",
+        "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/train_1.sh"
+      ],
+      "scheduler": {
+        "JobState": "PENDING",
+        "Reason": "Priority",
+        "QOS": "batch-short",
+        "NodeList": null,
+        "StartTime": "2026-11-25T11:32:45",
+        "TimeLimit": "3-00:00:00",
+        "TresPerNode": "gres/gpu:v100:1"
+      },
+      "status_checked_at_utc": "2026-11-24T17:15:56.234059+00:00",
+      "latest_status": {
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "12:26:02",
+        "checked_at_utc": "2026-11-25T09:55:30.770765+00:00",
+        "method": "baseline",
+        "samples": 1172,
+        "correct": 1072,
+        "accuracy": 0.9146757679180887,
+        "wilson_95_interval": [
+          0.897295919647129,
+          0.9293461354602522
+        ],
+        "complete": true,
+        "failed": false,
+        "inference_wall_sec": 44639.14627421275,
+        "output_tokens_including_eos": 975649,
+        "parse_failure_samples": 49
+      }
+    },
+    {
+      "method": "text_mas",
+      "job_id": "4890507",
+      "script": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/train_2.sh",
+      "scheduler": {
+        "JobState": "RUNNING",
+        "Reason": "None",
+        "QOS": "batch-short",
+        "NodeList": "v100l-f-02",
+        "StartTime": "2026-11-25T04:13:46",
+        "TimeLimit": "3-00:00:00",
+        "TresPerNode": "gres/gpu:1"
+      },
+      "status_checked_at_utc": "2026-11-24T17:15:56.244659+00:00",
+      "latest_status": {
+        "state": "RUNNING",
+        "exit_code": "0:0",
+        "elapsed": "16:41:44",
+        "checked_at_utc": "2026-11-25T09:55:30.770791+00:00",
+        "method": "text_mas",
+        "samples": 429,
+        "correct": 400,
+        "accuracy": 0.9324009324009324,
+        "wilson_95_interval": [
+          0.9046027555736789,
+          0.9525240109121718
+        ],
+        "complete": false,
+        "failed": false,
+        "inference_wall_sec": 60012.026693843305,
+        "output_tokens_including_eos": 858979,
+        "parse_failure_samples": 1
+      }
+    },
+    {
+      "method": "latent_mas",
+      "job_id": "4890508",
+      "script": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/train_3.sh",
+      "scheduler": {
+        "JobState": "PENDING",
+        "Reason": "Resources",
+        "QOS": "batch-short",
+        "NodeList": null,
+        "StartTime": "2026-11-25T05:30:47",
+        "TimeLimit": "3-00:00:00",
+        "TresPerNode": "gres/gpu:v100:1"
+      },
+      "status_checked_at_utc": "2026-11-24T17:15:56.255393+00:00",
+      "latest_status": {
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "14:14:51",
+        "checked_at_utc": "2026-11-25T09:55:30.770795+00:00",
+        "method": "latent_mas",
+        "samples": 1172,
+        "correct": 1036,
+        "accuracy": 0.8839590443686007,
+        "wilson_95_interval": [
+          0.8643556451789554,
+          0.9010536651056571
+        ],
+        "complete": true,
+        "failed": false,
+        "inference_wall_sec": 51201.85475673713,
+        "output_tokens_including_eos": 549967,
+        "parse_failure_samples": 65
+      }
+    }
+  ],
+  "scheduler_updates": [
+    {
+      "at_utc": "2026-11-24T17:14:35.012698+00:00",
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=4890508",
+        "TresPerNode=gres/gpu:v100:1"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "requested_gpu_type": "v100",
+  "gpu_selection_reason": "Match the verified 256-sample run and keep GPU model consistent across methods.",
+  "superseded_jobs": [
+    {
+      "method": "baseline",
+      "job_id": "4890506",
+      "script": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/launchers/train_1.sh",
+      "state": "CANCELLED",
+      "reason": "L40S allocation replaced with V100 to match the other methods.",
+      "archived_output": "/home/hoangu/latentmas-batch-runs/arc-challenge-full-20261124T171255Z/submission/superseded/4890506"
+    }
+  ],
+  "result_files": {
+    "predictions": "results/<method>/predictions.jsonl",
+    "metrics": "results/<method>/metrics.json",
+    "agent_traces": "included in predictions.jsonl",
+    "logs": "results/<method>/run.log"
+  },
+  "all_completed_successfully": false
+}

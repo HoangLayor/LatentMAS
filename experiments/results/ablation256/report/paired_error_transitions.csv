@@ -1,0 +1,3 @@
+mode,gained_correct,lost_correct,gained_from_original_unparsed,lost_to_candidate_unparsed
+rebuild_handoff,8,15,4,9
+no_communication,14,7,8,2

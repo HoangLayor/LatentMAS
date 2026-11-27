@@ -1,0 +1,10 @@
+{
+  "updated_at_utc": "2026-11-26T19:45:28.618988+00:00",
+  "target": 16,
+  "counts": {
+    "original": 16,
+    "int8": 16,
+    "int4": 16,
+    "latent_int4": 16
+  }
+}

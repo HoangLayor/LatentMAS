@@ -1,0 +1,123 @@
+{
+  "submitted_at_utc": "2026-11-20T05:38:05.753268+00:00",
+  "command": [
+    "/bin/bash",
+    "/home/hoangu/scripts/SuperCon/submit_all.sh",
+    "--max_samples",
+    "256"
+  ],
+  "config_file": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z/submission/config.env",
+  "run_dir": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z",
+  "exit_code": 0,
+  "jobs": [
+    {
+      "method": "baseline",
+      "job_id": "4870104",
+      "script": "/home/hoangu/scripts/SuperCon/train_1.sh",
+      "scheduler": {
+        "JobState": "COMPLETED",
+        "QOS": "batch-short",
+        "NodeList": "v100l-f-06",
+        "StartTime": "2026-11-20T16:39:05",
+        "TimeLimit": "1-00:00:00"
+      },
+      "status_checked_at_utc": "2026-11-21T05:53:38.332133+00:00",
+      "completion": {
+        "job_id": "4870104",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "04:29:51",
+        "start_host_timezone": "2026-11-20T16:39:05",
+        "end_host_timezone": "2026-11-20T21:08:56",
+        "node": "v100l-f-06"
+      }
+    },
+    {
+      "method": "text_mas",
+      "job_id": "4870105",
+      "script": "/home/hoangu/scripts/SuperCon/train_2.sh",
+      "scheduler": {
+        "JobState": "COMPLETED",
+        "QOS": "batch-short",
+        "NodeList": "v100l-f-01",
+        "StartTime": "2026-11-20T16:39:06",
+        "TimeLimit": "1-00:00:00"
+      },
+      "status_checked_at_utc": "2026-11-21T05:53:38.332133+00:00",
+      "completion": {
+        "job_id": "4870105",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "09:22:27",
+        "start_host_timezone": "2026-11-20T16:39:06",
+        "end_host_timezone": "2026-11-21T02:01:33",
+        "node": "v100l-f-01"
+      }
+    },
+    {
+      "method": "latent_mas",
+      "job_id": "4870106",
+      "script": "/home/hoangu/scripts/SuperCon/train_3.sh",
+      "scheduler": {
+        "JobState": "COMPLETED",
+        "QOS": "batch-short",
+        "NodeList": "v100l-f-01",
+        "StartTime": "2026-11-20T16:39:06",
+        "TimeLimit": "1-00:00:00"
+      },
+      "status_checked_at_utc": "2026-11-21T05:53:38.332133+00:00",
+      "completion": {
+        "job_id": "4870106",
+        "state": "COMPLETED",
+        "exit_code": "0:0",
+        "elapsed": "02:53:40",
+        "start_host_timezone": "2026-11-20T16:39:06",
+        "end_host_timezone": "2026-11-20T19:32:46",
+        "node": "v100l-f-01"
+      }
+    }
+  ],
+  "scheduler_updates": [
+    {
+      "at_utc": "2026-11-20T05:38:45.308515+00:00",
+      "job_id": "4870104",
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=4870104",
+        "QOS=batch-short"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "at_utc": "2026-11-20T05:38:45.313960+00:00",
+      "job_id": "4870105",
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=4870105",
+        "QOS=batch-short"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "at_utc": "2026-11-20T05:38:45.319054+00:00",
+      "job_id": "4870106",
+      "command": [
+        "scontrol",
+        "update",
+        "JobId=4870106",
+        "QOS=batch-short"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "qos": "batch-short",
+  "all_completed_successfully": true
+}

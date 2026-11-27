@@ -1,0 +1,13 @@
+{
+  "repo": "https://github.com/thu-nics/C2C",
+  "repo_commit": "5eac72b90faf7b3dc2638e874fe7cba1e74c8bcf",
+  "paper_url": "https://arxiv.org/pdf/2510.03215v2",
+  "paper_sha256": "8846282656963fc48f72596f2d26c5f9f59bd6cc30c0d832b9fbe03904a34990",
+  "models": {
+    "Qwen/Qwen3-0.6B": "c1899de289a04d12100db370d81485cdf75e47ca",
+    "Qwen/Qwen2.5-0.5B-Instruct": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "nics-efc/C2C_Fuser": "f01fc3258b305e280e04c7238f4f2cf31b7dc70d"
+  },
+  "runtime_inference_executed": false,
+  "note": "Windows user PDF unavailable in Linux; public v2 used. Config-only inspection; no model/fuser weights downloaded."
+}

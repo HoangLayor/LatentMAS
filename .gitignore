@@ -1,0 +1,13 @@
+.env
+.env.*
+config.local.env
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+notebook_exports/
+.venv/
+*.safetensors
+*.ckpt
+*.pt
+slurm-*.out
+local/

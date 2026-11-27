@@ -1,0 +1,8 @@
+{
+  "allocation": "4902488",
+  "step": "4902488.21",
+  "run_directory": "/home/hoangu/C2C_research/quantization/runs/pilot16-20261127T020904Z",
+  "runner": "srun --jobid=4902488 --overlap --nodes=1 --ntasks=1 --cpus-per-task=4 --gres=gpu:1 bash submission/run_job.sh",
+  "scope": "16 valid MMLU-Redux nutrition samples, BF16/int8/int4",
+  "upstream_edited": false
+}

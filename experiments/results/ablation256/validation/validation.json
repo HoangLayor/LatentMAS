@@ -1,0 +1,301 @@
+{
+  "checked_at_utc": "2026-11-25T09:57:28.178722+00:00",
+  "native_fields_equal": {
+    "question": true,
+    "gold": true,
+    "solution": true,
+    "prediction": true,
+    "raw_prediction": true,
+    "agents": true,
+    "correct": true
+  },
+  "numeric_replay_bf16": {
+    "rebuild_handoff": {
+      "checkpoints": [
+        {
+          "checkpoint": "0",
+          "max_absolute_error": 0.0,
+          "relative_l2_error": 0.0,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "40",
+          "max_absolute_error": 0.0,
+          "relative_l2_error": 0.0,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "41",
+          "max_absolute_error": 0.375,
+          "relative_l2_error": 0.009578989580182424,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "81",
+          "max_absolute_error": 0.232421875,
+          "relative_l2_error": 0.016596222285265062,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "82",
+          "max_absolute_error": 0.4375,
+          "relative_l2_error": 0.010803059703451174,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "122",
+          "max_absolute_error": 0.28125,
+          "relative_l2_error": 0.016532817636701537,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "123",
+          "max_absolute_error": 0.44921875,
+          "relative_l2_error": 0.010536268332685976,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "130",
+          "max_absolute_error": 0.5,
+          "relative_l2_error": 0.010004190057391246,
+          "top1_equal": true
+        }
+      ],
+      "max_relative_l2_error": 0.016596222285265062,
+      "top1_agreement": 1.0,
+      "forward_stats": {
+        "agent_prefill": {
+          "calls": 3,
+          "input_positions": 527
+        },
+        "latent_steps": {
+          "calls": 120,
+          "input_positions": 120
+        },
+        "handoff_rebuild": {
+          "calls": 3,
+          "input_positions": 1267
+        },
+        "judger_prefill": {
+          "calls": 1,
+          "input_positions": 205
+        },
+        "judger_decode": {
+          "calls": 7,
+          "input_positions": 7
+        }
+      },
+      "peak_kv_bytes": 126664704,
+      "within_bf16_diagnostic_tolerance": true
+    },
+    "full_recompute": {
+      "checkpoints": [
+        {
+          "checkpoint": "0",
+          "max_absolute_error": 0.0,
+          "relative_l2_error": 0.0,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "40",
+          "max_absolute_error": 0.1875,
+          "relative_l2_error": 0.015695451716473838,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "41",
+          "max_absolute_error": 0.375,
+          "relative_l2_error": 0.009578989580182424,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "81",
+          "max_absolute_error": 0.234375,
+          "relative_l2_error": 0.019263571649972947,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "82",
+          "max_absolute_error": 0.4375,
+          "relative_l2_error": 0.010803059703451174,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "122",
+          "max_absolute_error": 0.328125,
+          "relative_l2_error": 0.02086117014282842,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "123",
+          "max_absolute_error": 0.44921875,
+          "relative_l2_error": 0.010536268332685976,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "130",
+          "max_absolute_error": 0.75,
+          "relative_l2_error": 0.033011975859658184,
+          "top1_equal": true
+        }
+      ],
+      "max_relative_l2_error": 0.033011975859658184,
+      "top1_agreement": 1.0,
+      "forward_stats": {
+        "agent_prefill": {
+          "calls": 3,
+          "input_positions": 1147
+        },
+        "latent_steps": {
+          "calls": 120,
+          "input_positions": 48340
+        },
+        "judger_prefill": {
+          "calls": 1,
+          "input_positions": 852
+        },
+        "judger_decode": {
+          "calls": 7,
+          "input_positions": 5992
+        }
+      },
+      "peak_kv_bytes": 0,
+      "within_bf16_diagnostic_tolerance": false
+    }
+  },
+  "numeric_replay_fp32": {
+    "rebuild_handoff": {
+      "checkpoints": [
+        {
+          "checkpoint": "0",
+          "max_absolute_error": 0.0,
+          "relative_l2_error": 0.0,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "40",
+          "max_absolute_error": 0.0,
+          "relative_l2_error": 0.0,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "41",
+          "max_absolute_error": 0.00010156631469726562,
+          "relative_l2_error": 1.9107886361683214e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "81",
+          "max_absolute_error": 7.295608520507812e-05,
+          "relative_l2_error": 2.817156176836636e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "82",
+          "max_absolute_error": 9.632110595703125e-05,
+          "relative_l2_error": 2.2956920339421714e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "122",
+          "max_absolute_error": 8.726119995117188e-05,
+          "relative_l2_error": 5.2609309058200555e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "123",
+          "max_absolute_error": 8.726119995117188e-05,
+          "relative_l2_error": 2.2026110823124845e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "130",
+          "max_absolute_error": 5.626678466796875e-05,
+          "relative_l2_error": 1.1083121098139316e-06,
+          "top1_equal": true
+        }
+      ],
+      "max_relative_l2_error": 5.2609309058200555e-06,
+      "top1_agreement": 1.0,
+      "passed": true
+    },
+    "full_recompute": {
+      "checkpoints": [
+        {
+          "checkpoint": "0",
+          "max_absolute_error": 0.0,
+          "relative_l2_error": 0.0,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "40",
+          "max_absolute_error": 0.00010156631469726562,
+          "relative_l2_error": 6.448617710431306e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "41",
+          "max_absolute_error": 0.0001010894775390625,
+          "relative_l2_error": 2.4142340341769855e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "81",
+          "max_absolute_error": 6.818771362304688e-05,
+          "relative_l2_error": 4.443269595919442e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "82",
+          "max_absolute_error": 0.00014781951904296875,
+          "relative_l2_error": 3.2410338854690237e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "122",
+          "max_absolute_error": 0.00015282630920410156,
+          "relative_l2_error": 9.455553781151852e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "123",
+          "max_absolute_error": 0.0001119375228881836,
+          "relative_l2_error": 2.9734217461718377e-06,
+          "top1_equal": true
+        },
+        {
+          "checkpoint": "130",
+          "max_absolute_error": 0.0001373291015625,
+          "relative_l2_error": 5.2515722140354314e-06,
+          "top1_equal": true
+        }
+      ],
+      "max_relative_l2_error": 9.455553781151852e-06,
+      "top1_agreement": 1.0,
+      "passed": true
+    }
+  },
+  "reference_forward_stats": {
+    "agent_prefill": {
+      "calls": 3,
+      "input_positions": 527
+    },
+    "latent_steps": {
+      "calls": 120,
+      "input_positions": 120
+    },
+    "judger_prefill": {
+      "calls": 1,
+      "input_positions": 205
+    },
+    "judger_decode": {
+      "calls": 7,
+      "input_positions": 7
+    }
+  },
+  "relative_l2_tolerance": 0.02,
+  "fp32_relative_l2_tolerance": 0.0001,
+  "top1_agreement_min": 0.85,
+  "protocol_revision": "v2: keep BF16 discrepancy as diagnostic; independently gate structural equivalence with FP32 arithmetic on the same quantized weights and frozen embeddings. Added after C exceeded the initial 2% BF16 threshold.",
+  "note": "Native A must be exact. FP32 arithmetic is the structural equivalence gate; BF16 L2 differences are reported, with a separate BF16 top1 guard. Production and timing runs remain BF16. A/B answer differences may reflect rounding and sampling, rather than lost information."
+}

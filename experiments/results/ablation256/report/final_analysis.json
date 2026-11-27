@@ -1,0 +1,101 @@
+{
+  "generated_at_utc": "2026-11-26T08:38:42.757034+00:00",
+  "all_complete": true,
+  "samples_per_quality_mode": 256,
+  "error_breakdown": [
+    {
+      "mode": "original",
+      "correct": 225,
+      "wrong_letter": 19,
+      "unparsed_answer": 12,
+      "total_wrong": 31
+    },
+    {
+      "mode": "rebuild_handoff",
+      "correct": 218,
+      "wrong_letter": 19,
+      "unparsed_answer": 19,
+      "total_wrong": 38
+    },
+    {
+      "mode": "no_communication",
+      "correct": 232,
+      "wrong_letter": 19,
+      "unparsed_answer": 5,
+      "total_wrong": 24
+    }
+  ],
+  "disjoint_blocks": [
+    {
+      "mode": "original",
+      "first_sample_1_based": 1,
+      "last_sample_1_based": 128,
+      "samples": 128,
+      "correct": 116,
+      "accuracy": 0.90625
+    },
+    {
+      "mode": "original",
+      "first_sample_1_based": 129,
+      "last_sample_1_based": 256,
+      "samples": 128,
+      "correct": 109,
+      "accuracy": 0.8515625
+    },
+    {
+      "mode": "rebuild_handoff",
+      "first_sample_1_based": 1,
+      "last_sample_1_based": 128,
+      "samples": 128,
+      "correct": 107,
+      "accuracy": 0.8359375
+    },
+    {
+      "mode": "rebuild_handoff",
+      "first_sample_1_based": 129,
+      "last_sample_1_based": 256,
+      "samples": 128,
+      "correct": 111,
+      "accuracy": 0.8671875
+    },
+    {
+      "mode": "no_communication",
+      "first_sample_1_based": 1,
+      "last_sample_1_based": 128,
+      "samples": 128,
+      "correct": 114,
+      "accuracy": 0.890625
+    },
+    {
+      "mode": "no_communication",
+      "first_sample_1_based": 129,
+      "last_sample_1_based": 256,
+      "samples": 128,
+      "correct": 118,
+      "accuracy": 0.921875
+    }
+  ],
+  "paired_transitions": [
+    {
+      "mode": "rebuild_handoff",
+      "gained_correct": 8,
+      "lost_correct": 15,
+      "gained_from_original_unparsed": 4,
+      "lost_to_candidate_unparsed": 9
+    },
+    {
+      "mode": "no_communication",
+      "gained_correct": 14,
+      "lost_correct": 7,
+      "gained_from_original_unparsed": 8,
+      "lost_to_candidate_unparsed": 2
+    }
+  ],
+  "checks": {
+    "dataset_alignment": true,
+    "baseline_source_unchanged": true,
+    "imported_prefixes_unchanged": true,
+    "replay_unchanged": true
+  },
+  "generator_sha256": "e190d4bddb224020b10440f727cb93b28156d5602413a24acad3bb01c7940cfd"
+}

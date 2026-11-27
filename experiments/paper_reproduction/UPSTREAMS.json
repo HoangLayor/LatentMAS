@@ -1,0 +1,8 @@
+{
+  "latentmas": {"url": "https://github.com/Gen-Verse/LatentMAS", "commit": "9a9e4d331eb11430bd9e64754c6b252b06d73031"},
+  "polykv": {"url": "https://github.com/ishan1410/PolyKV", "commit": "148aba6de632d043459b4d86b72d378aea770919"},
+  "obf": {"url": "https://github.com/markli404/When-Less-Latent-Leads-to-Better-Relay", "commit": "36f43183e84d2fbf3b84c9bf4e3e06b7c442a523"},
+  "c2c": {"url": "https://github.com/thu-nics/C2C", "commit": "5eac72b90faf7b3dc2638e874fe7cba1e74c8bcf"},
+  "qkvcomm": {"paper": "https://arxiv.org/abs/2512.17914", "official_code_found": false, "scope": "Independent quantization component pilot; not full paper reproduction"},
+  "note": "Third-party code and weights are not vendored. Clone each official repository at the recorded commit, then use the exported external harness. Historical scripts contain server paths; configure those before using another machine."
+}

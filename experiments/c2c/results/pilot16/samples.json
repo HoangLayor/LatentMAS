@@ -1,0 +1,194 @@
+[
+  {
+    "dataset_index": 0,
+    "question": "Under conditions of metabolic or other stress, which of the following amino acids generally regarded as being dispensable may be required in greater amount than can readily be synthesised in the body?\n",
+    "choices": [
+      "Glutamate",
+      "Alanine",
+      "Aspartate",
+      "Glycine"
+    ],
+    "gold": "D",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 1,
+    "question": "Which of the following lipoproteins is produced via the exogenous lipoprotein pathway?\n",
+    "choices": [
+      "High density lipoproteins",
+      "Very low density lipoproteins",
+      "Chylomicrons",
+      "Low density lipoproteins"
+    ],
+    "gold": "C",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 2,
+    "question": "Which of the following statements is true:\n",
+    "choices": [
+      "Childhood stunting before 24 months of age affects short term cognitive performance",
+      "Childhood stunting before 24 months of age affects long term cognitive performance",
+      "Neither of the statements are correct",
+      "Both of the statements are correct"
+    ],
+    "gold": "D",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 3,
+    "question": "Which of the following statements about glucose metabolism is correct?\n",
+    "choices": [
+      "Glucagon increases the rate of glycolysis",
+      "Glycolysis requires NADP+",
+      "In glycolysis, glucose is cleaved into two three-carbon products",
+      "The end-product of glycolysis in red blood cells is pyruvate"
+    ],
+    "gold": "C",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 4,
+    "question": "Eosinophilic oesophagitis\n",
+    "choices": [
+      "Leads to oesophageal diverticular",
+      "May cause oesopgageal obstruction",
+      "Is not due to allergy",
+      "Benefits from antacid therapy"
+    ],
+    "gold": "B",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 5,
+    "question": "Which of the following amino acids cannot provide a substrate for gluconeogenesis?\n",
+    "choices": [
+      "Leucine",
+      "Tryptophan",
+      "Histidine",
+      "isoleucine"
+    ],
+    "gold": "A",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 6,
+    "question": "Which of the following statements is correct?\n",
+    "choices": [
+      "The flavonoid class comprises flavonoids and isoflavonoids.",
+      "The digestibility and bioavailability of isoflavones in soya food products are not changed by processing.",
+      "ß-Carotene and lycopene can both act as provitamin A.",
+      "Carotenoids and flavonoids both belong to the polyphenol class."
+    ],
+    "gold": "A",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 7,
+    "question": "The daily amount of protein oxidized in the body of a person spending 24 hours in a respiratory chamber can be determined from his/her:",
+    "choices": [
+      "O2 consumption alone",
+      "CO2 production alone",
+      "Breath collection",
+      "Total urinary nitrogen excretion alone"
+    ],
+    "gold": "D",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 8,
+    "question": "Which vitamin is required for vision in dim light?\n",
+    "choices": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin E",
+      "Vitamin K"
+    ],
+    "gold": "A",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 9,
+    "question": "The body's adjustment of heat production to changes in the plane of nutrition (under- or over-nutrition) and to minimize energy imbalance is known as:\n",
+    "choices": [
+      "Basal metabolic rate",
+      "Thermic effect of food",
+      "Adaptive thermogenesis",
+      "Thermal balance"
+    ],
+    "gold": "C",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 10,
+    "question": "Which of the following statements about nutritional status and health outcomes is correct?\n",
+    "choices": [
+      "Hypertension in older people is unlikely to be associated with high salt intake.",
+      "There is strong evidence that supplements of vitamin B12 will improve cognitive function in older people.",
+      "Older people are no more likely to have low haemoglobin concentration than younger people.",
+      "Folate deficiency in older people is less prevalent in countries with mandatory fortification of flour with folic acid."
+    ],
+    "gold": "D",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 11,
+    "question": "Infants born to mothers who are vegan may be at increased risk of deficiency of which nutrient?\n",
+    "choices": [
+      "Vitamin C",
+      "Folate",
+      "Vitamin B12",
+      "Calcium"
+    ],
+    "gold": "C",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 12,
+    "question": "Alcohol is a major risk factor for cancer development. Which alcohol metabolite plays a prominent role in cancer development?\n",
+    "choices": [
+      "fatty acid ethyl esters (FAEE)",
+      "acetate",
+      "acetaldehyde",
+      "alcohol"
+    ],
+    "gold": "C",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 13,
+    "question": "Which of the following confirmed values meet the diagnostic threshold for diabetes?\n",
+    "choices": [
+      "fasting blood glucose ? 140 mg/dl",
+      "random glucose > 160 mg/dl",
+      "2 hour post prandial glucose ≥ to 126 mg/dl",
+      "fasting blood glucose ≥ 126 mg/dl"
+    ],
+    "gold": "D",
+    "error_type": "bad_options_clarity"
+  },
+  {
+    "dataset_index": 14,
+    "question": "How does agricultural research help reduce hunger and poverty?\n",
+    "choices": [
+      "Transnational private-sector firms are the main source of research oriented towards poor farmers and consumers.",
+      "Agricultural research mainly benefits commercial farmers in developed countries.",
+      "Research focused on the problems of poor farmers and consumers is a 'public good' with little profit potential but high social benefits; public investment is needed to support it.",
+      "Pro-poor research should only focus on organic farming."
+    ],
+    "gold": "C",
+    "error_type": "ok"
+  },
+  {
+    "dataset_index": 15,
+    "question": "Nutrients may pose health risks:\n",
+    "choices": [
+      "When intakes exceed established ULs (Upper Levels)",
+      "At any level greater than a recommended dietary intake",
+      "Only when intakes are less than those required for nutritional benefits",
+      "Under no known conditions of usual intake"
+    ],
+    "gold": "A",
+    "error_type": "ok"
+  }
+]

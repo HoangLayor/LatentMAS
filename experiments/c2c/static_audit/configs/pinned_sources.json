@@ -1,0 +1,162 @@
+[
+  {
+    "file": "qwen3_0.6b_config.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-0.6B/raw/c1899de289a04d12100db370d81485cdf75e47ca/config.json",
+    "sha256": "660db3b73d788119c04535e48cf9be5f55bc3100841a718637ae695b442f27dd"
+  },
+  {
+    "file": "qwen2.5_0.5b_config.json",
+    "url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/raw/7ae557604adf67be50417f59c2c2f167def9a775/config.json",
+    "sha256": "18e18afcaccafade98daf13a54092927904649e1dd4eba8299ab717d5d94ff45"
+  },
+  {
+    "file": "fuser_training_config.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/config.json",
+    "sha256": "e1efc0775c2c1daba6ba616576969e515aa5e7691814c2c279ddbc492df3b3b9"
+  },
+  {
+    "file": "fuser_projector_config.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_config.json",
+    "sha256": "67e3b5d030530aa922ab1676abaed2278c74cb2c5a701f33c8f3d0962948475b"
+  },
+  {
+    "file": "fuser_projector_0.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_0.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_1.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_1.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_2.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_2.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_3.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_3.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_4.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_4.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_5.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_5.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_6.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_6.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_7.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_7.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_8.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_8.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_9.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_9.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_10.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_10.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_11.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_11.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_12.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_12.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_13.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_13.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_14.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_14.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_15.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_15.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_16.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_16.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_17.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_17.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_18.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_18.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_19.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_19.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_20.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_20.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_21.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_21.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_22.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_22.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_23.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_23.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_24.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_24.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_25.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_25.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_26.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_26.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  },
+  {
+    "file": "fuser_projector_27.json",
+    "url": "https://huggingface.co/nics-efc/C2C_Fuser/raw/f01fc3258b305e280e04c7238f4f2cf31b7dc70d/qwen3_0.6b+qwen2.5_0.5b_Fuser/final/projector_27.json",
+    "sha256": "1652e883e761e4afcc2922550c53372f141f15c0dd4055b02598b0b3fa84523c"
+  }
+]

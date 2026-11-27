@@ -1,0 +1,38 @@
+{
+  "created_at_utc": "2026-11-26T05:29:21.561252+00:00",
+  "run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z",
+  "jobs": [
+    {
+      "kind": "gpu_suite",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--time=24:00:00",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/run_gpu.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/config.json"
+      ],
+      "exit_code": 0,
+      "stdout": "4900533\n",
+      "stderr": "",
+      "job_id": "4900533"
+    },
+    {
+      "kind": "ablation_report",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--export=ALL",
+        "--dependency=afterany:4900533",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code/run_report.sh",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z/submission/code",
+        "--run-dir",
+        "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z"
+      ],
+      "exit_code": 0,
+      "stdout": "4900534\n",
+      "stderr": "",
+      "job_id": "4900534"
+    }
+  ]
+}

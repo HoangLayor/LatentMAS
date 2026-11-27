@@ -1,0 +1,314 @@
+{
+  "measurement_kind": "static_derived",
+  "runtime_inference_executed": false,
+  "scenario": {
+    "batch": 1,
+    "prompt_tokens": 128,
+    "fusion_tokens": 127
+  },
+  "receiver": {
+    "layers": 28,
+    "query_heads": 16,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "per_layer_cache_shape_after_prompt": [
+      1,
+      8,
+      128,
+      128
+    ],
+    "cache_bytes_after_prompt": 14680064
+  },
+  "sharer": {
+    "layers": 24,
+    "query_heads": 14,
+    "kv_heads": 2,
+    "head_dim": 64,
+    "per_layer_cache_shape_after_prefix": [
+      1,
+      2,
+      127,
+      64
+    ],
+    "cache_bytes_after_prefix": 1560576,
+    "cache_bytes_if_full_prompt": 1572864
+  },
+  "mapping_matches_code": true,
+  "checkpoint_mapping": {
+    "0": [
+      [
+        0,
+        0
+      ]
+    ],
+    "1": [
+      [
+        0,
+        1
+      ]
+    ],
+    "2": [
+      [
+        0,
+        2
+      ]
+    ],
+    "3": [
+      [
+        0,
+        3
+      ]
+    ],
+    "4": [
+      [
+        0,
+        4
+      ]
+    ],
+    "5": [
+      [
+        1,
+        5
+      ]
+    ],
+    "6": [
+      [
+        2,
+        6
+      ]
+    ],
+    "7": [
+      [
+        3,
+        7
+      ]
+    ],
+    "8": [
+      [
+        4,
+        8
+      ]
+    ],
+    "9": [
+      [
+        5,
+        9
+      ]
+    ],
+    "10": [
+      [
+        6,
+        10
+      ]
+    ],
+    "11": [
+      [
+        7,
+        11
+      ]
+    ],
+    "12": [
+      [
+        8,
+        12
+      ]
+    ],
+    "13": [
+      [
+        9,
+        13
+      ]
+    ],
+    "14": [
+      [
+        10,
+        14
+      ]
+    ],
+    "15": [
+      [
+        11,
+        15
+      ]
+    ],
+    "16": [
+      [
+        12,
+        16
+      ]
+    ],
+    "17": [
+      [
+        13,
+        17
+      ]
+    ],
+    "18": [
+      [
+        14,
+        18
+      ]
+    ],
+    "19": [
+      [
+        15,
+        19
+      ]
+    ],
+    "20": [
+      [
+        16,
+        20
+      ]
+    ],
+    "21": [
+      [
+        17,
+        21
+      ]
+    ],
+    "22": [
+      [
+        18,
+        22
+      ]
+    ],
+    "23": [
+      [
+        19,
+        23
+      ]
+    ],
+    "24": [
+      [
+        20,
+        24
+      ]
+    ],
+    "25": [
+      [
+        21,
+        25
+      ]
+    ],
+    "26": [
+      [
+        22,
+        26
+      ]
+    ],
+    "27": [
+      [
+        23,
+        27
+      ]
+    ]
+  },
+  "fuser_parameters_per_projector": {
+    "0": 17066002,
+    "1": 17066002,
+    "2": 17066002,
+    "3": 17066002,
+    "4": 17066002,
+    "5": 17066002,
+    "6": 17066002,
+    "7": 17066002,
+    "8": 17066002,
+    "9": 17066002,
+    "10": 17066002,
+    "11": 17066002,
+    "12": 17066002,
+    "13": 17066002,
+    "14": 17066002,
+    "15": 17066002,
+    "16": 17066002,
+    "17": 17066002,
+    "18": 17066002,
+    "19": 17066002,
+    "20": 17066002,
+    "21": 17066002,
+    "22": 17066002,
+    "23": 17066002,
+    "24": 17066002,
+    "25": 17066002,
+    "26": 17066002,
+    "27": 17066002
+  },
+  "fuser_parameters_total": 477848056,
+  "fuser_parameter_bytes_if_bf16": 955696112,
+  "fuser_shape_derivation": {
+    "source_key_or_value": [
+      1,
+      2,
+      127,
+      64
+    ],
+    "target_key_or_value": [
+      1,
+      8,
+      127,
+      128
+    ],
+    "source_flat": [
+      1,
+      127,
+      128
+    ],
+    "target_flat": [
+      1,
+      127,
+      1024
+    ],
+    "concat": [
+      1,
+      127,
+      1152
+    ],
+    "hidden": [
+      1,
+      127,
+      1024
+    ],
+    "projected_flat": [
+      1,
+      127,
+      1024
+    ],
+    "scalar_before_permute": [
+      1,
+      127,
+      8
+    ],
+    "scalar_after_permute": [
+      1,
+      8,
+      127,
+      1
+    ],
+    "inference_gate": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "training_noise": [
+      1,
+      8,
+      127,
+      1
+    ],
+    "fused_key_or_value": [
+      1,
+      8,
+      127,
+      128
+    ]
+  },
+  "limitations": [
+    "No tokenization or forward pass executed.",
+    "Parameter shapes derived from code and JSON, not loaded tensors.",
+    "Configured BF16 cache storage; intermediate dtypes must be traced.",
+    "Illustrative prompt length, not a measured prompt.",
+    "Only default include_response=False path represented."
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "checked_at_utc": "2026-11-21T05:53:38.332133+00:00",
+  "run_dir": "/home/hoangu/latentmas-batch-runs/repro256-20261120T053754Z",
+  "sample_alignment": true,
+  "unique_samples_per_method": 256,
+  "metrics_recomputed_from_predictions": true,
+  "previous_runs": {
+    "latentmas-repro-4803113": {
+      "baseline": {
+        "compared_samples": 128,
+        "identical_question_gold_and_answers": true,
+        "identical_agent_traces": true
+      },
+      "text_mas": {
+        "compared_samples": 128,
+        "identical_question_gold_and_answers": true,
+        "identical_agent_traces": true
+      },
+      "latent_mas": {
+        "compared_samples": 128,
+        "identical_question_gold_and_answers": true,
+        "identical_agent_traces": true
+      }
+    },
+    "latentmas-repro-4868195": {
+      "baseline": {
+        "compared_samples": 256,
+        "identical_question_gold_and_answers": true,
+        "identical_agent_traces": true
+      },
+      "text_mas": {
+        "compared_samples": 80,
+        "identical_question_gold_and_answers": true,
+        "identical_agent_traces": true
+      },
+      "latent_mas": {
+        "compared_samples": 256,
+        "identical_question_gold_and_answers": true,
+        "identical_agent_traces": true
+      }
+    }
+  },
+  "slurm": {
+    "4870104": {
+      "job_id": "4870104",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "04:29:51",
+      "start_host_timezone": "2026-11-20T16:39:05",
+      "end_host_timezone": "2026-11-20T21:08:56",
+      "node": "v100l-f-06"
+    },
+    "4870105": {
+      "job_id": "4870105",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "09:22:27",
+      "start_host_timezone": "2026-11-20T16:39:06",
+      "end_host_timezone": "2026-11-21T02:01:33",
+      "node": "v100l-f-01"
+    },
+    "4870106": {
+      "job_id": "4870106",
+      "state": "COMPLETED",
+      "exit_code": "0:0",
+      "elapsed": "02:53:40",
+      "start_host_timezone": "2026-11-20T16:39:06",
+      "end_host_timezone": "2026-11-20T19:32:46",
+      "node": "v100l-f-01"
+    }
+  },
+  "results": [
+    {
+      "method": "baseline",
+      "samples": 256,
+      "correct": 230,
+      "wrong": 26,
+      "accuracy_pct": 89.84375,
+      "output_tokens_including_eos": 218391,
+      "inference_wall_sec": 16148.09727550298,
+      "mean_inference_sec_per_sample": 63.078504982433515,
+      "parse_failure_samples": 9,
+      "token_cap_samples": 11,
+      "first_128_correct": 113,
+      "predictions_sha256": "01a672d3f14674a5b46cf57057e40f3bb60c52196b314e37b7fd4507e085f24c"
+    },
+    {
+      "method": "text_mas",
+      "samples": 256,
+      "correct": 236,
+      "wrong": 20,
+      "accuracy_pct": 92.1875,
+      "output_tokens_including_eos": 509447,
+      "inference_wall_sec": 33665.751729574054,
+      "mean_inference_sec_per_sample": 131.50684269364865,
+      "parse_failure_samples": 0,
+      "token_cap_samples": 0,
+      "first_128_correct": 118,
+      "predictions_sha256": "46a58e7c5b1f77096d5332acf1a64c2e11b5a7245069f293a18e567621c888a9"
+    },
+    {
+      "method": "latent_mas",
+      "samples": 256,
+      "correct": 225,
+      "wrong": 31,
+      "accuracy_pct": 87.890625,
+      "output_tokens_including_eos": 122881,
+      "inference_wall_sec": 10338.623487062752,
+      "mean_inference_sec_per_sample": 40.385247996338876,
+      "parse_failure_samples": 12,
+      "token_cap_samples": 10,
+      "first_128_correct": 116,
+      "predictions_sha256": "3b6506894fb41e948fdda4fbc73d6041cd4ebec4b91eb64b019aa7bb33454f1a"
+    }
+  ],
+  "latent_vs_text": {
+    "accuracy_difference_percentage_points": -4.296875,
+    "observed_inference_speedup": 3.2563089053104344,
+    "generated_text_token_reduction_pct": 75.8795321201224,
+    "note": "Generated text token counts do not include latent steps. Runtime reflects this run on the allocated GPUs."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "checked_at_utc": "2026-11-26T05:32:19.855595+00:00",
+  "gpu_job_id": "4900533",
+  "current_stage": {
+    "stage": "full_rebuild_handoff",
+    "started_at_utc": "2026-11-26T05:29:37.490493+00:00"
+  },
+  "rebuild_handoff_samples": 131,
+  "failed_marker": false,
+  "last_sample_index": 130
+}

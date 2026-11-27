@@ -1,0 +1,301 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KV-cache ablation — thống kê và đánh giá</title><style>body{font:16px/1.6 system-ui;max-width:1250px;margin:35px auto;padding:0 22px;color:#183044}table{border-collapse:collapse;width:100%;margin:15px 0;font-size:14px}th,td{border:1px solid #d9e2ea;padding:8px;text-align:left;vertical-align:top}th{background:#edf4f8}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f6f8;padding:16px}h1,h2{line-height:1.25}.notice{padding:14px;background:#fff3d7;border-left:4px solid #cc931e}code{overflow-wrap:anywhere}</style><body><h1>KV-cache ablation — thống kê và đánh giá</h1><p>Cập nhật UTC: 2026-11-26T07:56:19.126880+00:00</p><p class="notice">ĐÃ HOÀN THÀNH TOÀN BỘ THÍ NGHIỆM</p><h2>1. Thiết kế và cấu hình</h2><p>A: Original; B: tái dựng KV tại ba lần chuyển agent, giữ toàn bộ embeddings; C: tính lại toàn bộ prefix mỗi forward, không lưu KV; D: reset trước mỗi agent, giữ suy luận cục bộ.</p><p>ARC-Challenge test: 1172 câu trong dataset; phân tích đúng 256 câu đầu. Pilot 128 câu. Qwen3-4B BF16; 40 latent steps/agent; realignment; temperature 0.6, top-p 0.95, max 2048 tokens, batch 1. Quality được tiếp tục qua nhiều allocation V100; replay giữ nguyên các phép đo cùng GPU trong allocation trước. B/D khôi phục trạng thái RNG Torch của A trước từng câu, không thay RNG của A trong lần chạy gốc.</p><h2>2. Accuracy và lỗi đầu ra A/B/D</h2><table><thead><tr><th>Mode</th><th>Samples</th><th>Correct</th><th>Accuracy</th><th>Wilson 95% CI</th><th>Mean/P95 sec</th><th>Parser failures</th><th>Token caps</th><th>Peak allocated GiB</th></tr></thead><tbody><tr><td>original</td><td>256/256</td><td>225</td><td>87.89%</td><td>83.32% – 91.34%</td><td>51.064/120.569</td><td>12</td><td>10</td><td>8.161</td></tr><tr><td>rebuild_handoff</td><td>256/256</td><td>218</td><td>85.16%</td><td>80.28% – 88.99%</td><td>43.015/99.321</td><td>19</td><td>12</td><td>8.165</td></tr><tr><td>no_communication</td><td>256/256</td><td>232</td><td>90.62%</td><td>86.43% – 93.62%</td><td>59.095/143.026</td><td>5</td><td>6</td><td>8.011</td></tr></tbody></table><h2>3. So sánh từng câu với A</h2><table><thead><tr><th>Mode</th><th>Paired N</th><th>Gained/Lost</th><th>Δ accuracy (pp)</th><th>Paired bootstrap 95% CI</th><th>McNemar p</th><th>Latency ratio B or D / A</th></tr></thead><tbody><tr><td>rebuild_handoff</td><td>256</td><td>8/15</td><td>-2.734</td><td>[-6.640625, 1.171875]</td><td>0.210</td><td>0.842</td></tr><tr><td>no_communication</td><td>256</td><td>14/7</td><td>2.734</td><td>[-0.78125, 6.25]</td><td>0.189</td><td>1.157</td></tr></tbody></table><p>Chỉ so sánh các câu trùng nhau trong prefix chung. Ratio &gt; 1 nghĩa là chậm hơn A. Latency sinh tự do còn phụ thuộc độ dài câu trả lời.</p><h2>4. Phép đo A/B/C cùng workload</h2><p>16 câu đầu, 3 lần lặp/câu, thứ tự mode luân phiên; cùng prompt, latent vectors và token reference, tối đa 128 token đầu ra/câu. Nếu reference kết thúc sớm, cả ba mode dùng cùng số token thực tế. Replay không chấm accuracy; không sampling, không thu hidden states, chỉ tính logits vị trí cuối trong mọi mode.</p><table><thead><tr><th>Mode</th><th>Cases / Measurements</th><th>Mean sec</th><th>P95 case mean sec</th><th>Forward input positions</th><th>Peak KV MiB</th><th>Peak allocated GiB</th></tr></thead><tbody><tr><td>original</td><td>16/48</td><td>22.943</td><td>24.886</td><td>1015.750</td><td>164.109</td><td>7.872</td></tr><tr><td>rebuild_handoff</td><td>16/48</td><td>24.142</td><td>26.245</td><td>2337.875</td><td>164.109</td><td>7.957</td></tr><tr><td>full_recompute</td><td>16/48</td><td>161.435</td><td>187.941</td><td>173635.125</td><td>0.000</td><td>8.079</td></tr></tbody></table><table><thead><tr><th>Comparison</th><th>Paired cases</th><th>Latency ratio / A</th><th>95% paired bootstrap CI</th></tr></thead><tbody><tr><td>rebuild_handoff</td><td>16</td><td>1.052</td><td>[1.0244355781748136, 1.0813516679920052]</td></tr><tr><td>full_recompute</td><td>16</td><td>7.036</td><td>[6.5087491376191435, 7.626415488789415]</td></tr></tbody></table><h2>5. Kiểm chứng và giới hạn</h2><p>So với lần chạy LatentMAS toàn bộ benchmark trước: 256/256 raw answers giống hệt.</p><pre>{
+  &quot;checked_at_utc&quot;: &quot;2026-11-25T09:57:28.178722+00:00&quot;,
+  &quot;native_fields_equal&quot;: {
+    &quot;question&quot;: true,
+    &quot;gold&quot;: true,
+    &quot;solution&quot;: true,
+    &quot;prediction&quot;: true,
+    &quot;raw_prediction&quot;: true,
+    &quot;agents&quot;: true,
+    &quot;correct&quot;: true
+  },
+  &quot;numeric_replay_bf16&quot;: {
+    &quot;rebuild_handoff&quot;: {
+      &quot;checkpoints&quot;: [
+        {
+          &quot;checkpoint&quot;: &quot;0&quot;,
+          &quot;max_absolute_error&quot;: 0.0,
+          &quot;relative_l2_error&quot;: 0.0,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;40&quot;,
+          &quot;max_absolute_error&quot;: 0.0,
+          &quot;relative_l2_error&quot;: 0.0,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;41&quot;,
+          &quot;max_absolute_error&quot;: 0.375,
+          &quot;relative_l2_error&quot;: 0.009578989580182424,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;81&quot;,
+          &quot;max_absolute_error&quot;: 0.232421875,
+          &quot;relative_l2_error&quot;: 0.016596222285265062,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;82&quot;,
+          &quot;max_absolute_error&quot;: 0.4375,
+          &quot;relative_l2_error&quot;: 0.010803059703451174,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;122&quot;,
+          &quot;max_absolute_error&quot;: 0.28125,
+          &quot;relative_l2_error&quot;: 0.016532817636701537,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;123&quot;,
+          &quot;max_absolute_error&quot;: 0.44921875,
+          &quot;relative_l2_error&quot;: 0.010536268332685976,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;130&quot;,
+          &quot;max_absolute_error&quot;: 0.5,
+          &quot;relative_l2_error&quot;: 0.010004190057391246,
+          &quot;top1_equal&quot;: true
+        }
+      ],
+      &quot;max_relative_l2_error&quot;: 0.016596222285265062,
+      &quot;top1_agreement&quot;: 1.0,
+      &quot;forward_stats&quot;: {
+        &quot;agent_prefill&quot;: {
+          &quot;calls&quot;: 3,
+          &quot;input_positions&quot;: 527
+        },
+        &quot;latent_steps&quot;: {
+          &quot;calls&quot;: 120,
+          &quot;input_positions&quot;: 120
+        },
+        &quot;handoff_rebuild&quot;: {
+          &quot;calls&quot;: 3,
+          &quot;input_positions&quot;: 1267
+        },
+        &quot;judger_prefill&quot;: {
+          &quot;calls&quot;: 1,
+          &quot;input_positions&quot;: 205
+        },
+        &quot;judger_decode&quot;: {
+          &quot;calls&quot;: 7,
+          &quot;input_positions&quot;: 7
+        }
+      },
+      &quot;peak_kv_bytes&quot;: 126664704,
+      &quot;within_bf16_diagnostic_tolerance&quot;: true
+    },
+    &quot;full_recompute&quot;: {
+      &quot;checkpoints&quot;: [
+        {
+          &quot;checkpoint&quot;: &quot;0&quot;,
+          &quot;max_absolute_error&quot;: 0.0,
+          &quot;relative_l2_error&quot;: 0.0,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;40&quot;,
+          &quot;max_absolute_error&quot;: 0.1875,
+          &quot;relative_l2_error&quot;: 0.015695451716473838,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;41&quot;,
+          &quot;max_absolute_error&quot;: 0.375,
+          &quot;relative_l2_error&quot;: 0.009578989580182424,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;81&quot;,
+          &quot;max_absolute_error&quot;: 0.234375,
+          &quot;relative_l2_error&quot;: 0.019263571649972947,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;82&quot;,
+          &quot;max_absolute_error&quot;: 0.4375,
+          &quot;relative_l2_error&quot;: 0.010803059703451174,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;122&quot;,
+          &quot;max_absolute_error&quot;: 0.328125,
+          &quot;relative_l2_error&quot;: 0.02086117014282842,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;123&quot;,
+          &quot;max_absolute_error&quot;: 0.44921875,
+          &quot;relative_l2_error&quot;: 0.010536268332685976,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;130&quot;,
+          &quot;max_absolute_error&quot;: 0.75,
+          &quot;relative_l2_error&quot;: 0.033011975859658184,
+          &quot;top1_equal&quot;: true
+        }
+      ],
+      &quot;max_relative_l2_error&quot;: 0.033011975859658184,
+      &quot;top1_agreement&quot;: 1.0,
+      &quot;forward_stats&quot;: {
+        &quot;agent_prefill&quot;: {
+          &quot;calls&quot;: 3,
+          &quot;input_positions&quot;: 1147
+        },
+        &quot;latent_steps&quot;: {
+          &quot;calls&quot;: 120,
+          &quot;input_positions&quot;: 48340
+        },
+        &quot;judger_prefill&quot;: {
+          &quot;calls&quot;: 1,
+          &quot;input_positions&quot;: 852
+        },
+        &quot;judger_decode&quot;: {
+          &quot;calls&quot;: 7,
+          &quot;input_positions&quot;: 5992
+        }
+      },
+      &quot;peak_kv_bytes&quot;: 0,
+      &quot;within_bf16_diagnostic_tolerance&quot;: false
+    }
+  },
+  &quot;numeric_replay_fp32&quot;: {
+    &quot;rebuild_handoff&quot;: {
+      &quot;checkpoints&quot;: [
+        {
+          &quot;checkpoint&quot;: &quot;0&quot;,
+          &quot;max_absolute_error&quot;: 0.0,
+          &quot;relative_l2_error&quot;: 0.0,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;40&quot;,
+          &quot;max_absolute_error&quot;: 0.0,
+          &quot;relative_l2_error&quot;: 0.0,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;41&quot;,
+          &quot;max_absolute_error&quot;: 0.00010156631469726562,
+          &quot;relative_l2_error&quot;: 1.9107886361683214e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;81&quot;,
+          &quot;max_absolute_error&quot;: 7.295608520507812e-05,
+          &quot;relative_l2_error&quot;: 2.817156176836636e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;82&quot;,
+          &quot;max_absolute_error&quot;: 9.632110595703125e-05,
+          &quot;relative_l2_error&quot;: 2.2956920339421714e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;122&quot;,
+          &quot;max_absolute_error&quot;: 8.726119995117188e-05,
+          &quot;relative_l2_error&quot;: 5.2609309058200555e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;123&quot;,
+          &quot;max_absolute_error&quot;: 8.726119995117188e-05,
+          &quot;relative_l2_error&quot;: 2.2026110823124845e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;130&quot;,
+          &quot;max_absolute_error&quot;: 5.626678466796875e-05,
+          &quot;relative_l2_error&quot;: 1.1083121098139316e-06,
+          &quot;top1_equal&quot;: true
+        }
+      ],
+      &quot;max_relative_l2_error&quot;: 5.2609309058200555e-06,
+      &quot;top1_agreement&quot;: 1.0,
+      &quot;passed&quot;: true
+    },
+    &quot;full_recompute&quot;: {
+      &quot;checkpoints&quot;: [
+        {
+          &quot;checkpoint&quot;: &quot;0&quot;,
+          &quot;max_absolute_error&quot;: 0.0,
+          &quot;relative_l2_error&quot;: 0.0,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;40&quot;,
+          &quot;max_absolute_error&quot;: 0.00010156631469726562,
+          &quot;relative_l2_error&quot;: 6.448617710431306e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;41&quot;,
+          &quot;max_absolute_error&quot;: 0.0001010894775390625,
+          &quot;relative_l2_error&quot;: 2.4142340341769855e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;81&quot;,
+          &quot;max_absolute_error&quot;: 6.818771362304688e-05,
+          &quot;relative_l2_error&quot;: 4.443269595919442e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;82&quot;,
+          &quot;max_absolute_error&quot;: 0.00014781951904296875,
+          &quot;relative_l2_error&quot;: 3.2410338854690237e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;122&quot;,
+          &quot;max_absolute_error&quot;: 0.00015282630920410156,
+          &quot;relative_l2_error&quot;: 9.455553781151852e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;123&quot;,
+          &quot;max_absolute_error&quot;: 0.0001119375228881836,
+          &quot;relative_l2_error&quot;: 2.9734217461718377e-06,
+          &quot;top1_equal&quot;: true
+        },
+        {
+          &quot;checkpoint&quot;: &quot;130&quot;,
+          &quot;max_absolute_error&quot;: 0.0001373291015625,
+          &quot;relative_l2_error&quot;: 5.2515722140354314e-06,
+          &quot;top1_equal&quot;: true
+        }
+      ],
+      &quot;max_relative_l2_error&quot;: 9.455553781151852e-06,
+      &quot;top1_agreement&quot;: 1.0,
+      &quot;passed&quot;: true
+    }
+  },
+  &quot;reference_forward_stats&quot;: {
+    &quot;agent_prefill&quot;: {
+      &quot;calls&quot;: 3,
+      &quot;input_positions&quot;: 527
+    },
+    &quot;latent_steps&quot;: {
+      &quot;calls&quot;: 120,
+      &quot;input_positions&quot;: 120
+    },
+    &quot;judger_prefill&quot;: {
+      &quot;calls&quot;: 1,
+      &quot;input_positions&quot;: 205
+    },
+    &quot;judger_decode&quot;: {
+      &quot;calls&quot;: 7,
+      &quot;input_positions&quot;: 7
+    }
+  },
+  &quot;relative_l2_tolerance&quot;: 0.02,
+  &quot;fp32_relative_l2_tolerance&quot;: 0.0001,
+  &quot;top1_agreement_min&quot;: 0.85,
+  &quot;protocol_revision&quot;: &quot;v2: keep BF16 discrepancy as diagnostic; independently gate structural equivalence with FP32 arithmetic on the same quantized weights and frozen embeddings. Added after C exceeded the initial 2% BF16 threshold.&quot;,
+  &quot;note&quot;: &quot;Native A must be exact. FP32 arithmetic is the structural equivalence gate; BF16 L2 differences are reported, with a separate BF16 top1 guard. Production and timing runs remain BF16. A/B answer differences may reflect rounding and sampling, rather than lost information.&quot;
+}</pre><ul><li>One sampling seed and one benchmark; no generalization claim.</li><li>A/B/D free generation can produce different output lengths; use normalized replay for compute attribution.</li><li>C is teacher-forced replay only; no accuracy is assigned to C.</li><li>A/B quality differences can reflect BF16 rounding and sampling, despite matching input history; do not interpret them as information removal.</li><li>All replay modes compute last-position logits and do not collect hidden states. Replay and free-generation timings are separate.</li><li>Quality original includes history-observer overhead equally used by A/B/D; no upstream source or weights are modified.</li></ul><h2>6. Tệp kết quả</h2><p>summary.json; quality_summary.csv; paired_quality.csv; replay_summary.csv; paired_replay.csv; answer_comparison.csv. Raw answers + agent traces: ../quality/&lt;mode&gt;/predictions.jsonl. Logs: ../logs/. Kế hoạch: ../PLAN_VI.html.</p></body></html>

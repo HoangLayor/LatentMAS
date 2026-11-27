@@ -1,0 +1,3170 @@
+[
+  {
+    "sample_index": 0,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 10,
+    "seconds": 0.2135554924607277,
+    "peak_allocated_bytes": 3316533248,
+    "communication": [
+      {
+        "original_kv_bytes": 1695744,
+        "wire_bytes": 1695744,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 10,
+    "seconds": 0.2198450192809105,
+    "peak_allocated_bytes": 3316603904,
+    "communication": [
+      {
+        "before_length": 138,
+        "received_length": 138,
+        "prompt_positions": 138,
+        "latent_positions": 0,
+        "original_kv_bytes": 1695744,
+        "packed_tensor_bytes": 900864,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 906745,
+        "wire_ratio": 0.5347180942406401,
+        "encode_sec": 0.004134565591812134,
+        "decode_sec": 0.001362968236207962,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 10,
+    "seconds": 0.22485842183232307,
+    "peak_allocated_bytes": 3316603904,
+    "communication": [
+      {
+        "before_length": 138,
+        "received_length": 138,
+        "prompt_positions": 138,
+        "latent_positions": 0,
+        "original_kv_bytes": 1695744,
+        "packed_tensor_bytes": 476928,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 482809,
+        "wire_ratio": 0.2847180942406401,
+        "encode_sec": 0.006032887846231461,
+        "decode_sec": 0.004249602556228638,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 10,
+    "seconds": 0.22048472613096237,
+    "peak_allocated_bytes": 3316603904,
+    "communication": [
+      {
+        "before_length": 138,
+        "received_length": 138,
+        "prompt_positions": 138,
+        "latent_positions": 0,
+        "original_kv_bytes": 1695744,
+        "packed_tensor_bytes": 900864,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 906745,
+        "wire_ratio": 0.5347180942406401,
+        "encode_sec": 0.004124544560909271,
+        "decode_sec": 0.0013615675270557404,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 10,
+    "seconds": 0.226266261190176,
+    "peak_allocated_bytes": 3316603904,
+    "communication": [
+      {
+        "before_length": 138,
+        "received_length": 138,
+        "prompt_positions": 138,
+        "latent_positions": 0,
+        "original_kv_bytes": 1695744,
+        "packed_tensor_bytes": 476928,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 482809,
+        "wire_ratio": 0.2847180942406401,
+        "encode_sec": 0.007145896553993225,
+        "decode_sec": 0.00414169579744339,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 10,
+    "seconds": 0.21394184976816177,
+    "peak_allocated_bytes": 3316533248,
+    "communication": [
+      {
+        "original_kv_bytes": 1695744,
+        "wire_bytes": 1695744,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 10,
+    "seconds": 0.22599124535918236,
+    "peak_allocated_bytes": 3316603904,
+    "communication": [
+      {
+        "before_length": 138,
+        "received_length": 138,
+        "prompt_positions": 138,
+        "latent_positions": 0,
+        "original_kv_bytes": 1695744,
+        "packed_tensor_bytes": 476928,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 482809,
+        "wire_ratio": 0.2847180942406401,
+        "encode_sec": 0.0060362741351127625,
+        "decode_sec": 0.00421370193362236,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 10,
+    "seconds": 0.2131706438958645,
+    "peak_allocated_bytes": 3316533248,
+    "communication": [
+      {
+        "original_kv_bytes": 1695744,
+        "wire_bytes": 1695744,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 10,
+    "seconds": 0.22020411118865013,
+    "peak_allocated_bytes": 3316603904,
+    "communication": [
+      {
+        "before_length": 138,
+        "received_length": 138,
+        "prompt_positions": 138,
+        "latent_positions": 0,
+        "original_kv_bytes": 1695744,
+        "packed_tensor_bytes": 900864,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 906745,
+        "wire_ratio": 0.5347180942406401,
+        "encode_sec": 0.004129260778427124,
+        "decode_sec": 0.0013541802763938904,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 12,
+    "seconds": 0.2501033581793308,
+    "peak_allocated_bytes": 3310455808,
+    "communication": [
+      {
+        "before_length": 133,
+        "received_length": 133,
+        "prompt_positions": 133,
+        "latent_positions": 0,
+        "original_kv_bytes": 1634304,
+        "packed_tensor_bytes": 868224,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 874105,
+        "wire_ratio": 0.534848473723371,
+        "encode_sec": 0.004132654517889023,
+        "decode_sec": 0.0013656876981258392,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 12,
+    "seconds": 0.25657984614372253,
+    "peak_allocated_bytes": 3310455808,
+    "communication": [
+      {
+        "before_length": 133,
+        "received_length": 133,
+        "prompt_positions": 133,
+        "latent_positions": 0,
+        "original_kv_bytes": 1634304,
+        "packed_tensor_bytes": 459648,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 465529,
+        "wire_ratio": 0.2848484737233709,
+        "encode_sec": 0.005973294377326965,
+        "decode_sec": 0.004164457321166992,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 12,
+    "seconds": 0.2450629137456417,
+    "peak_allocated_bytes": 3310387200,
+    "communication": [
+      {
+        "original_kv_bytes": 1634304,
+        "wire_bytes": 1634304,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 12,
+    "seconds": 0.25433167442679405,
+    "peak_allocated_bytes": 3310455808,
+    "communication": [
+      {
+        "before_length": 133,
+        "received_length": 133,
+        "prompt_positions": 133,
+        "latent_positions": 0,
+        "original_kv_bytes": 1634304,
+        "packed_tensor_bytes": 459648,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 465529,
+        "wire_ratio": 0.2848484737233709,
+        "encode_sec": 0.005981452763080597,
+        "decode_sec": 0.004140820354223251,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 12,
+    "seconds": 0.24416548013687134,
+    "peak_allocated_bytes": 3310387200,
+    "communication": [
+      {
+        "original_kv_bytes": 1634304,
+        "wire_bytes": 1634304,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 12,
+    "seconds": 0.2511867322027683,
+    "peak_allocated_bytes": 3310455808,
+    "communication": [
+      {
+        "before_length": 133,
+        "received_length": 133,
+        "prompt_positions": 133,
+        "latent_positions": 0,
+        "original_kv_bytes": 1634304,
+        "packed_tensor_bytes": 868224,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 874105,
+        "wire_ratio": 0.534848473723371,
+        "encode_sec": 0.004329100251197815,
+        "decode_sec": 0.0013655126094818115,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 12,
+    "seconds": 0.24403400346636772,
+    "peak_allocated_bytes": 3310387200,
+    "communication": [
+      {
+        "original_kv_bytes": 1634304,
+        "wire_bytes": 1634304,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 12,
+    "seconds": 0.2510484308004379,
+    "peak_allocated_bytes": 3310455808,
+    "communication": [
+      {
+        "before_length": 133,
+        "received_length": 133,
+        "prompt_positions": 133,
+        "latent_positions": 0,
+        "original_kv_bytes": 1634304,
+        "packed_tensor_bytes": 868224,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 874105,
+        "wire_ratio": 0.534848473723371,
+        "encode_sec": 0.004201572388410568,
+        "decode_sec": 0.0013782642781734467,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 1,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 12,
+    "seconds": 0.2548701763153076,
+    "peak_allocated_bytes": 3310455808,
+    "communication": [
+      {
+        "before_length": 133,
+        "received_length": 133,
+        "prompt_positions": 133,
+        "latent_positions": 0,
+        "original_kv_bytes": 1634304,
+        "packed_tensor_bytes": 459648,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 465529,
+        "wire_ratio": 0.2848484737233709,
+        "encode_sec": 0.005990702658891678,
+        "decode_sec": 0.004175513982772827,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 23,
+    "seconds": 0.42778079956769943,
+    "peak_allocated_bytes": 3320306688,
+    "communication": [
+      {
+        "before_length": 141,
+        "received_length": 141,
+        "prompt_positions": 141,
+        "latent_positions": 0,
+        "original_kv_bytes": 1732608,
+        "packed_tensor_bytes": 487296,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 493177,
+        "wire_ratio": 0.2846443050014775,
+        "encode_sec": 0.005965717136859894,
+        "decode_sec": 0.004119161516427994,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 23,
+    "seconds": 0.4166182205080986,
+    "peak_allocated_bytes": 3320233984,
+    "communication": [
+      {
+        "original_kv_bytes": 1732608,
+        "wire_bytes": 1732608,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 23,
+    "seconds": 0.4220494106411934,
+    "peak_allocated_bytes": 3320306688,
+    "communication": [
+      {
+        "before_length": 141,
+        "received_length": 141,
+        "prompt_positions": 141,
+        "latent_positions": 0,
+        "original_kv_bytes": 1732608,
+        "packed_tensor_bytes": 920448,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 926329,
+        "wire_ratio": 0.5346443050014775,
+        "encode_sec": 0.0041847191751003265,
+        "decode_sec": 0.0014435909688472748,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 23,
+    "seconds": 0.41575853154063225,
+    "peak_allocated_bytes": 3320233984,
+    "communication": [
+      {
+        "original_kv_bytes": 1732608,
+        "wire_bytes": 1732608,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 23,
+    "seconds": 0.4201624169945717,
+    "peak_allocated_bytes": 3320306688,
+    "communication": [
+      {
+        "before_length": 141,
+        "received_length": 141,
+        "prompt_positions": 141,
+        "latent_positions": 0,
+        "original_kv_bytes": 1732608,
+        "packed_tensor_bytes": 920448,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 926329,
+        "wire_ratio": 0.5346443050014775,
+        "encode_sec": 0.004158724099397659,
+        "decode_sec": 0.0013615712523460388,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 23,
+    "seconds": 0.42879076302051544,
+    "peak_allocated_bytes": 3320306688,
+    "communication": [
+      {
+        "before_length": 141,
+        "received_length": 141,
+        "prompt_positions": 141,
+        "latent_positions": 0,
+        "original_kv_bytes": 1732608,
+        "packed_tensor_bytes": 487296,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 493177,
+        "wire_ratio": 0.2846443050014775,
+        "encode_sec": 0.0059998370707035065,
+        "decode_sec": 0.004121575504541397,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 23,
+    "seconds": 0.422352809458971,
+    "peak_allocated_bytes": 3320306688,
+    "communication": [
+      {
+        "before_length": 141,
+        "received_length": 141,
+        "prompt_positions": 141,
+        "latent_positions": 0,
+        "original_kv_bytes": 1732608,
+        "packed_tensor_bytes": 920448,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 926329,
+        "wire_ratio": 0.5346443050014775,
+        "encode_sec": 0.004183221608400345,
+        "decode_sec": 0.0014636330306529999,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 23,
+    "seconds": 0.42688290029764175,
+    "peak_allocated_bytes": 3320306688,
+    "communication": [
+      {
+        "before_length": 141,
+        "received_length": 141,
+        "prompt_positions": 141,
+        "latent_positions": 0,
+        "original_kv_bytes": 1732608,
+        "packed_tensor_bytes": 487296,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 493177,
+        "wire_ratio": 0.2846443050014775,
+        "encode_sec": 0.00598989799618721,
+        "decode_sec": 0.0041055381298065186,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 2,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 23,
+    "seconds": 0.4172014556825161,
+    "peak_allocated_bytes": 3320233984,
+    "communication": [
+      {
+        "original_kv_bytes": 1732608,
+        "wire_bytes": 1732608,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 24,
+    "seconds": 0.431033905595541,
+    "peak_allocated_bytes": 3332399104,
+    "communication": [
+      {
+        "original_kv_bytes": 1843200,
+        "wire_bytes": 1843200,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 24,
+    "seconds": 0.43687909841537476,
+    "peak_allocated_bytes": 3332475904,
+    "communication": [
+      {
+        "before_length": 150,
+        "received_length": 150,
+        "prompt_positions": 150,
+        "latent_positions": 0,
+        "original_kv_bytes": 1843200,
+        "packed_tensor_bytes": 979200,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 985081,
+        "wire_ratio": 0.5344406467013889,
+        "encode_sec": 0.0041632987558841705,
+        "decode_sec": 0.001370016485452652,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 24,
+    "seconds": 0.4408293701708317,
+    "peak_allocated_bytes": 3332475904,
+    "communication": [
+      {
+        "before_length": 150,
+        "received_length": 150,
+        "prompt_positions": 150,
+        "latent_positions": 0,
+        "original_kv_bytes": 1843200,
+        "packed_tensor_bytes": 518400,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 524281,
+        "wire_ratio": 0.2844406467013889,
+        "encode_sec": 0.005996398627758026,
+        "decode_sec": 0.0042840540409088135,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 24,
+    "seconds": 0.43798497319221497,
+    "peak_allocated_bytes": 3332475904,
+    "communication": [
+      {
+        "before_length": 150,
+        "received_length": 150,
+        "prompt_positions": 150,
+        "latent_positions": 0,
+        "original_kv_bytes": 1843200,
+        "packed_tensor_bytes": 979200,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 985081,
+        "wire_ratio": 0.5344406467013889,
+        "encode_sec": 0.004162389785051346,
+        "decode_sec": 0.0013692155480384827,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 24,
+    "seconds": 0.4419901855289936,
+    "peak_allocated_bytes": 3332475904,
+    "communication": [
+      {
+        "before_length": 150,
+        "received_length": 150,
+        "prompt_positions": 150,
+        "latent_positions": 0,
+        "original_kv_bytes": 1843200,
+        "packed_tensor_bytes": 518400,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 524281,
+        "wire_ratio": 0.2844406467013889,
+        "encode_sec": 0.005998622626066208,
+        "decode_sec": 0.004182364791631699,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 24,
+    "seconds": 0.4313085824251175,
+    "peak_allocated_bytes": 3332399104,
+    "communication": [
+      {
+        "original_kv_bytes": 1843200,
+        "wire_bytes": 1843200,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 24,
+    "seconds": 0.44137831404805183,
+    "peak_allocated_bytes": 3332475904,
+    "communication": [
+      {
+        "before_length": 150,
+        "received_length": 150,
+        "prompt_positions": 150,
+        "latent_positions": 0,
+        "original_kv_bytes": 1843200,
+        "packed_tensor_bytes": 518400,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 524281,
+        "wire_ratio": 0.2844406467013889,
+        "encode_sec": 0.005999654531478882,
+        "decode_sec": 0.0042809657752513885,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 24,
+    "seconds": 0.43129463866353035,
+    "peak_allocated_bytes": 3332399104,
+    "communication": [
+      {
+        "original_kv_bytes": 1843200,
+        "wire_bytes": 1843200,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 3,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 24,
+    "seconds": 0.43696025758981705,
+    "peak_allocated_bytes": 3332475904,
+    "communication": [
+      {
+        "before_length": 150,
+        "received_length": 150,
+        "prompt_positions": 150,
+        "latent_positions": 0,
+        "original_kv_bytes": 1843200,
+        "packed_tensor_bytes": 979200,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 985081,
+        "wire_ratio": 0.5344406467013889,
+        "encode_sec": 0.00418829545378685,
+        "decode_sec": 0.0013843439519405365,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.2353045903146267,
+    "peak_allocated_bytes": 3304270336,
+    "communication": [
+      {
+        "before_length": 128,
+        "received_length": 128,
+        "prompt_positions": 128,
+        "latent_positions": 0,
+        "original_kv_bytes": 1572864,
+        "packed_tensor_bytes": 835584,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 841465,
+        "wire_ratio": 0.5349890391031901,
+        "encode_sec": 0.004164103418588638,
+        "decode_sec": 0.0013554468750953674,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.23948507755994797,
+    "peak_allocated_bytes": 3304270336,
+    "communication": [
+      {
+        "before_length": 128,
+        "received_length": 128,
+        "prompt_positions": 128,
+        "latent_positions": 0,
+        "original_kv_bytes": 1572864,
+        "packed_tensor_bytes": 442368,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 448249,
+        "wire_ratio": 0.2849890391031901,
+        "encode_sec": 0.005935274064540863,
+        "decode_sec": 0.004089660942554474,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.2278830148279667,
+    "peak_allocated_bytes": 3304204800,
+    "communication": [
+      {
+        "original_kv_bytes": 1572864,
+        "wire_bytes": 1572864,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.2385217733681202,
+    "peak_allocated_bytes": 3304270336,
+    "communication": [
+      {
+        "before_length": 128,
+        "received_length": 128,
+        "prompt_positions": 128,
+        "latent_positions": 0,
+        "original_kv_bytes": 1572864,
+        "packed_tensor_bytes": 442368,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 448249,
+        "wire_ratio": 0.2849890391031901,
+        "encode_sec": 0.005971807986497879,
+        "decode_sec": 0.004076216369867325,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.22964512929320335,
+    "peak_allocated_bytes": 3304204800,
+    "communication": [
+      {
+        "original_kv_bytes": 1572864,
+        "wire_bytes": 1572864,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.23560431599617004,
+    "peak_allocated_bytes": 3304270336,
+    "communication": [
+      {
+        "before_length": 128,
+        "received_length": 128,
+        "prompt_positions": 128,
+        "latent_positions": 0,
+        "original_kv_bytes": 1572864,
+        "packed_tensor_bytes": 835584,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 841465,
+        "wire_ratio": 0.5349890391031901,
+        "encode_sec": 0.004243597388267517,
+        "decode_sec": 0.001523241400718689,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.22769208252429962,
+    "peak_allocated_bytes": 3304204800,
+    "communication": [
+      {
+        "original_kv_bytes": 1572864,
+        "wire_bytes": 1572864,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.23566001281142235,
+    "peak_allocated_bytes": 3304270336,
+    "communication": [
+      {
+        "before_length": 128,
+        "received_length": 128,
+        "prompt_positions": 128,
+        "latent_positions": 0,
+        "original_kv_bytes": 1572864,
+        "packed_tensor_bytes": 835584,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 841465,
+        "wire_ratio": 0.5349890391031901,
+        "encode_sec": 0.004183221608400345,
+        "decode_sec": 0.0013605356216430664,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 4,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.24018994346261024,
+    "peak_allocated_bytes": 3304270336,
+    "communication": [
+      {
+        "before_length": 128,
+        "received_length": 128,
+        "prompt_positions": 128,
+        "latent_positions": 0,
+        "original_kv_bytes": 1572864,
+        "packed_tensor_bytes": 442368,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 448249,
+        "wire_ratio": 0.2849890391031901,
+        "encode_sec": 0.005948476493358612,
+        "decode_sec": 0.0040529146790504456,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 20,
+    "seconds": 0.378995805978775,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 411264,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 417145,
+        "wire_ratio": 0.28527182357317926,
+        "encode_sec": 0.00610877200961113,
+        "decode_sec": 0.004149921238422394,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 20,
+    "seconds": 0.36692823469638824,
+    "peak_allocated_bytes": 3293151232,
+    "communication": [
+      {
+        "original_kv_bytes": 1462272,
+        "wire_bytes": 1462272,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 20,
+    "seconds": 0.3736431151628494,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 776832,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 782713,
+        "wire_ratio": 0.5352718235731793,
+        "encode_sec": 0.004166297614574432,
+        "decode_sec": 0.0013569071888923645,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 20,
+    "seconds": 0.3670084737241268,
+    "peak_allocated_bytes": 3293151232,
+    "communication": [
+      {
+        "original_kv_bytes": 1462272,
+        "wire_bytes": 1462272,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 20,
+    "seconds": 0.37352922186255455,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 776832,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 782713,
+        "wire_ratio": 0.5352718235731793,
+        "encode_sec": 0.0041544996201992035,
+        "decode_sec": 0.0014930851757526398,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 20,
+    "seconds": 0.378072164952755,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 411264,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 417145,
+        "wire_ratio": 0.28527182357317926,
+        "encode_sec": 0.005987364798784256,
+        "decode_sec": 0.004097849130630493,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 20,
+    "seconds": 0.37340693548321724,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 776832,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 782713,
+        "wire_ratio": 0.5352718235731793,
+        "encode_sec": 0.004131413996219635,
+        "decode_sec": 0.001371636986732483,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 20,
+    "seconds": 0.37617209553718567,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 411264,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 417145,
+        "wire_ratio": 0.28527182357317926,
+        "encode_sec": 0.005960129201412201,
+        "decode_sec": 0.004088789224624634,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 5,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 20,
+    "seconds": 0.3673168271780014,
+    "peak_allocated_bytes": 3293151232,
+    "communication": [
+      {
+        "original_kv_bytes": 1462272,
+        "wire_bytes": 1462272,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 23,
+    "seconds": 0.4156648516654968,
+    "peak_allocated_bytes": 3352238592,
+    "communication": [
+      {
+        "original_kv_bytes": 2052096,
+        "wire_bytes": 2052096,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 23,
+    "seconds": 0.4177319034934044,
+    "peak_allocated_bytes": 3352324608,
+    "communication": [
+      {
+        "before_length": 167,
+        "received_length": 167,
+        "prompt_positions": 167,
+        "latent_positions": 0,
+        "original_kv_bytes": 2052096,
+        "packed_tensor_bytes": 1090176,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1096057,
+        "wire_ratio": 0.5341158503305888,
+        "encode_sec": 0.004167061299085617,
+        "decode_sec": 0.0013633258640766144,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 23,
+    "seconds": 0.4237457327544689,
+    "peak_allocated_bytes": 3352324608,
+    "communication": [
+      {
+        "before_length": 167,
+        "received_length": 167,
+        "prompt_positions": 167,
+        "latent_positions": 0,
+        "original_kv_bytes": 2052096,
+        "packed_tensor_bytes": 577152,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 583033,
+        "wire_ratio": 0.28411585033058884,
+        "encode_sec": 0.005997832864522934,
+        "decode_sec": 0.004140928387641907,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 23,
+    "seconds": 0.4178374260663986,
+    "peak_allocated_bytes": 3352324608,
+    "communication": [
+      {
+        "before_length": 167,
+        "received_length": 167,
+        "prompt_positions": 167,
+        "latent_positions": 0,
+        "original_kv_bytes": 2052096,
+        "packed_tensor_bytes": 1090176,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1096057,
+        "wire_ratio": 0.5341158503305888,
+        "encode_sec": 0.004145458340644836,
+        "decode_sec": 0.001359153538942337,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 23,
+    "seconds": 0.42349549010396004,
+    "peak_allocated_bytes": 3352324608,
+    "communication": [
+      {
+        "before_length": 167,
+        "received_length": 167,
+        "prompt_positions": 167,
+        "latent_positions": 0,
+        "original_kv_bytes": 2052096,
+        "packed_tensor_bytes": 577152,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 583033,
+        "wire_ratio": 0.28411585033058884,
+        "encode_sec": 0.005995310842990875,
+        "decode_sec": 0.004140358418226242,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 23,
+    "seconds": 0.4155496060848236,
+    "peak_allocated_bytes": 3352238592,
+    "communication": [
+      {
+        "original_kv_bytes": 2052096,
+        "wire_bytes": 2052096,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 23,
+    "seconds": 0.42313629016280174,
+    "peak_allocated_bytes": 3352324608,
+    "communication": [
+      {
+        "before_length": 167,
+        "received_length": 167,
+        "prompt_positions": 167,
+        "latent_positions": 0,
+        "original_kv_bytes": 2052096,
+        "packed_tensor_bytes": 577152,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 583033,
+        "wire_ratio": 0.28411585033058884,
+        "encode_sec": 0.006146807223558426,
+        "decode_sec": 0.004125077277421951,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 23,
+    "seconds": 0.4149174876511097,
+    "peak_allocated_bytes": 3352238592,
+    "communication": [
+      {
+        "original_kv_bytes": 2052096,
+        "wire_bytes": 2052096,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 6,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 23,
+    "seconds": 0.41774220019578934,
+    "peak_allocated_bytes": 3352324608,
+    "communication": [
+      {
+        "before_length": 167,
+        "received_length": 167,
+        "prompt_positions": 167,
+        "latent_positions": 0,
+        "original_kv_bytes": 2052096,
+        "packed_tensor_bytes": 1090176,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1096057,
+        "wire_ratio": 0.5341158503305888,
+        "encode_sec": 0.004176635295152664,
+        "decode_sec": 0.0013613402843475342,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 7,
+    "seconds": 0.17298567667603493,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 887808,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 893689,
+        "wire_ratio": 0.5347690956265319,
+        "encode_sec": 0.004136640578508377,
+        "decode_sec": 0.0013591349124908447,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 7,
+    "seconds": 0.17764823883771896,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 470016,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 475897,
+        "wire_ratio": 0.28476909562653185,
+        "encode_sec": 0.005951780825853348,
+        "decode_sec": 0.004092596471309662,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 7,
+    "seconds": 0.16634263843297958,
+    "peak_allocated_bytes": 3315287040,
+    "communication": [
+      {
+        "original_kv_bytes": 1671168,
+        "wire_bytes": 1671168,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 7,
+    "seconds": 0.1766432411968708,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 470016,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 475897,
+        "wire_ratio": 0.28476909562653185,
+        "encode_sec": 0.005964208394289017,
+        "decode_sec": 0.004112176597118378,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 7,
+    "seconds": 0.16678378358483315,
+    "peak_allocated_bytes": 3315287040,
+    "communication": [
+      {
+        "original_kv_bytes": 1671168,
+        "wire_bytes": 1671168,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 7,
+    "seconds": 0.17229777947068214,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 887808,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 893689,
+        "wire_ratio": 0.5347690956265319,
+        "encode_sec": 0.004152130335569382,
+        "decode_sec": 0.0013505928218364716,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 7,
+    "seconds": 0.16657504439353943,
+    "peak_allocated_bytes": 3315287040,
+    "communication": [
+      {
+        "original_kv_bytes": 1671168,
+        "wire_bytes": 1671168,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 7,
+    "seconds": 0.17207985371351242,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 887808,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 893689,
+        "wire_ratio": 0.5347690956265319,
+        "encode_sec": 0.004167359322309494,
+        "decode_sec": 0.0015264078974723816,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 7,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 7,
+    "seconds": 0.17703931778669357,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 470016,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 475897,
+        "wire_ratio": 0.28476909562653185,
+        "encode_sec": 0.005962297320365906,
+        "decode_sec": 0.004115331918001175,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 10,
+    "seconds": 0.22328194603323936,
+    "peak_allocated_bytes": 3280898560,
+    "communication": [
+      {
+        "before_length": 109,
+        "received_length": 109,
+        "prompt_positions": 109,
+        "latent_positions": 0,
+        "original_kv_bytes": 1339392,
+        "packed_tensor_bytes": 376704,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 382585,
+        "wire_ratio": 0.2856407982129205,
+        "encode_sec": 0.005942683666944504,
+        "decode_sec": 0.004113640636205673,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 10,
+    "seconds": 0.2114730179309845,
+    "peak_allocated_bytes": 3280842240,
+    "communication": [
+      {
+        "original_kv_bytes": 1339392,
+        "wire_bytes": 1339392,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 10,
+    "seconds": 0.21894066035747528,
+    "peak_allocated_bytes": 3280898560,
+    "communication": [
+      {
+        "before_length": 109,
+        "received_length": 109,
+        "prompt_positions": 109,
+        "latent_positions": 0,
+        "original_kv_bytes": 1339392,
+        "packed_tensor_bytes": 711552,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 717433,
+        "wire_ratio": 0.5356407982129205,
+        "encode_sec": 0.004185773432254791,
+        "decode_sec": 0.0015209205448627472,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 10,
+    "seconds": 0.21119781956076622,
+    "peak_allocated_bytes": 3280842240,
+    "communication": [
+      {
+        "original_kv_bytes": 1339392,
+        "wire_bytes": 1339392,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 10,
+    "seconds": 0.21824601292610168,
+    "peak_allocated_bytes": 3280898560,
+    "communication": [
+      {
+        "before_length": 109,
+        "received_length": 109,
+        "prompt_positions": 109,
+        "latent_positions": 0,
+        "original_kv_bytes": 1339392,
+        "packed_tensor_bytes": 711552,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 717433,
+        "wire_ratio": 0.5356407982129205,
+        "encode_sec": 0.0041588954627513885,
+        "decode_sec": 0.0013697929680347443,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 10,
+    "seconds": 0.22325998544692993,
+    "peak_allocated_bytes": 3280898560,
+    "communication": [
+      {
+        "before_length": 109,
+        "received_length": 109,
+        "prompt_positions": 109,
+        "latent_positions": 0,
+        "original_kv_bytes": 1339392,
+        "packed_tensor_bytes": 376704,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 382585,
+        "wire_ratio": 0.2856407982129205,
+        "encode_sec": 0.0059773921966552734,
+        "decode_sec": 0.004141416400671005,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 10,
+    "seconds": 0.21836909651756287,
+    "peak_allocated_bytes": 3280898560,
+    "communication": [
+      {
+        "before_length": 109,
+        "received_length": 109,
+        "prompt_positions": 109,
+        "latent_positions": 0,
+        "original_kv_bytes": 1339392,
+        "packed_tensor_bytes": 711552,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 717433,
+        "wire_ratio": 0.5356407982129205,
+        "encode_sec": 0.004165481775999069,
+        "decode_sec": 0.0013430006802082062,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 10,
+    "seconds": 0.22407212108373642,
+    "peak_allocated_bytes": 3280898560,
+    "communication": [
+      {
+        "before_length": 109,
+        "received_length": 109,
+        "prompt_positions": 109,
+        "latent_positions": 0,
+        "original_kv_bytes": 1339392,
+        "packed_tensor_bytes": 376704,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 382585,
+        "wire_ratio": 0.2856407982129205,
+        "encode_sec": 0.005944691598415375,
+        "decode_sec": 0.004121564328670502,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 8,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 10,
+    "seconds": 0.21288446336984634,
+    "peak_allocated_bytes": 3280842240,
+    "communication": [
+      {
+        "original_kv_bytes": 1339392,
+        "wire_bytes": 1339392,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.22849293425679207,
+    "peak_allocated_bytes": 3315935232,
+    "communication": [
+      {
+        "original_kv_bytes": 1683456,
+        "wire_bytes": 1683456,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.2361876219511032,
+    "peak_allocated_bytes": 3316005888,
+    "communication": [
+      {
+        "before_length": 137,
+        "received_length": 137,
+        "prompt_positions": 137,
+        "latent_positions": 0,
+        "original_kv_bytes": 1683456,
+        "packed_tensor_bytes": 894336,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 900217,
+        "wire_ratio": 0.5347434087971411,
+        "encode_sec": 0.004164997488260269,
+        "decode_sec": 0.0013662241399288177,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.24004339054226875,
+    "peak_allocated_bytes": 3316005888,
+    "communication": [
+      {
+        "before_length": 137,
+        "received_length": 137,
+        "prompt_positions": 137,
+        "latent_positions": 0,
+        "original_kv_bytes": 1683456,
+        "packed_tensor_bytes": 473472,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 479353,
+        "wire_ratio": 0.2847434087971411,
+        "encode_sec": 0.005960796028375626,
+        "decode_sec": 0.00410127267241478,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.2364286631345749,
+    "peak_allocated_bytes": 3316005888,
+    "communication": [
+      {
+        "before_length": 137,
+        "received_length": 137,
+        "prompt_positions": 137,
+        "latent_positions": 0,
+        "original_kv_bytes": 1683456,
+        "packed_tensor_bytes": 894336,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 900217,
+        "wire_ratio": 0.5347434087971411,
+        "encode_sec": 0.004170119762420654,
+        "decode_sec": 0.0013525038957595825,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.24145520105957985,
+    "peak_allocated_bytes": 3316005888,
+    "communication": [
+      {
+        "before_length": 137,
+        "received_length": 137,
+        "prompt_positions": 137,
+        "latent_positions": 0,
+        "original_kv_bytes": 1683456,
+        "packed_tensor_bytes": 473472,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 479353,
+        "wire_ratio": 0.2847434087971411,
+        "encode_sec": 0.0060616545379161835,
+        "decode_sec": 0.004150103777647018,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.22934065014123917,
+    "peak_allocated_bytes": 3315935232,
+    "communication": [
+      {
+        "original_kv_bytes": 1683456,
+        "wire_bytes": 1683456,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.24068479239940643,
+    "peak_allocated_bytes": 3316005888,
+    "communication": [
+      {
+        "before_length": 137,
+        "received_length": 137,
+        "prompt_positions": 137,
+        "latent_positions": 0,
+        "original_kv_bytes": 1683456,
+        "packed_tensor_bytes": 473472,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 479353,
+        "wire_ratio": 0.2847434087971411,
+        "encode_sec": 0.005965162068605423,
+        "decode_sec": 0.004144661128520966,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.22941746190190315,
+    "peak_allocated_bytes": 3315935232,
+    "communication": [
+      {
+        "original_kv_bytes": 1683456,
+        "wire_bytes": 1683456,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 9,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.23540591448545456,
+    "peak_allocated_bytes": 3316005888,
+    "communication": [
+      {
+        "before_length": 137,
+        "received_length": 137,
+        "prompt_positions": 137,
+        "latent_positions": 0,
+        "original_kv_bytes": 1683456,
+        "packed_tensor_bytes": 894336,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 900217,
+        "wire_ratio": 0.5347434087971411,
+        "encode_sec": 0.004169929772615433,
+        "decode_sec": 0.0015611052513122559,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 26,
+    "seconds": 0.4693281948566437,
+    "peak_allocated_bytes": 3362176000,
+    "communication": [
+      {
+        "before_length": 175,
+        "received_length": 175,
+        "prompt_positions": 175,
+        "latent_positions": 0,
+        "original_kv_bytes": 2150400,
+        "packed_tensor_bytes": 1142400,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1148281,
+        "wire_ratio": 0.5339848400297619,
+        "encode_sec": 0.0042508915066719055,
+        "decode_sec": 0.0013738349080085754,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 26,
+    "seconds": 0.47307078540325165,
+    "peak_allocated_bytes": 3362176000,
+    "communication": [
+      {
+        "before_length": 175,
+        "received_length": 175,
+        "prompt_positions": 175,
+        "latent_positions": 0,
+        "original_kv_bytes": 2150400,
+        "packed_tensor_bytes": 604800,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 610681,
+        "wire_ratio": 0.28398484002976193,
+        "encode_sec": 0.006021264940500259,
+        "decode_sec": 0.004200831055641174,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 26,
+    "seconds": 0.46140263974666595,
+    "peak_allocated_bytes": 3362085888,
+    "communication": [
+      {
+        "original_kv_bytes": 2150400,
+        "wire_bytes": 2150400,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 26,
+    "seconds": 0.47206998988986015,
+    "peak_allocated_bytes": 3362176000,
+    "communication": [
+      {
+        "before_length": 175,
+        "received_length": 175,
+        "prompt_positions": 175,
+        "latent_positions": 0,
+        "original_kv_bytes": 2150400,
+        "packed_tensor_bytes": 604800,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 610681,
+        "wire_ratio": 0.28398484002976193,
+        "encode_sec": 0.005972325801849365,
+        "decode_sec": 0.004182487726211548,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 26,
+    "seconds": 0.46377208828926086,
+    "peak_allocated_bytes": 3362085888,
+    "communication": [
+      {
+        "original_kv_bytes": 2150400,
+        "wire_bytes": 2150400,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 26,
+    "seconds": 0.4695280119776726,
+    "peak_allocated_bytes": 3362176000,
+    "communication": [
+      {
+        "before_length": 175,
+        "received_length": 175,
+        "prompt_positions": 175,
+        "latent_positions": 0,
+        "original_kv_bytes": 2150400,
+        "packed_tensor_bytes": 1142400,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1148281,
+        "wire_ratio": 0.5339848400297619,
+        "encode_sec": 0.004215087741613388,
+        "decode_sec": 0.0013848654925823212,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 26,
+    "seconds": 0.46258357912302017,
+    "peak_allocated_bytes": 3362085888,
+    "communication": [
+      {
+        "original_kv_bytes": 2150400,
+        "wire_bytes": 2150400,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 26,
+    "seconds": 0.4685475267469883,
+    "peak_allocated_bytes": 3362176000,
+    "communication": [
+      {
+        "before_length": 175,
+        "received_length": 175,
+        "prompt_positions": 175,
+        "latent_positions": 0,
+        "original_kv_bytes": 2150400,
+        "packed_tensor_bytes": 1142400,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1148281,
+        "wire_ratio": 0.5339848400297619,
+        "encode_sec": 0.004142150282859802,
+        "decode_sec": 0.0013733431696891785,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 10,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 26,
+    "seconds": 0.4726352207362652,
+    "peak_allocated_bytes": 3362176000,
+    "communication": [
+      {
+        "before_length": 175,
+        "received_length": 175,
+        "prompt_positions": 175,
+        "latent_positions": 0,
+        "original_kv_bytes": 2150400,
+        "packed_tensor_bytes": 604800,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 610681,
+        "wire_ratio": 0.28398484002976193,
+        "encode_sec": 0.00598650798201561,
+        "decode_sec": 0.004433896392583847,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 9,
+    "seconds": 0.20756631344556808,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 411264,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 417145,
+        "wire_ratio": 0.28527182357317926,
+        "encode_sec": 0.005983375012874603,
+        "decode_sec": 0.004131656140089035,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 9,
+    "seconds": 0.1968614012002945,
+    "peak_allocated_bytes": 3293151232,
+    "communication": [
+      {
+        "original_kv_bytes": 1462272,
+        "wire_bytes": 1462272,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 9,
+    "seconds": 0.2032361812889576,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 776832,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 782713,
+        "wire_ratio": 0.5352718235731793,
+        "encode_sec": 0.004139695316553116,
+        "decode_sec": 0.0013525746762752533,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 9,
+    "seconds": 0.19648060947656631,
+    "peak_allocated_bytes": 3293151232,
+    "communication": [
+      {
+        "original_kv_bytes": 1462272,
+        "wire_bytes": 1462272,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 9,
+    "seconds": 0.20417442172765732,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 776832,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 782713,
+        "wire_ratio": 0.5352718235731793,
+        "encode_sec": 0.00414649024605751,
+        "decode_sec": 0.0013523213565349579,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 9,
+    "seconds": 0.207643274217844,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 411264,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 417145,
+        "wire_ratio": 0.28527182357317926,
+        "encode_sec": 0.005973141640424728,
+        "decode_sec": 0.004120074212551117,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 9,
+    "seconds": 0.20325398072600365,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 776832,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 782713,
+        "wire_ratio": 0.5352718235731793,
+        "encode_sec": 0.004134181886911392,
+        "decode_sec": 0.0013592354953289032,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 9,
+    "seconds": 0.20794309303164482,
+    "peak_allocated_bytes": 3293212672,
+    "communication": [
+      {
+        "before_length": 119,
+        "received_length": 119,
+        "prompt_positions": 119,
+        "latent_positions": 0,
+        "original_kv_bytes": 1462272,
+        "packed_tensor_bytes": 411264,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 417145,
+        "wire_ratio": 0.28527182357317926,
+        "encode_sec": 0.00598376989364624,
+        "decode_sec": 0.004156935960054398,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 11,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 9,
+    "seconds": 0.19638682156801224,
+    "peak_allocated_bytes": 3293151232,
+    "communication": [
+      {
+        "original_kv_bytes": 1462272,
+        "wire_bytes": 1462272,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.228257704526186,
+    "peak_allocated_bytes": 3305463808,
+    "communication": [
+      {
+        "original_kv_bytes": 1585152,
+        "wire_bytes": 1585152,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.23398365825414658,
+    "peak_allocated_bytes": 3305530368,
+    "communication": [
+      {
+        "before_length": 129,
+        "received_length": 129,
+        "prompt_positions": 129,
+        "latent_positions": 0,
+        "original_kv_bytes": 1585152,
+        "packed_tensor_bytes": 842112,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 847993,
+        "wire_ratio": 0.5349600543039406,
+        "encode_sec": 0.004123035818338394,
+        "decode_sec": 0.001372065395116806,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 11,
+    "seconds": 0.23905916512012482,
+    "peak_allocated_bytes": 3305530368,
+    "communication": [
+      {
+        "before_length": 129,
+        "received_length": 129,
+        "prompt_positions": 129,
+        "latent_positions": 0,
+        "original_kv_bytes": 1585152,
+        "packed_tensor_bytes": 445824,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 451705,
+        "wire_ratio": 0.28496005430394056,
+        "encode_sec": 0.005932088941335678,
+        "decode_sec": 0.004148125648498535,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.23438971117138863,
+    "peak_allocated_bytes": 3305530368,
+    "communication": [
+      {
+        "before_length": 129,
+        "received_length": 129,
+        "prompt_positions": 129,
+        "latent_positions": 0,
+        "original_kv_bytes": 1585152,
+        "packed_tensor_bytes": 842112,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 847993,
+        "wire_ratio": 0.5349600543039406,
+        "encode_sec": 0.004132300615310669,
+        "decode_sec": 0.001361742615699768,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.23970545083284378,
+    "peak_allocated_bytes": 3305530368,
+    "communication": [
+      {
+        "before_length": 129,
+        "received_length": 129,
+        "prompt_positions": 129,
+        "latent_positions": 0,
+        "original_kv_bytes": 1585152,
+        "packed_tensor_bytes": 445824,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 451705,
+        "wire_ratio": 0.28496005430394056,
+        "encode_sec": 0.005932651460170746,
+        "decode_sec": 0.004149965941905975,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 11,
+    "seconds": 0.22853361070156097,
+    "peak_allocated_bytes": 3305463808,
+    "communication": [
+      {
+        "original_kv_bytes": 1585152,
+        "wire_bytes": 1585152,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.23951346799731255,
+    "peak_allocated_bytes": 3305530368,
+    "communication": [
+      {
+        "before_length": 129,
+        "received_length": 129,
+        "prompt_positions": 129,
+        "latent_positions": 0,
+        "original_kv_bytes": 1585152,
+        "packed_tensor_bytes": 445824,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 451705,
+        "wire_ratio": 0.28496005430394056,
+        "encode_sec": 0.005952145904302597,
+        "decode_sec": 0.004153694957494736,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.22882453352212906,
+    "peak_allocated_bytes": 3305463808,
+    "communication": [
+      {
+        "original_kv_bytes": 1585152,
+        "wire_bytes": 1585152,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 12,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 11,
+    "seconds": 0.2353215552866459,
+    "peak_allocated_bytes": 3305530368,
+    "communication": [
+      {
+        "before_length": 129,
+        "received_length": 129,
+        "prompt_positions": 129,
+        "latent_positions": 0,
+        "original_kv_bytes": 1585152,
+        "packed_tensor_bytes": 842112,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 847993,
+        "wire_ratio": 0.5349600543039406,
+        "encode_sec": 0.004133060574531555,
+        "decode_sec": 0.0013722218573093414,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 7,
+    "seconds": 0.17275914549827576,
+    "peak_allocated_bytes": 3335083008,
+    "communication": [
+      {
+        "before_length": 153,
+        "received_length": 153,
+        "prompt_positions": 153,
+        "latent_positions": 0,
+        "original_kv_bytes": 1880064,
+        "packed_tensor_bytes": 998784,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1004665,
+        "wire_ratio": 0.5343780850013616,
+        "encode_sec": 0.004130862653255463,
+        "decode_sec": 0.0013714060187339783,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 7,
+    "seconds": 0.17703337222337723,
+    "peak_allocated_bytes": 3335083008,
+    "communication": [
+      {
+        "before_length": 153,
+        "received_length": 153,
+        "prompt_positions": 153,
+        "latent_positions": 0,
+        "original_kv_bytes": 1880064,
+        "packed_tensor_bytes": 528768,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 534649,
+        "wire_ratio": 0.28437808500136164,
+        "encode_sec": 0.0059283338487148285,
+        "decode_sec": 0.004131130874156952,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 7,
+    "seconds": 0.1658157780766487,
+    "peak_allocated_bytes": 3335004160,
+    "communication": [
+      {
+        "original_kv_bytes": 1880064,
+        "wire_bytes": 1880064,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 7,
+    "seconds": 0.1774182915687561,
+    "peak_allocated_bytes": 3335083008,
+    "communication": [
+      {
+        "before_length": 153,
+        "received_length": 153,
+        "prompt_positions": 153,
+        "latent_positions": 0,
+        "original_kv_bytes": 1880064,
+        "packed_tensor_bytes": 528768,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 534649,
+        "wire_ratio": 0.28437808500136164,
+        "encode_sec": 0.00597488135099411,
+        "decode_sec": 0.004151057451963425,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 7,
+    "seconds": 0.1655472181737423,
+    "peak_allocated_bytes": 3335004160,
+    "communication": [
+      {
+        "original_kv_bytes": 1880064,
+        "wire_bytes": 1880064,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 7,
+    "seconds": 0.17263130843639374,
+    "peak_allocated_bytes": 3335083008,
+    "communication": [
+      {
+        "before_length": 153,
+        "received_length": 153,
+        "prompt_positions": 153,
+        "latent_positions": 0,
+        "original_kv_bytes": 1880064,
+        "packed_tensor_bytes": 998784,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1004665,
+        "wire_ratio": 0.5343780850013616,
+        "encode_sec": 0.004120208323001862,
+        "decode_sec": 0.0013647191226482391,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 7,
+    "seconds": 0.16565241292119026,
+    "peak_allocated_bytes": 3335004160,
+    "communication": [
+      {
+        "original_kv_bytes": 1880064,
+        "wire_bytes": 1880064,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 7,
+    "seconds": 0.17276466265320778,
+    "peak_allocated_bytes": 3335083008,
+    "communication": [
+      {
+        "before_length": 153,
+        "received_length": 153,
+        "prompt_positions": 153,
+        "latent_positions": 0,
+        "original_kv_bytes": 1880064,
+        "packed_tensor_bytes": 998784,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1004665,
+        "wire_ratio": 0.5343780850013616,
+        "encode_sec": 0.004142690449953079,
+        "decode_sec": 0.0013727359473705292,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 13,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 7,
+    "seconds": 0.17722954973578453,
+    "peak_allocated_bytes": 3335083008,
+    "communication": [
+      {
+        "before_length": 153,
+        "received_length": 153,
+        "prompt_positions": 153,
+        "latent_positions": 0,
+        "original_kv_bytes": 1880064,
+        "packed_tensor_bytes": 528768,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 534649,
+        "wire_ratio": 0.28437808500136164,
+        "encode_sec": 0.005947645753622055,
+        "decode_sec": 0.004139453172683716,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 40,
+    "seconds": 0.6876032762229443,
+    "peak_allocated_bytes": 3354787840,
+    "communication": [
+      {
+        "before_length": 169,
+        "received_length": 169,
+        "prompt_positions": 169,
+        "latent_positions": 0,
+        "original_kv_bytes": 2076672,
+        "packed_tensor_bytes": 584064,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 589945,
+        "wire_ratio": 0.28408193494206113,
+        "encode_sec": 0.0059769004583358765,
+        "decode_sec": 0.004137013107538223,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 40,
+    "seconds": 0.6770203299820423,
+    "peak_allocated_bytes": 3354700800,
+    "communication": [
+      {
+        "original_kv_bytes": 2076672,
+        "wire_bytes": 2076672,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 40,
+    "seconds": 0.6842735670506954,
+    "peak_allocated_bytes": 3354787840,
+    "communication": [
+      {
+        "before_length": 169,
+        "received_length": 169,
+        "prompt_positions": 169,
+        "latent_positions": 0,
+        "original_kv_bytes": 2076672,
+        "packed_tensor_bytes": 1103232,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1109113,
+        "wire_ratio": 0.5340819349420611,
+        "encode_sec": 0.0041612498462200165,
+        "decode_sec": 0.0013601966202259064,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 40,
+    "seconds": 0.6782664507627487,
+    "peak_allocated_bytes": 3354700800,
+    "communication": [
+      {
+        "original_kv_bytes": 2076672,
+        "wire_bytes": 2076672,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 40,
+    "seconds": 0.6875768527388573,
+    "peak_allocated_bytes": 3354787840,
+    "communication": [
+      {
+        "before_length": 169,
+        "received_length": 169,
+        "prompt_positions": 169,
+        "latent_positions": 0,
+        "original_kv_bytes": 2076672,
+        "packed_tensor_bytes": 1103232,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1109113,
+        "wire_ratio": 0.5340819349420611,
+        "encode_sec": 0.00418105348944664,
+        "decode_sec": 0.0013569556176662445,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 40,
+    "seconds": 0.6896524541079998,
+    "peak_allocated_bytes": 3354787840,
+    "communication": [
+      {
+        "before_length": 169,
+        "received_length": 169,
+        "prompt_positions": 169,
+        "latent_positions": 0,
+        "original_kv_bytes": 2076672,
+        "packed_tensor_bytes": 584064,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 589945,
+        "wire_ratio": 0.28408193494206113,
+        "encode_sec": 0.006013073027133942,
+        "decode_sec": 0.004140764474868774,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 40,
+    "seconds": 0.6909091658890247,
+    "peak_allocated_bytes": 3354787840,
+    "communication": [
+      {
+        "before_length": 169,
+        "received_length": 169,
+        "prompt_positions": 169,
+        "latent_positions": 0,
+        "original_kv_bytes": 2076672,
+        "packed_tensor_bytes": 1103232,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 1109113,
+        "wire_ratio": 0.5340819349420611,
+        "encode_sec": 0.0042176805436611176,
+        "decode_sec": 0.0013647302985191345,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 40,
+    "seconds": 0.7079690210521221,
+    "peak_allocated_bytes": 3354787840,
+    "communication": [
+      {
+        "before_length": 169,
+        "received_length": 169,
+        "prompt_positions": 169,
+        "latent_positions": 0,
+        "original_kv_bytes": 2076672,
+        "packed_tensor_bytes": 584064,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 589945,
+        "wire_ratio": 0.28408193494206113,
+        "encode_sec": 0.006125945597887039,
+        "decode_sec": 0.00420890748500824,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 14,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 40,
+    "seconds": 0.6883866377174854,
+    "peak_allocated_bytes": 3354700800,
+    "communication": [
+      {
+        "original_kv_bytes": 2076672,
+        "wire_bytes": 2076672,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "original",
+    "repeat": 0,
+    "reference_output_tokens": 18,
+    "seconds": 0.33751171454787254,
+    "peak_allocated_bytes": 3315287040,
+    "communication": [
+      {
+        "original_kv_bytes": 1671168,
+        "wire_bytes": 1671168,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "int8",
+    "repeat": 0,
+    "reference_output_tokens": 18,
+    "seconds": 0.3424607999622822,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 887808,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 893689,
+        "wire_ratio": 0.5347690956265319,
+        "encode_sec": 0.0042058005928993225,
+        "decode_sec": 0.0013812407851219177,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "int4",
+    "repeat": 0,
+    "reference_output_tokens": 18,
+    "seconds": 0.34794215112924576,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 470016,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 475897,
+        "wire_ratio": 0.28476909562653185,
+        "encode_sec": 0.005998529493808746,
+        "decode_sec": 0.004146657884120941,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "int8",
+    "repeat": 1,
+    "reference_output_tokens": 18,
+    "seconds": 0.34371714293956757,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 887808,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 893689,
+        "wire_ratio": 0.5347690956265319,
+        "encode_sec": 0.004198547452688217,
+        "decode_sec": 0.0013694055378437042,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "int4",
+    "repeat": 1,
+    "reference_output_tokens": 18,
+    "seconds": 0.350119236856699,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 470016,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 475897,
+        "wire_ratio": 0.28476909562653185,
+        "encode_sec": 0.006018392741680145,
+        "decode_sec": 0.004530370235443115,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "original",
+    "repeat": 1,
+    "reference_output_tokens": 18,
+    "seconds": 0.33738379925489426,
+    "peak_allocated_bytes": 3315287040,
+    "communication": [
+      {
+        "original_kv_bytes": 1671168,
+        "wire_bytes": 1671168,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "int4",
+    "repeat": 2,
+    "reference_output_tokens": 18,
+    "seconds": 0.3476519510149956,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 470016,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 475897,
+        "wire_ratio": 0.28476909562653185,
+        "encode_sec": 0.006083015352487564,
+        "decode_sec": 0.004158236086368561,
+        "profile": []
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "original",
+    "repeat": 2,
+    "reference_output_tokens": 18,
+    "seconds": 0.33709627389907837,
+    "peak_allocated_bytes": 3315287040,
+    "communication": [
+      {
+        "original_kv_bytes": 1671168,
+        "wire_bytes": 1671168,
+        "encode_sec": 0.0,
+        "decode_sec": 0.0
+      }
+    ]
+  },
+  {
+    "sample_index": 15,
+    "mode": "int8",
+    "repeat": 2,
+    "reference_output_tokens": 18,
+    "seconds": 0.3424149416387081,
+    "peak_allocated_bytes": 3315356672,
+    "communication": [
+      {
+        "before_length": 136,
+        "received_length": 136,
+        "prompt_positions": 136,
+        "latent_positions": 0,
+        "original_kv_bytes": 1671168,
+        "packed_tensor_bytes": 887808,
+        "index_bytes": 0,
+        "header_bytes": 5881,
+        "wire_bytes": 893689,
+        "wire_ratio": 0.5347690956265319,
+        "encode_sec": 0.004203125834465027,
+        "decode_sec": 0.001370057463645935,
+        "profile": []
+      }
+    ]
+  }
+]

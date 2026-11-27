@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-11-26T05:30:03.865385+00:00",
+  "generator_path": "/home/hoangu/scripts/SuperCon/ablation_kv/summarize.py",
+  "generator_sha256": "4e2a4d7cce102d85b91f11d67e393541a018359fc3617ebe52428c35c65f77ae",
+  "raw_quality_hashes_unchanged": true,
+  "files": [
+    "BRIEF_VI.html",
+    "REPORT_VI.html",
+    "summary.json"
+  ],
+  "extension_256_run_dir": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z",
+  "extension_gpu_job_id": "4900533"
+}

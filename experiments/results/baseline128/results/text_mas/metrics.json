@@ -1,0 +1,25 @@
+{
+  "method": "text_mas",
+  "samples": 128,
+  "correct": 118,
+  "accuracy": 0.921875,
+  "wilson_95_interval": [
+    0.8621530681952095,
+    0.9570126249490177
+  ],
+  "seed": 42,
+  "output_tokens_including_eos": 255557,
+  "token_cap_samples": 0,
+  "parse_failure_samples": 0,
+  "inference_wall_sec": 12342.951948441565,
+  "process_wall_sec_including_model_load": 12359.911430880427,
+  "peak_cuda_allocated_bytes": 13543870976,
+  "gpu": "Tesla V100-SXM2-32GB",
+  "source_commit": "9a9e4d331eb11430bd9e64754c6b252b06d73031",
+  "model": {
+    "repo_id": "Qwen/Qwen3-4B",
+    "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "path": "/scratch/hoangu/latentmas-repro-4803113/hf/hub/models--Qwen--Qwen3-4B/snapshots/1cfa9a7208912126459214e8b04321603b3df60c"
+  },
+  "protocol": "128 first ARC-Challenge test samples, sequential, HF, 40 aligned latent steps; pilot, not a full paper reproduction"
+}

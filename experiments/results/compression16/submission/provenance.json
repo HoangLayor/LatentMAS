@@ -1,0 +1,47 @@
+{
+  "created_at_utc": "2026-11-26T19:01:37.863187+00:00",
+  "samples": 16,
+  "profile_samples": 1,
+  "code_sha256": {
+    "codec.py": "c97a6ca132fd4f9da6013764b08af534aadac12c155d25104cb37ad1b62748a2",
+    "engine.py": "3281fffcc13fce4b7967555f46fd3a8f4632b542debb43657a7e2dd5df145e4d",
+    "experiment_support.py": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12",
+    "run.py": "4208aa0defaa73eea1f50f76399bc10af783f87a5832db5582af45e8954f4843",
+    "run_gpu.sh": "d557430d0b308602ac5b927701b414dbd516a8eed922be2a734280942eb5191c",
+    "report.py": "b40121cc2faf4a0c646a0b9de4852bf162c2ca9ecbb6376a2fcd775020cab470",
+    "report_job.sh": "721db0af55892b3d7edb0776a9debe39e1fed6baa0092ef6e37cbde491e510c9",
+    "test_codec.py": "960cbb0b18a953e4fe5a4cd31384b362608f2aeada326fabcc66041d24788a69",
+    "gpu_smoke.py": "6f96f4ffddfb648a04c04fe859b2de2f4036f141523aa76eefcad048f7fb9f17",
+    "submit.py": "3123a98991d837ea072d82cc8ecb0625a88002dad18c8dfc5ea98ebf1f50325f"
+  },
+  "gpu_command": [
+    "sbatch",
+    "--parsable",
+    "--job-name=kv-compress-pilot",
+    "--account=hpc",
+    "--partition=gpu",
+    "--qos=batch-short",
+    "--gres=gpu:v100:1",
+    "--cpus-per-task=4",
+    "--mem=24G",
+    "--time=03:00:00",
+    "--output=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/slurm-gpu-%j.out",
+    "--export=ALL,RUN_DIR=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z,SCRIPT_DIR=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code,SAMPLES=16,PROFILE_SAMPLES=1",
+    "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/run_gpu.sh"
+  ],
+  "report_command_template": [
+    "sbatch",
+    "--parsable",
+    "--job-name=kv-compress-report",
+    "--account=hpc",
+    "--partition=cpu",
+    "--qos=cpu",
+    "--cpus-per-task=1",
+    "--mem=4G",
+    "--time=01:00:00",
+    "--dependency=afterany:GPU_JOB_ID",
+    "--output=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/slurm-report-%j.out",
+    "--export=ALL,RUN_DIR=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z,SCRIPT_DIR=/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code",
+    "/home/hoangu/latentmas-compression-runs/kv-handoff-pilot-20261126T190137Z/submission/code/report_job.sh"
+  ]
+}

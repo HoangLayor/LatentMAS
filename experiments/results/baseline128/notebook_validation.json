@@ -1,0 +1,15 @@
+{
+  "validated_at_utc": "2026-11-19T03:51:35.945164+00:00",
+  "notebook_format_valid": true,
+  "complete_128_run_all_code_cells_passed": true,
+  "exported_raw_answers_match_all_384_source_records": true,
+  "export_counts": {
+    "all_answers": 384,
+    "correct_answers": 347,
+    "wrong_answers": 37,
+    "invalid_answers": 8
+  },
+  "widget_filters_and_empty_search_passed": true,
+  "partial_case_missing_method_and_unterminated_jsonl_passed": true,
+  "live_256_snapshot_all_cells_passed": true
+}

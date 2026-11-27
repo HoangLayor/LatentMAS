@@ -1,0 +1,34 @@
+{
+  "agents": [
+    {
+      "query": "Agent A: What specific names, places, or dates are mentioned in this text?",
+      "baseline": " = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2006 – present = = = \n   = = = 2006 – present = = = \n   = = = 2006 – present = = = \n   = = = 2006 – present = = = \n   = = = 2006 – present = = = \n   = = = 2006 – present = = = \n   = = = 2006 – present = = = \n   = = = 2006 – present = = = = \n   = = = 2006 – present = = = = \n   = = = 2006 – present = = = = \n   = = = 2006 –",
+      "compressed": " = = = 2000 – 2005 = = = \n   = = = 2006 – present = = = \n   = = = 2000 – 2005 = = = \n   = = = 2006 – present = = = \n   = = = 2000 – 2005 = = = \n   = = = 2006 – present = = = \n   = = = 2000 – 2005 = = = \n   = = = 2006 – present = = = \n   = = = 2000 – 2005 = = = \n   = = = 2006 – present = = = \n   = = = 2000 – 2005 = = = \n   = = = 2006 – present =",
+      "exact_text_match": false,
+      "baseline_tokens": 200,
+      "compressed_tokens": 200,
+      "unigram_multiset_f1": 0.9
+    },
+    {
+      "query": "Agent B: What is the main subject described in the opening of this passage?",
+      "baseline": " A) Robert Boulter 's acting career. B) Robert Boulter 's guest roles. C) Robert Boulter 's acting career and guest roles. D) Robert Boulter 's acting career and his guest roles in the 2000s.\nAnswer:",
+      "compressed": " A) Robert Boulter 's acting career. B) Robert Boulter 's guest roles. C) Robert Boulter 's acting career and guest roles. D) Robert Boulter 's acting career and his guest roles in the 2000s.\nAnswer:",
+      "exact_text_match": true,
+      "baseline_tokens": 62,
+      "compressed_tokens": 62,
+      "unigram_multiset_f1": 1.0
+    },
+    {
+      "query": "Agent C: Describe any events or processes explained in this text.",
+      "baseline": " = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – ",
+      "compressed": " = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – 2005 = = = \n   = = = 2000 – ",
+      "exact_text_match": true,
+      "baseline_tokens": 200,
+      "compressed_tokens": 200,
+      "unigram_multiset_f1": 1.0
+    }
+  ],
+  "prompt_source": "official released experiment.py, Llama configuration; Test 4 SmolLM2 prompts not specified",
+  "limitation": "proxy comparison, sequential agent generation; paper overlap implementation unavailable",
+  "overlap_definition": "multiset tokenizer-unigram F1; text exact match also reported"
+}

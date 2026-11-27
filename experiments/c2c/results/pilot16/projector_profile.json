@@ -1,0 +1,1122 @@
+[
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 0,
+    "source_layer": 0,
+    "target_layer": 0,
+    "tensor": "key",
+    "source_relative_l2": 0.007796307560056448,
+    "projected_relative_l2": 0.0
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 0,
+    "source_layer": 0,
+    "target_layer": 0,
+    "tensor": "value",
+    "source_relative_l2": 0.007899253629148006,
+    "projected_relative_l2": 0.0029881580267101526
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 1,
+    "source_layer": 0,
+    "target_layer": 1,
+    "tensor": "key",
+    "source_relative_l2": 0.007796307560056448,
+    "projected_relative_l2": 0.0
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 1,
+    "source_layer": 0,
+    "target_layer": 1,
+    "tensor": "value",
+    "source_relative_l2": 0.007899253629148006,
+    "projected_relative_l2": 0.004047853872179985
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 2,
+    "source_layer": 0,
+    "target_layer": 2,
+    "tensor": "key",
+    "source_relative_l2": 0.007796307560056448,
+    "projected_relative_l2": 6.870181096019223e-05
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 2,
+    "source_layer": 0,
+    "target_layer": 2,
+    "tensor": "value",
+    "source_relative_l2": 0.007899253629148006,
+    "projected_relative_l2": 0.003732687793672085
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 3,
+    "source_layer": 0,
+    "target_layer": 3,
+    "tensor": "key",
+    "source_relative_l2": 0.007796307560056448,
+    "projected_relative_l2": 0.00029521837132051587
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 3,
+    "source_layer": 0,
+    "target_layer": 3,
+    "tensor": "value",
+    "source_relative_l2": 0.007899253629148006,
+    "projected_relative_l2": 0.002143601421266794
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 4,
+    "source_layer": 0,
+    "target_layer": 4,
+    "tensor": "key",
+    "source_relative_l2": 0.007796307560056448,
+    "projected_relative_l2": 0.0
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 4,
+    "source_layer": 0,
+    "target_layer": 4,
+    "tensor": "value",
+    "source_relative_l2": 0.007899253629148006,
+    "projected_relative_l2": 0.0021162431221455336
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 5,
+    "source_layer": 1,
+    "target_layer": 5,
+    "tensor": "key",
+    "source_relative_l2": 0.010553667321801186,
+    "projected_relative_l2": 0.0005906479200348258
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 5,
+    "source_layer": 1,
+    "target_layer": 5,
+    "tensor": "value",
+    "source_relative_l2": 0.008913658559322357,
+    "projected_relative_l2": 0.00216533406637609
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 6,
+    "source_layer": 2,
+    "target_layer": 6,
+    "tensor": "key",
+    "source_relative_l2": 0.008490471169352531,
+    "projected_relative_l2": 0.0008653908735141158
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 6,
+    "source_layer": 2,
+    "target_layer": 6,
+    "tensor": "value",
+    "source_relative_l2": 0.006764312740415335,
+    "projected_relative_l2": 0.002804507501423359
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 7,
+    "source_layer": 3,
+    "target_layer": 7,
+    "tensor": "key",
+    "source_relative_l2": 0.009009471163153648,
+    "projected_relative_l2": 0.0005784034729003906
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 7,
+    "source_layer": 3,
+    "target_layer": 7,
+    "tensor": "value",
+    "source_relative_l2": 0.007346075493842363,
+    "projected_relative_l2": 0.0024532291572541
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 8,
+    "source_layer": 4,
+    "target_layer": 8,
+    "tensor": "key",
+    "source_relative_l2": 0.008922231383621693,
+    "projected_relative_l2": 0.0014158948324620724
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 8,
+    "source_layer": 4,
+    "target_layer": 8,
+    "tensor": "value",
+    "source_relative_l2": 0.005828976631164551,
+    "projected_relative_l2": 0.0017713941633701324
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 9,
+    "source_layer": 5,
+    "target_layer": 9,
+    "tensor": "key",
+    "source_relative_l2": 0.007302012760192156,
+    "projected_relative_l2": 0.0007395331049337983
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 9,
+    "source_layer": 5,
+    "target_layer": 9,
+    "tensor": "value",
+    "source_relative_l2": 0.005829292815178633,
+    "projected_relative_l2": 0.002013295888900757
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 10,
+    "source_layer": 6,
+    "target_layer": 10,
+    "tensor": "key",
+    "source_relative_l2": 0.006725637707859278,
+    "projected_relative_l2": 0.0005981189897283912
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 10,
+    "source_layer": 6,
+    "target_layer": 10,
+    "tensor": "value",
+    "source_relative_l2": 0.006284653674811125,
+    "projected_relative_l2": 0.0020086916629225016
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 11,
+    "source_layer": 7,
+    "target_layer": 11,
+    "tensor": "key",
+    "source_relative_l2": 0.007011270150542259,
+    "projected_relative_l2": 0.0010196231305599213
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 11,
+    "source_layer": 7,
+    "target_layer": 11,
+    "tensor": "value",
+    "source_relative_l2": 0.006454419810324907,
+    "projected_relative_l2": 0.0015410974156111479
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 12,
+    "source_layer": 8,
+    "target_layer": 12,
+    "tensor": "key",
+    "source_relative_l2": 0.01091663260012865,
+    "projected_relative_l2": 0.0008948300965130329
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 12,
+    "source_layer": 8,
+    "target_layer": 12,
+    "tensor": "value",
+    "source_relative_l2": 0.006268078461289406,
+    "projected_relative_l2": 0.0010349687654525042
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 13,
+    "source_layer": 9,
+    "target_layer": 13,
+    "tensor": "key",
+    "source_relative_l2": 0.007437117863446474,
+    "projected_relative_l2": 0.0012257698690518737
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 13,
+    "source_layer": 9,
+    "target_layer": 13,
+    "tensor": "value",
+    "source_relative_l2": 0.007115915417671204,
+    "projected_relative_l2": 0.0011607824126258492
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 14,
+    "source_layer": 10,
+    "target_layer": 14,
+    "tensor": "key",
+    "source_relative_l2": 0.007866837084293365,
+    "projected_relative_l2": 0.0009553318959660828
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 14,
+    "source_layer": 10,
+    "target_layer": 14,
+    "tensor": "value",
+    "source_relative_l2": 0.005978474393486977,
+    "projected_relative_l2": 0.0011149462079629302
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 15,
+    "source_layer": 11,
+    "target_layer": 15,
+    "tensor": "key",
+    "source_relative_l2": 0.00745057500898838,
+    "projected_relative_l2": 0.0007688424084335566
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 15,
+    "source_layer": 11,
+    "target_layer": 15,
+    "tensor": "value",
+    "source_relative_l2": 0.007279465906322002,
+    "projected_relative_l2": 0.0016212399350479245
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 16,
+    "source_layer": 12,
+    "target_layer": 16,
+    "tensor": "key",
+    "source_relative_l2": 0.007065752521157265,
+    "projected_relative_l2": 0.0011904402635991573
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 16,
+    "source_layer": 12,
+    "target_layer": 16,
+    "tensor": "value",
+    "source_relative_l2": 0.0060500395484268665,
+    "projected_relative_l2": 0.0013813086552545428
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 17,
+    "source_layer": 13,
+    "target_layer": 17,
+    "tensor": "key",
+    "source_relative_l2": 0.006054706871509552,
+    "projected_relative_l2": 0.000914551957976073
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 17,
+    "source_layer": 13,
+    "target_layer": 17,
+    "tensor": "value",
+    "source_relative_l2": 0.0062311082147061825,
+    "projected_relative_l2": 0.0012523155892267823
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 18,
+    "source_layer": 14,
+    "target_layer": 18,
+    "tensor": "key",
+    "source_relative_l2": 0.007914016023278236,
+    "projected_relative_l2": 0.0012890008511021733
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 18,
+    "source_layer": 14,
+    "target_layer": 18,
+    "tensor": "value",
+    "source_relative_l2": 0.005753729958087206,
+    "projected_relative_l2": 0.0012318674707785249
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 19,
+    "source_layer": 15,
+    "target_layer": 19,
+    "tensor": "key",
+    "source_relative_l2": 0.007650088053196669,
+    "projected_relative_l2": 0.0013195914216339588
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 19,
+    "source_layer": 15,
+    "target_layer": 19,
+    "tensor": "value",
+    "source_relative_l2": 0.006253094412386417,
+    "projected_relative_l2": 0.0011460956884548068
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 20,
+    "source_layer": 16,
+    "target_layer": 20,
+    "tensor": "key",
+    "source_relative_l2": 0.0061278389766812325,
+    "projected_relative_l2": 0.0011993705993518233
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 20,
+    "source_layer": 16,
+    "target_layer": 20,
+    "tensor": "value",
+    "source_relative_l2": 0.006010187789797783,
+    "projected_relative_l2": 0.0010515867033973336
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 21,
+    "source_layer": 17,
+    "target_layer": 21,
+    "tensor": "key",
+    "source_relative_l2": 0.007251182105392218,
+    "projected_relative_l2": 0.0012512988178059459
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 21,
+    "source_layer": 17,
+    "target_layer": 21,
+    "tensor": "value",
+    "source_relative_l2": 0.006878602784126997,
+    "projected_relative_l2": 0.000947428634390235
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 22,
+    "source_layer": 18,
+    "target_layer": 22,
+    "tensor": "key",
+    "source_relative_l2": 0.0070575326681137085,
+    "projected_relative_l2": 0.0013398624723777175
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 22,
+    "source_layer": 18,
+    "target_layer": 22,
+    "tensor": "value",
+    "source_relative_l2": 0.006401278078556061,
+    "projected_relative_l2": 0.0009108633385039866
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 23,
+    "source_layer": 19,
+    "target_layer": 23,
+    "tensor": "key",
+    "source_relative_l2": 0.007804637309163809,
+    "projected_relative_l2": 0.001324045704677701
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 23,
+    "source_layer": 19,
+    "target_layer": 23,
+    "tensor": "value",
+    "source_relative_l2": 0.005930730607360601,
+    "projected_relative_l2": 0.000872866134159267
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 24,
+    "source_layer": 20,
+    "target_layer": 24,
+    "tensor": "key",
+    "source_relative_l2": 0.008188530802726746,
+    "projected_relative_l2": 0.0010730702197179198
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 24,
+    "source_layer": 20,
+    "target_layer": 24,
+    "tensor": "value",
+    "source_relative_l2": 0.006916590500622988,
+    "projected_relative_l2": 0.0008342250948771834
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 25,
+    "source_layer": 21,
+    "target_layer": 25,
+    "tensor": "key",
+    "source_relative_l2": 0.007663616444915533,
+    "projected_relative_l2": 0.0011064268182963133
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 25,
+    "source_layer": 21,
+    "target_layer": 25,
+    "tensor": "value",
+    "source_relative_l2": 0.006778380833566189,
+    "projected_relative_l2": 0.0008547980105504394
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 26,
+    "source_layer": 22,
+    "target_layer": 26,
+    "tensor": "key",
+    "source_relative_l2": 0.006845369469374418,
+    "projected_relative_l2": 0.0012647868134081364
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 26,
+    "source_layer": 22,
+    "target_layer": 26,
+    "tensor": "value",
+    "source_relative_l2": 0.005812341812998056,
+    "projected_relative_l2": 0.0008100030245259404
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 27,
+    "source_layer": 23,
+    "target_layer": 27,
+    "tensor": "key",
+    "source_relative_l2": 0.007083556614816189,
+    "projected_relative_l2": 0.0011145987082272768
+  },
+  {
+    "sample_index": 0,
+    "mode": "int8",
+    "projector": 27,
+    "source_layer": 23,
+    "target_layer": 27,
+    "tensor": "value",
+    "source_relative_l2": 0.005936920642852783,
+    "projected_relative_l2": 0.0008856194908730686
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 0,
+    "source_layer": 0,
+    "target_layer": 0,
+    "tensor": "key",
+    "source_relative_l2": 0.13220727443695068,
+    "projected_relative_l2": 0.0
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 0,
+    "source_layer": 0,
+    "target_layer": 0,
+    "tensor": "value",
+    "source_relative_l2": 0.14292798936367035,
+    "projected_relative_l2": 0.005905847530812025
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 1,
+    "source_layer": 0,
+    "target_layer": 1,
+    "tensor": "key",
+    "source_relative_l2": 0.13220727443695068,
+    "projected_relative_l2": 0.0
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 1,
+    "source_layer": 0,
+    "target_layer": 1,
+    "tensor": "value",
+    "source_relative_l2": 0.14292798936367035,
+    "projected_relative_l2": 0.00980053748935461
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 2,
+    "source_layer": 0,
+    "target_layer": 2,
+    "tensor": "key",
+    "source_relative_l2": 0.13220727443695068,
+    "projected_relative_l2": 0.0009577439050190151
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 2,
+    "source_layer": 0,
+    "target_layer": 2,
+    "tensor": "value",
+    "source_relative_l2": 0.14292798936367035,
+    "projected_relative_l2": 0.00776663376018405
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 3,
+    "source_layer": 0,
+    "target_layer": 3,
+    "tensor": "key",
+    "source_relative_l2": 0.13220727443695068,
+    "projected_relative_l2": 0.004017260391265154
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 3,
+    "source_layer": 0,
+    "target_layer": 3,
+    "tensor": "value",
+    "source_relative_l2": 0.14292798936367035,
+    "projected_relative_l2": 0.003090125974267721
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 4,
+    "source_layer": 0,
+    "target_layer": 4,
+    "tensor": "key",
+    "source_relative_l2": 0.13220727443695068,
+    "projected_relative_l2": 0.0
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 4,
+    "source_layer": 0,
+    "target_layer": 4,
+    "tensor": "value",
+    "source_relative_l2": 0.14292798936367035,
+    "projected_relative_l2": 0.0030311993323266506
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 5,
+    "source_layer": 1,
+    "target_layer": 5,
+    "tensor": "key",
+    "source_relative_l2": 0.11183585226535797,
+    "projected_relative_l2": 0.006320813670754433
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 5,
+    "source_layer": 1,
+    "target_layer": 5,
+    "tensor": "value",
+    "source_relative_l2": 0.161268413066864,
+    "projected_relative_l2": 0.012358691543340683
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 6,
+    "source_layer": 2,
+    "target_layer": 6,
+    "tensor": "key",
+    "source_relative_l2": 0.1309266835451126,
+    "projected_relative_l2": 0.010504080913960934
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 6,
+    "source_layer": 2,
+    "target_layer": 6,
+    "tensor": "value",
+    "source_relative_l2": 0.11955614387989044,
+    "projected_relative_l2": 0.014553103595972061
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 7,
+    "source_layer": 3,
+    "target_layer": 7,
+    "tensor": "key",
+    "source_relative_l2": 0.15908657014369965,
+    "projected_relative_l2": 0.005086171440780163
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 7,
+    "source_layer": 3,
+    "target_layer": 7,
+    "tensor": "value",
+    "source_relative_l2": 0.13236895203590393,
+    "projected_relative_l2": 0.014800122007727623
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 8,
+    "source_layer": 4,
+    "target_layer": 8,
+    "tensor": "key",
+    "source_relative_l2": 0.15818366408348083,
+    "projected_relative_l2": 0.014457018114626408
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 8,
+    "source_layer": 4,
+    "target_layer": 8,
+    "tensor": "value",
+    "source_relative_l2": 0.10279319435358047,
+    "projected_relative_l2": 0.00845316331833601
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 9,
+    "source_layer": 5,
+    "target_layer": 9,
+    "tensor": "key",
+    "source_relative_l2": 0.13171958923339844,
+    "projected_relative_l2": 0.004734351299703121
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 9,
+    "source_layer": 5,
+    "target_layer": 9,
+    "tensor": "value",
+    "source_relative_l2": 0.10008276998996735,
+    "projected_relative_l2": 0.010014710947871208
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 10,
+    "source_layer": 6,
+    "target_layer": 10,
+    "tensor": "key",
+    "source_relative_l2": 0.11664330214262009,
+    "projected_relative_l2": 0.0029030470177531242
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 10,
+    "source_layer": 6,
+    "target_layer": 10,
+    "tensor": "value",
+    "source_relative_l2": 0.10994882136583328,
+    "projected_relative_l2": 0.009395163506269455
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 11,
+    "source_layer": 7,
+    "target_layer": 11,
+    "tensor": "key",
+    "source_relative_l2": 0.123438261449337,
+    "projected_relative_l2": 0.008088045753538609
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 11,
+    "source_layer": 7,
+    "target_layer": 11,
+    "tensor": "value",
+    "source_relative_l2": 0.11455279588699341,
+    "projected_relative_l2": 0.007005771622061729
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 12,
+    "source_layer": 8,
+    "target_layer": 12,
+    "tensor": "key",
+    "source_relative_l2": 0.0987258106470108,
+    "projected_relative_l2": 0.008706077001988888
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 12,
+    "source_layer": 8,
+    "target_layer": 12,
+    "tensor": "value",
+    "source_relative_l2": 0.10905972123146057,
+    "projected_relative_l2": 0.003772264113649726
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 13,
+    "source_layer": 9,
+    "target_layer": 13,
+    "tensor": "key",
+    "source_relative_l2": 0.13293655216693878,
+    "projected_relative_l2": 0.011121038347482681
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 13,
+    "source_layer": 9,
+    "target_layer": 13,
+    "tensor": "value",
+    "source_relative_l2": 0.12539158761501312,
+    "projected_relative_l2": 0.005490497220307589
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 14,
+    "source_layer": 10,
+    "target_layer": 14,
+    "tensor": "key",
+    "source_relative_l2": 0.13999828696250916,
+    "projected_relative_l2": 0.008471587672829628
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 14,
+    "source_layer": 10,
+    "target_layer": 14,
+    "tensor": "value",
+    "source_relative_l2": 0.10400974750518799,
+    "projected_relative_l2": 0.0037836162373423576
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 15,
+    "source_layer": 11,
+    "target_layer": 15,
+    "tensor": "key",
+    "source_relative_l2": 0.1332690417766571,
+    "projected_relative_l2": 0.004796163644641638
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 15,
+    "source_layer": 11,
+    "target_layer": 15,
+    "tensor": "value",
+    "source_relative_l2": 0.12854796648025513,
+    "projected_relative_l2": 0.008466912433505058
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 16,
+    "source_layer": 12,
+    "target_layer": 16,
+    "tensor": "key",
+    "source_relative_l2": 0.1253844052553177,
+    "projected_relative_l2": 0.009045327082276344
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 16,
+    "source_layer": 12,
+    "target_layer": 16,
+    "tensor": "value",
+    "source_relative_l2": 0.10566584020853043,
+    "projected_relative_l2": 0.0050012036226689816
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 17,
+    "source_layer": 13,
+    "target_layer": 17,
+    "tensor": "key",
+    "source_relative_l2": 0.10659582912921906,
+    "projected_relative_l2": 0.005826213862746954
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 17,
+    "source_layer": 13,
+    "target_layer": 17,
+    "tensor": "value",
+    "source_relative_l2": 0.10894268751144409,
+    "projected_relative_l2": 0.0037195771001279354
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 18,
+    "source_layer": 14,
+    "target_layer": 18,
+    "tensor": "key",
+    "source_relative_l2": 0.14012272655963898,
+    "projected_relative_l2": 0.011346562765538692
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 18,
+    "source_layer": 14,
+    "target_layer": 18,
+    "tensor": "value",
+    "source_relative_l2": 0.10004109889268875,
+    "projected_relative_l2": 0.0037399681750684977
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 19,
+    "source_layer": 15,
+    "target_layer": 19,
+    "tensor": "key",
+    "source_relative_l2": 0.1366591900587082,
+    "projected_relative_l2": 0.010702233761548996
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 19,
+    "source_layer": 15,
+    "target_layer": 19,
+    "tensor": "value",
+    "source_relative_l2": 0.1084849163889885,
+    "projected_relative_l2": 0.003079988295212388
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 20,
+    "source_layer": 16,
+    "target_layer": 20,
+    "tensor": "key",
+    "source_relative_l2": 0.10783272236585617,
+    "projected_relative_l2": 0.009067116305232048
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 20,
+    "source_layer": 16,
+    "target_layer": 20,
+    "tensor": "value",
+    "source_relative_l2": 0.10472318530082703,
+    "projected_relative_l2": 0.0029843575321137905
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 21,
+    "source_layer": 17,
+    "target_layer": 21,
+    "tensor": "key",
+    "source_relative_l2": 0.12906166911125183,
+    "projected_relative_l2": 0.009960212744772434
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 21,
+    "source_layer": 17,
+    "target_layer": 21,
+    "tensor": "value",
+    "source_relative_l2": 0.12201986461877823,
+    "projected_relative_l2": 0.002499065361917019
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 22,
+    "source_layer": 18,
+    "target_layer": 22,
+    "tensor": "key",
+    "source_relative_l2": 0.12460822612047195,
+    "projected_relative_l2": 0.010615016333758831
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 22,
+    "source_layer": 18,
+    "target_layer": 22,
+    "tensor": "value",
+    "source_relative_l2": 0.11289408057928085,
+    "projected_relative_l2": 0.0022378223948180676
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 23,
+    "source_layer": 19,
+    "target_layer": 23,
+    "tensor": "key",
+    "source_relative_l2": 0.13760603964328766,
+    "projected_relative_l2": 0.00907861813902855
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 23,
+    "source_layer": 19,
+    "target_layer": 23,
+    "tensor": "value",
+    "source_relative_l2": 0.1025458350777626,
+    "projected_relative_l2": 0.002026692032814026
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 24,
+    "source_layer": 20,
+    "target_layer": 24,
+    "tensor": "key",
+    "source_relative_l2": 0.14693079888820648,
+    "projected_relative_l2": 0.008430003188550472
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 24,
+    "source_layer": 20,
+    "target_layer": 24,
+    "tensor": "value",
+    "source_relative_l2": 0.12222830206155777,
+    "projected_relative_l2": 0.0024684122763574123
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 25,
+    "source_layer": 21,
+    "target_layer": 25,
+    "tensor": "key",
+    "source_relative_l2": 0.13741955161094666,
+    "projected_relative_l2": 0.00751916179433465
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 25,
+    "source_layer": 21,
+    "target_layer": 25,
+    "tensor": "value",
+    "source_relative_l2": 0.12012488394975662,
+    "projected_relative_l2": 0.002860449254512787
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 26,
+    "source_layer": 22,
+    "target_layer": 26,
+    "tensor": "key",
+    "source_relative_l2": 0.11886530369520187,
+    "projected_relative_l2": 0.008613026700913906
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 26,
+    "source_layer": 22,
+    "target_layer": 26,
+    "tensor": "value",
+    "source_relative_l2": 0.1007842868566513,
+    "projected_relative_l2": 0.0023673162795603275
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 27,
+    "source_layer": 23,
+    "target_layer": 27,
+    "tensor": "key",
+    "source_relative_l2": 0.12374484539031982,
+    "projected_relative_l2": 0.007129870820790529
+  },
+  {
+    "sample_index": 0,
+    "mode": "int4",
+    "projector": 27,
+    "source_layer": 23,
+    "target_layer": 27,
+    "tensor": "value",
+    "source_relative_l2": 0.1034003496170044,
+    "projected_relative_l2": 0.0024101410526782274
+  }
+]

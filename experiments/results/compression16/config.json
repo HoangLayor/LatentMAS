@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "samples": 16,
+  "profile_samples": 1,
+  "modes": [
+    "original",
+    "int8",
+    "int4",
+    "latent_int4"
+  ],
+  "reference": "/home/hoangu/latentmas-ablation-runs/kv-ablation-arc256-20261126T052914Z",
+  "reference_config_sha256": "2180012c390d7f3e14cea9ca7b4142c66f02c6f744558b5cdafa913695bd090d",
+  "baseline_predictions_sha256": "8043456eb4e2a229503c8c7e2bcc9418d276b9dc47a91e41e4bec917a0c4590b",
+  "reference_rng_sha256": {
+    "0": "73c01ce7e9c99aaa5ee5fc7240f21e4815d648fcbe6acac09fdc0b57e8a7457e",
+    "1": "6cba8ec6142cc5dd69a806139111b69022d1dcee242d63eb47ec5c2ab0d00914",
+    "2": "d3db0e07d01f23c0eb5fc9d413de51a87846f9c3568012c43164b0eb99c09b70",
+    "3": "28f2ea18aa9613c4fa0c141e8f04aabd5ca3dd324d13137a44e3d7c50365f8f4",
+    "4": "6ba904d5a01c2a603d7cc4c34f474f9d462e1aa32e66a77371d13647880d0bec",
+    "5": "c52c477b5d89bccc65d9851a9a09f576b1adfb3fdcd9cf1b750445ceae664a7a",
+    "6": "07f8a5e3333c39ccb015bf2ed1ddafc3cd85e3baadf96e7ec622a20c7497c154",
+    "7": "ca2801b0b31b0981f8c2d785df728b51e0db8cbeda43aad35e8fad2a7f636340",
+    "8": "779d4c2398adb58238a0e1574a5ae52ce1c0bc1c15b23854458cc74d8def8b5c",
+    "9": "4aa7f098887c09a0d199821dd20ef1f3a47501b2d3737fef00860d50f4cb658e",
+    "10": "ef35ad741bcf92d6e79860855b3b6d35671fa29b2eecf818fc38a7ff65fc1f02",
+    "11": "b7c892517f0cbe3f3b87763c97396609aa6d343304f673e0293fb9387afa6b07",
+    "12": "d0ec34f67876b731163bb7c6896eaa222b8c7816b37ad399aefce2c2f61ec785",
+    "13": "fc27e5543aa51be04f1ebe2c805da2b0bae5164614de2a67029aecae5d3fe252",
+    "14": "a2ff0d17c6ab5d4908c1113eb8bd4d821a58ec0850cd7b193f819ffe1f5190f2",
+    "15": "4f8999b81084fa6d4bffec295ec0ee4582908930f8d3e723b1ba6316ac84ae55"
+  },
+  "code_sha256": {
+    "codec.py": "c97a6ca132fd4f9da6013764b08af534aadac12c155d25104cb37ad1b62748a2",
+    "engine.py": "3281fffcc13fce4b7967555f46fd3a8f4632b542debb43657a7e2dd5df145e4d",
+    "experiment_support.py": "5f7532ea77fe7cefad4c2bf916c0cf875f6786a1d51713e5ab9afc91af229f12",
+    "gpu_smoke.py": "6f96f4ffddfb648a04c04fe859b2de2f4036f141523aa76eefcad048f7fb9f17",
+    "report.py": "b40121cc2faf4a0c646a0b9de4852bf162c2ca9ecbb6376a2fcd775020cab470",
+    "run.py": "4208aa0defaa73eea1f50f76399bc10af783f87a5832db5582af45e8954f4843",
+    "submit.py": "3123a98991d837ea072d82cc8ecb0625a88002dad18c8dfc5ea98ebf1f50325f",
+    "test_codec.py": "960cbb0b18a953e4fe5a4cd31384b362608f2aeada326fabcc66041d24788a69"
+  },
+  "storage": "same-GPU encode, actual uint8 packed tensors, BF16 scales and preserved KV + serialized JSON header and int32 indices; no network",
+  "dataset_order": "first contiguous samples of ARC-Challenge test",
+  "seed": 42,
+  "started_at_utc": "2026-11-26T19:03:12.540112+00:00"
+}
