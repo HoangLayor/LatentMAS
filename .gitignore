@@ -17,3 +17,16 @@ results/_smoke/
 results/_test/
 results/_tmp/
 scripts/__pycache__/
+
+# proposed-method study: smoke runs, big feature dump and logs stay local
+kv_relay/runs/prop/_smoke/
+kv_relay/runs/prop/e5_probe/feats.npz
+kv_relay/runs/prop/*.log
+kv_relay/runs/prop/queue.log
+
+# per-question attention arrays and hidden states (about 1.2 GB, rebuilt by the run scripts), smoke runs, notebook trials
+kv_relay/runs/**/arr/
+kv_relay/runs/prop/explain/hidden/
+kv_relay/runs/**/_smoke*
+kv_relay/runs/cost/*_try/
+kv_relay/runs/quick/
