@@ -1,0 +1,8 @@
+squad_n512 lex n 250 | KV-text -3.6 [-7.6,+0.0] 8:17 p=0.108 | evidence trace kv-re +0.4 [-2.0,+2.8] 6:5 p=1.000 | rest re-txt -4.0 [-7.6,-0.4] 6:16 p=0.052
+     answer sentence dropped n 30 | kv-re +0.0 [+0.0,+0.0] 0:0 p=1.000 | re-txt -3.3 [-10.0,+0.0] 0:1 p=1.000
+     answer sentence kept n 211 | kv-re +0.0 [-2.8,+2.8] 5:5 p=1.000 | re-txt -4.3 [-8.5,+0.0] 6:15 p=0.078
+hotpot_n512 lex n 250 | KV-text +2.0 [-1.6,+5.6] 13:8 p=0.383 | evidence trace kv-re +3.6 [+0.8,+6.4] 11:2 p=0.022 | rest re-txt -1.6 [-4.8,+1.6] 6:10 p=0.454
+     answer sentence dropped n 72 | kv-re +1.4 [+0.0,+4.2] 1:0 p=1.000 | re-txt -1.4 [-4.2,+0.0] 0:1 p=1.000
+     answer sentence kept n 154 | kv-re +4.5 [+0.6,+9.1] 9:2 p=0.065 | re-txt -1.3 [-5.8,+3.2] 6:8 p=0.791
+squad_n512 ans n 241 | KV-text -5.4 [-10.0,-0.8] 9:22 p=0.029 | evidence trace kv-re +1.2 [-2.5,+5.0] 11:8 p=0.648 | rest re-txt -6.6 [-10.8,-2.5] 5:21 p=0.002
+hotpot_n512 ans n 226 | KV-text -1.8 [-6.2,+2.7] 12:16 p=0.572 | evidence trace kv-re -0.9 [-4.9,+3.1] 9:11 p=0.824 | rest re-txt -0.9 [-4.9,+3.1] 10:12 p=0.832

@@ -1,0 +1,97 @@
+
+===== hotpot_n512: 250 items, 226 with an answer sentence =====
+
+[1] same items (with answer sentence): EM / soft
+  A           52.7   72.1
+  db100       51.3   71.2
+  txt_ans     56.2   76.1
+  kv_ans      54.4   71.2
+  re_ans      55.3   74.3
+  kv_attn     40.7   55.3
+  kv_cattn    48.2   65.5
+  kv_lex      39.4   54.0
+  kv_comb     46.5   63.7
+  txt_cattn   49.1   65.9
+  txt_lex     37.2   50.9
+
+[2] removing content: fixes (full wrong -> part right) : breaks (full right -> part wrong), soft
+  db100 -> kv_ans    fixes= 16  breaks= 16  (full wrong on 65)
+  A     -> txt_ans   fixes= 20  breaks= 11  (full wrong on 63)
+  db100 -> kv_cattn  fixes= 10  breaks= 26  (full wrong on 66)
+  A     -> txt_cattn fixes= 13  breaks= 29  (full wrong on 63)
+  db100 -> kv_lex    fixes= 10  breaks= 50  (full wrong on 66)
+  wrong with full (KV and text) but right with the answer sentence only (KV and text): 9 / 226  idx=[150, 172, 213, 227, 242, 255, 256, 279, 297]
+
+[3] is the answer sentence in the kept set?  hit rate, soft accuracy when kept / when dropped
+  kv_attn   any-hit  69.0%  all-hit  45.1%   acc|hit  73.7 (n=156)   acc|miss  14.3 (n=70)
+  kv_cattn  any-hit  84.5%  all-hit  63.7%   acc|hit  74.9 (n=191)   acc|miss  14.3 (n=35)
+  kv_lex    any-hit  68.1%  all-hit  48.7%   acc|hit  76.0 (n=154)   acc|miss   6.9 (n=72)
+  kv_comb   any-hit  81.0%  all-hit  60.6%   acc|hit  75.4 (n=183)   acc|miss  14.0 (n=43)
+
+[4] failures of kv_cattn on items that the full KV gets right (soft)
+  total 22: all answer sentences dropped 13, some dropped 4, all kept but still wrong 5
+  of the 5 'all kept but wrong', the answer sentence ALONE is right in 2 (so the extra sentences hurt)
+
+[5] relayed KV vs re-encoded KV vs text, same sentences (soft): first-only : second-only
+  kv_lex    vs re_lex     15:4    identical output 175/250
+  kv_ans    vs re_ans      6:13   identical output 169/226
+  kv_lex    vs txt_lex    16:10   identical output 160/250
+  re_lex    vs txt_lex     7:12   identical output 174/250
+  kv_cattn  vs txt_cattn  12:15   identical output 172/250
+  kv_ans    vs txt_ans     9:20   identical output 139/226
+
+===== squad_n512: 250 items, 241 with an answer sentence =====
+
+[1] same items (with answer sentence): EM / soft
+  A           69.7   86.3
+  db100       69.3   85.5
+  txt_ans     73.4   90.5
+  kv_ans      68.0   85.9
+  re_ans      66.8   86.7
+  kv_attn     59.3   73.9
+  kv_cattn    67.2   85.1
+  kv_lex      61.4   78.0
+  kv_comb     63.1   80.1
+  txt_cattn   70.1   88.0
+  txt_lex     65.6   81.7
+
+[2] removing content: fixes (full wrong -> part right) : breaks (full right -> part wrong), soft
+  db100 -> kv_ans    fixes=  9  breaks=  8  (full wrong on 35)
+  A     -> txt_ans   fixes= 17  breaks=  7  (full wrong on 33)
+  db100 -> kv_cattn  fixes=  8  breaks= 10  (full wrong on 36)
+  A     -> txt_cattn fixes= 12  breaks=  9  (full wrong on 34)
+  db100 -> kv_lex    fixes=  7  breaks= 30  (full wrong on 36)
+  wrong with full (KV and text) but right with the answer sentence only (KV and text): 7 / 241  idx=[80, 113, 142, 205, 229, 314, 316]
+
+[3] is the answer sentence in the kept set?  hit rate, soft accuracy when kept / when dropped
+  kv_attn   any-hit  82.2%  all-hit  72.2%   acc|hit  86.9 (n=198)   acc|miss  14.0 (n=43)
+  kv_cattn  any-hit  94.2%  all-hit  83.8%   acc|hit  88.5 (n=227)   acc|miss  28.6 (n=14)
+  kv_lex    any-hit  87.6%  all-hit  77.2%   acc|hit  87.7 (n=211)   acc|miss  10.0 (n=30)
+  kv_comb   any-hit  90.0%  all-hit  80.1%   acc|hit  87.6 (n=217)   acc|miss  12.5 (n=24)
+
+[4] failures of kv_cattn on items that the full KV gets right (soft)
+  total 9: all answer sentences dropped 4, some dropped 2, all kept but still wrong 3
+  of the 3 'all kept but wrong', the answer sentence ALONE is right in 2 (so the extra sentences hurt)
+
+[5] relayed KV vs re-encoded KV vs text, same sentences (soft): first-only : second-only
+  kv_lex    vs re_lex      4:5    identical output 195/250
+  kv_ans    vs re_ans      4:6    identical output 179/241
+  kv_lex    vs txt_lex     5:15   identical output 159/250
+  re_lex    vs txt_lex     3:12   identical output 167/250
+  kv_cattn  vs txt_cattn   3:10   identical output 178/250
+  kv_ans    vs txt_ans     5:16   identical output 156/241
+
+[6] hotpot_n512: answer string only in dropped text (soft correct / n)
+  attn   n= 70  db100=45  kv_attn=9  txt_attn=10  C=5
+  cattn  n= 34  db100=19  kv_cattn=4  txt_cattn=6  C=4
+  lex    n= 74  db100=46  kv_lex=7  re_lex=6  txt_lex=8  C=4
+     kv-only #99: gold='no. 3' kv='3' re='33' txt='3'
+     kv-only #106: gold='joined the utopian Ascona community' kv='Ascona' re='Lebensreform' txt='Lebensreform'
+     kv-only #121: gold='George I' kv='George I' re='William III of England' txt='William III of England'
+  comb   n= 46  db100=31  kv_comb=7  txt_comb=8  C=2
+
+[6] squad_n512: answer string only in dropped text (soft correct / n)
+  attn   n= 47  db100=35  kv_attn=7  txt_attn=7  C=3
+  cattn  n= 16  db100=9  kv_cattn=6  txt_cattn=6  C=3
+  lex    n= 34  db100=27  kv_lex=3  re_lex=4  txt_lex=4  C=3
+  comb   n= 26  db100=21  kv_comb=4  txt_comb=4  C=2

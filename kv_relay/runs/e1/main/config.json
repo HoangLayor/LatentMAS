@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "quant": "4bit",
+  "start": 80,
+  "max_new": 160,
+  "selfcheck": 0
+}
