@@ -1,0 +1,243 @@
+{
+ "started": "2026-12-29T15:14:10",
+ "dataset": "musique",
+ "args": {
+  "model": "Qwen/Qwen3-4B",
+  "quant": "4bit",
+  "start": null,
+  "datasets": "hotpot,musique",
+  "n": 50,
+  "ans_max": 64,
+  "out": "d:\\Projects\\a2i2\\LatentMAS\\kv_relay\\runs\\p0\\musique",
+  "report": false
+ },
+ "python": "3.11.16",
+ "torch": "2.5.1+cu121",
+ "transformers": "4.57.1",
+ "gpu": "NVIDIA GeForce GTX 1650",
+ "decoding": "greedy argmax",
+ "thinking": false,
+ "caps": {
+  "short": 64,
+  "long": 512
+ },
+ "model_commit": "1cfa9a7208912126459214e8b04321603b3df60c",
+ "sha256": {
+  "data/musique_n512.jsonl": "985bd6566fb7c16e3a8dda04a3ea63e8d6d0e77d8406742950e327baa517450a",
+  "p0_headroom.py": "3cb462d0540df2ef53e4971d0f94e10a1b6ebf5b31aa06222ee0fc3d2d4e9623",
+  "run_asym.py": "c4abcd9e7df10eb79962ab333c090e93aa9778cf1539bacfae6c44b4c78438ff",
+  "trace_pilot.py": "681d54f3d17b88da4d07d8abb9fe770b597f825b3b31237024b08cc27eb5ec54",
+  "P0_PREREG_VI.md": "bdac1def0af1571da17325d644fe9abff0cc4dc49109ebb8b3bd5441dc4f495b"
+ },
+ "items": [
+  {
+   "idx": 0,
+   "id": "musique-2hop__16844_20510"
+  },
+  {
+   "idx": 1,
+   "id": "musique-3hop1__198276_709625_84283"
+  },
+  {
+   "idx": 2,
+   "id": "musique-2hop__84847_21969"
+  },
+  {
+   "idx": 3,
+   "id": "musique-3hop1__145212_443779_52195"
+  },
+  {
+   "idx": 4,
+   "id": "musique-2hop__50087_807969"
+  },
+  {
+   "idx": 5,
+   "id": "musique-3hop1__33845_42197_18397"
+  },
+  {
+   "idx": 6,
+   "id": "musique-3hop1__831162_831637_91775"
+  },
+  {
+   "idx": 7,
+   "id": "musique-3hop1__68802_89752_75165"
+  },
+  {
+   "idx": 8,
+   "id": "musique-3hop1__152880_131926_13165"
+  },
+  {
+   "idx": 9,
+   "id": "musique-4hop2__71753_158985_70784_79935"
+  },
+  {
+   "idx": 10,
+   "id": "musique-3hop1__459153_544076_84283"
+  },
+  {
+   "idx": 11,
+   "id": "musique-2hop__363216_787353"
+  },
+  {
+   "idx": 12,
+   "id": "musique-2hop__215896_460425"
+  },
+  {
+   "idx": 13,
+   "id": "musique-2hop__249867_557232"
+  },
+  {
+   "idx": 14,
+   "id": "musique-2hop__528263_865831"
+  },
+  {
+   "idx": 15,
+   "id": "musique-2hop__861157_135481"
+  },
+  {
+   "idx": 16,
+   "id": "musique-4hop2__161602_426860_88460_126088"
+  },
+  {
+   "idx": 17,
+   "id": "musique-4hop3__373573_132409_146285_35031"
+  },
+  {
+   "idx": 18,
+   "id": "musique-3hop1__857_846_7890"
+  },
+  {
+   "idx": 19,
+   "id": "musique-4hop3__719125_132409_223216_35031"
+  },
+  {
+   "idx": 20,
+   "id": "musique-3hop2__72083_92991_76291"
+  },
+  {
+   "idx": 21,
+   "id": "musique-3hop1__847684_339990_54675"
+  },
+  {
+   "idx": 22,
+   "id": "musique-4hop1__813171_153080_159767_81096"
+  },
+  {
+   "idx": 23,
+   "id": "musique-2hop__147171_27537"
+  },
+  {
+   "idx": 24,
+   "id": "musique-4hop1__342858_131850_33952_34099"
+  },
+  {
+   "idx": 25,
+   "id": "musique-3hop1__106845_5188_86687"
+  },
+  {
+   "idx": 26,
+   "id": "musique-3hop1__673934_831637_91775"
+  },
+  {
+   "idx": 27,
+   "id": "musique-3hop1__102461_24918_24991"
+  },
+  {
+   "idx": 28,
+   "id": "musique-2hop__126306_396277"
+  },
+  {
+   "idx": 29,
+   "id": "musique-2hop__128420_375952"
+  },
+  {
+   "idx": 30,
+   "id": "musique-2hop__822965_165304"
+  },
+  {
+   "idx": 31,
+   "id": "musique-2hop__510860_22402"
+  },
+  {
+   "idx": 32,
+   "id": "musique-3hop2__565959_467331_162182"
+  },
+  {
+   "idx": 33,
+   "id": "musique-2hop__199513_13732"
+  },
+  {
+   "idx": 34,
+   "id": "musique-3hop1__103440_443779_52195"
+  },
+  {
+   "idx": 35,
+   "id": "musique-2hop__734582_71302"
+  },
+  {
+   "idx": 36,
+   "id": "musique-2hop__471509_136043"
+  },
+  {
+   "idx": 37,
+   "id": "musique-2hop__274110_413723"
+  },
+  {
+   "idx": 38,
+   "id": "musique-2hop__403580_37168"
+  },
+  {
+   "idx": 39,
+   "id": "musique-3hop1__617062_127905_80487"
+  },
+  {
+   "idx": 40,
+   "id": "musique-4hop1__777217_32392_823060_610794"
+  },
+  {
+   "idx": 41,
+   "id": "musique-3hop1__458916_665330_47686"
+  },
+  {
+   "idx": 42,
+   "id": "musique-3hop2__90098_156850_10557"
+  },
+  {
+   "idx": 43,
+   "id": "musique-3hop1__108062_720914_27537"
+  },
+  {
+   "idx": 44,
+   "id": "musique-3hop1__379315_160713_77246"
+  },
+  {
+   "idx": 45,
+   "id": "musique-3hop2__782397_223623_162182"
+  },
+  {
+   "idx": 46,
+   "id": "musique-3hop2__326964_464925_7713"
+  },
+  {
+   "idx": 47,
+   "id": "musique-4hop2__9988_729371_70784_61381"
+  },
+  {
+   "idx": 48,
+   "id": "musique-2hop__152700_141308"
+  },
+  {
+   "idx": 49,
+   "id": "musique-2hop__2299_1783"
+  }
+ ],
+ "templates": {
+  "receiver_doc": "Database:\n{db}\n\nQuestion: {q}\n\nReply with ONLY the final answer inside \\boxed{}: no explanation, no working. Always give your best answer.",
+  "receiver_msg": "Notes from the Reader agent:\n{message}\n\nQuestion: {q}\n\nReply with ONLY the final answer inside \\boxed{}: no explanation, no working. Always give your best answer.",
+  "receiver_none": "Question: {q}\n\nReply with ONLY the final answer inside \\boxed{}: no explanation, no working. Always give your best answer.",
+  "blind_short": "Database:\n{db}\n\nAnother agent will be asked a question about the database above. It will not see the database, and you do not know the question.\n\nWrite a message that gives this agent the facts it needs. The message must be understandable on its own: write complete sentences, use the full name of every person, place, organisation and work, and do not use pronouns. Use at most 40 words.",
+  "blind_long": "Database:\n{db}\n\nAnother agent will be asked a question about the database above. It will not see the database, and you do not know the question.\n\nWrite a message that gives this agent the facts it needs. The message must be understandable on its own: write complete sentences, use the full name of every person, place, organisation and work, and do not use pronouns. Keep as many facts as possible. Use at most 350 words.",
+  "aware_short": "Database:\n{db}\n\nAnother agent will answer the question below, but it will not see the database. Do not answer the question yourself.\n\nQuestion: {q}\n\nWrite a message that gives this agent the facts it needs. The message must be understandable on its own: write complete sentences, use the full name of every person, place, organisation and work, and do not use pronouns. Use at most 40 words.",
+  "aware_long": "Database:\n{db}\n\nAnother agent will answer the question below, but it will not see the database. Do not answer the question yourself.\n\nQuestion: {q}\n\nWrite a message that gives this agent the facts it needs. The message must be understandable on its own: write complete sentences, use the full name of every person, place, organisation and work, and do not use pronouns. Keep as many facts as possible. Use at most 350 words."
+ }
+}

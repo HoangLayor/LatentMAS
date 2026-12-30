@@ -1,0 +1,97 @@
+{
+ "dataset": "musique",
+ "n": 50,
+ "incomplete": [],
+ "gate_points": 10,
+ "gate_pass": [
+  "blind_short"
+ ],
+ "conditions": {
+  "none": {
+   "em": 0.0,
+   "correct": 0,
+   "f1": 5.061740558292282,
+   "gold_in_input": 0.0,
+   "receiver_hit_cap": 3
+  },
+  "doc": {
+   "em": 36.0,
+   "correct": 18,
+   "f1": 45.55734989648034,
+   "gold_in_input": 100.0,
+   "receiver_hit_cap": 1
+  },
+  "blind_short": {
+   "em": 14.000000000000002,
+   "correct": 7,
+   "f1": 20.29287868730275,
+   "gold_in_input": 24.0,
+   "receiver_hit_cap": 2,
+   "headroom": 22.0,
+   "ci95": [
+    6.0,
+    38.0
+   ],
+   "doc_only": 14,
+   "msg_only": 3,
+   "tokens_median": 64,
+   "tokens_mean": 59.1,
+   "tokens_max": 64,
+   "truncated": 35
+  },
+  "blind_long": {
+   "em": 30.0,
+   "correct": 15,
+   "f1": 38.9285403050109,
+   "gold_in_input": 72.0,
+   "receiver_hit_cap": 1,
+   "headroom": 6.0,
+   "ci95": [
+    -6.0,
+    18.0
+   ],
+   "doc_only": 7,
+   "msg_only": 4,
+   "tokens_median": 387,
+   "tokens_mean": 385.28,
+   "tokens_max": 497,
+   "truncated": 0
+  },
+  "aware_short": {
+   "em": 38.0,
+   "correct": 19,
+   "f1": 47.612531328320806,
+   "gold_in_input": 66.0,
+   "receiver_hit_cap": 0,
+   "headroom": -2.0,
+   "ci95": [
+    -14.0,
+    10.0
+   ],
+   "doc_only": 4,
+   "msg_only": 5,
+   "tokens_median": 36,
+   "tokens_mean": 37.26,
+   "tokens_max": 64,
+   "truncated": 1
+  },
+  "aware_long": {
+   "em": 34.0,
+   "correct": 17,
+   "f1": 46.058608058608066,
+   "gold_in_input": 78.0,
+   "receiver_hit_cap": 1,
+   "headroom": 2.0,
+   "ci95": [
+    -12.0,
+    16.0
+   ],
+   "doc_only": 6,
+   "msg_only": 5,
+   "tokens_median": 295,
+   "tokens_mean": 290.66,
+   "tokens_max": 512,
+   "truncated": 1
+  }
+ }
+}

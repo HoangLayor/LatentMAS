@@ -1,0 +1,243 @@
+{
+ "started": "2026-12-29T13:54:49",
+ "dataset": "hotpot",
+ "args": {
+  "model": "Qwen/Qwen3-4B",
+  "quant": "4bit",
+  "start": null,
+  "datasets": "hotpot,musique",
+  "n": 50,
+  "ans_max": 64,
+  "out": "d:\\Projects\\a2i2\\LatentMAS\\kv_relay\\runs\\p0\\hotpot",
+  "report": false
+ },
+ "python": "3.11.16",
+ "torch": "2.5.1+cu121",
+ "transformers": "4.57.1",
+ "gpu": "NVIDIA GeForce GTX 1650",
+ "decoding": "greedy argmax",
+ "thinking": false,
+ "caps": {
+  "short": 64,
+  "long": 512
+ },
+ "model_commit": "1cfa9a7208912126459214e8b04321603b3df60c",
+ "sha256": {
+  "data/hotpot_n512.jsonl": "afa6e1ec92f84e2d6a31ccc21b72ea8790c78f30e8e945c95fab1eb7abf1c102",
+  "p0_headroom.py": "3cb462d0540df2ef53e4971d0f94e10a1b6ebf5b31aa06222ee0fc3d2d4e9623",
+  "run_asym.py": "c4abcd9e7df10eb79962ab333c090e93aa9778cf1539bacfae6c44b4c78438ff",
+  "trace_pilot.py": "681d54f3d17b88da4d07d8abb9fe770b597f825b3b31237024b08cc27eb5ec54",
+  "P0_PREREG_VI.md": "bdac1def0af1571da17325d644fe9abff0cc4dc49109ebb8b3bd5441dc4f495b"
+ },
+ "items": [
+  {
+   "idx": 331,
+   "id": "hotpot-5a732aa055429901807daf9f"
+  },
+  {
+   "idx": 332,
+   "id": "hotpot-5a834cea5542990548d0b1c6"
+  },
+  {
+   "idx": 333,
+   "id": "hotpot-5a80b4d1554299260e20a134"
+  },
+  {
+   "idx": 334,
+   "id": "hotpot-5a8b63fa55429950cd6afcd7"
+  },
+  {
+   "idx": 335,
+   "id": "hotpot-5ae707a25542991bbc9761a7"
+  },
+  {
+   "idx": 336,
+   "id": "hotpot-5a7b01645542992d025e6734"
+  },
+  {
+   "idx": 337,
+   "id": "hotpot-5ae00de055429906c02daab5"
+  },
+  {
+   "idx": 338,
+   "id": "hotpot-5ae7ef625542994a481bbe40"
+  },
+  {
+   "idx": 339,
+   "id": "hotpot-5a75f32055429976ec32bcb7"
+  },
+  {
+   "idx": 340,
+   "id": "hotpot-5a8a19c45542992e4fca8501"
+  },
+  {
+   "idx": 341,
+   "id": "hotpot-5add39c45542995b365faac5"
+  },
+  {
+   "idx": 342,
+   "id": "hotpot-5ab3244c554299233954ff29"
+  },
+  {
+   "idx": 343,
+   "id": "hotpot-5a8b84905542997f31a41d5d"
+  },
+  {
+   "idx": 344,
+   "id": "hotpot-5a7f0be055429930675135fe"
+  },
+  {
+   "idx": 345,
+   "id": "hotpot-5a7750a155429966f1a36cef"
+  },
+  {
+   "idx": 346,
+   "id": "hotpot-5ae5e8c85542996de7b71a69"
+  },
+  {
+   "idx": 347,
+   "id": "hotpot-5ac55ba05542993e66e8233d"
+  },
+  {
+   "idx": 348,
+   "id": "hotpot-5ae56a0d5542990ba0bbb29c"
+  },
+  {
+   "idx": 349,
+   "id": "hotpot-5a8db916554299441c6ba057"
+  },
+  {
+   "idx": 350,
+   "id": "hotpot-5ac3090d5542990b17b154fc"
+  },
+  {
+   "idx": 351,
+   "id": "hotpot-5ab520645542991779162d85"
+  },
+  {
+   "idx": 352,
+   "id": "hotpot-5a8ce9ed554299585d9e3764"
+  },
+  {
+   "idx": 353,
+   "id": "hotpot-5ae0504055429942ec259c6a"
+  },
+  {
+   "idx": 354,
+   "id": "hotpot-5a7afdc85542992d025e672e"
+  },
+  {
+   "idx": 355,
+   "id": "hotpot-5abd0b9a5542996e802b46b7"
+  },
+  {
+   "idx": 356,
+   "id": "hotpot-5ac2dc4b55429921a00ab083"
+  },
+  {
+   "idx": 357,
+   "id": "hotpot-5a8408a9554299123d8c21d3"
+  },
+  {
+   "idx": 358,
+   "id": "hotpot-5a7774e155429967ab10518d"
+  },
+  {
+   "idx": 359,
+   "id": "hotpot-5a7d2b535542995f4f402224"
+  },
+  {
+   "idx": 360,
+   "id": "hotpot-5a7481d755429974ef308c12"
+  },
+  {
+   "idx": 361,
+   "id": "hotpot-5a81a63c5542990a1d231e45"
+  },
+  {
+   "idx": 362,
+   "id": "hotpot-5ab7b3cc55429928e1fe3893"
+  },
+  {
+   "idx": 363,
+   "id": "hotpot-5a8da70a5542994ba4e3dcea"
+  },
+  {
+   "idx": 364,
+   "id": "hotpot-5ae1436e55429901ffe4ae31"
+  },
+  {
+   "idx": 365,
+   "id": "hotpot-5a8eabf755429917b4a5bdaa"
+  },
+  {
+   "idx": 366,
+   "id": "hotpot-5ade3b925542992fa25da70a"
+  },
+  {
+   "idx": 367,
+   "id": "hotpot-5a77a65b5542992a6e59df57"
+  },
+  {
+   "idx": 368,
+   "id": "hotpot-5a8d8e4f5542994ba4e3dca7"
+  },
+  {
+   "idx": 369,
+   "id": "hotpot-5adbfc945542996e68525296"
+  },
+  {
+   "idx": 370,
+   "id": "hotpot-5ab938db5542996be2020454"
+  },
+  {
+   "idx": 371,
+   "id": "hotpot-5ae3fd195542995dadf2428d"
+  },
+  {
+   "idx": 372,
+   "id": "hotpot-5add114a5542994734353826"
+  },
+  {
+   "idx": 373,
+   "id": "hotpot-5addd5965542997dc7907047"
+  },
+  {
+   "idx": 374,
+   "id": "hotpot-5ae3fd595542995dadf24292"
+  },
+  {
+   "idx": 375,
+   "id": "hotpot-5abc7bf5554299114383a129"
+  },
+  {
+   "idx": 376,
+   "id": "hotpot-5a8a32d65542992d82986ef4"
+  },
+  {
+   "idx": 377,
+   "id": "hotpot-5ab2979c554299449642c919"
+  },
+  {
+   "idx": 378,
+   "id": "hotpot-5a75e33855429976ec32bc74"
+  },
+  {
+   "idx": 379,
+   "id": "hotpot-5a7efd2f5542994959419a9c"
+  },
+  {
+   "idx": 380,
+   "id": "hotpot-5ab506a05542990594ba9cd6"
+  }
+ ],
+ "templates": {
+  "receiver_doc": "Database:\n{db}\n\nQuestion: {q}\n\nReply with ONLY the final answer inside \\boxed{}: no explanation, no working. Always give your best answer.",
+  "receiver_msg": "Notes from the Reader agent:\n{message}\n\nQuestion: {q}\n\nReply with ONLY the final answer inside \\boxed{}: no explanation, no working. Always give your best answer.",
+  "receiver_none": "Question: {q}\n\nReply with ONLY the final answer inside \\boxed{}: no explanation, no working. Always give your best answer.",
+  "blind_short": "Database:\n{db}\n\nAnother agent will be asked a question about the database above. It will not see the database, and you do not know the question.\n\nWrite a message that gives this agent the facts it needs. The message must be understandable on its own: write complete sentences, use the full name of every person, place, organisation and work, and do not use pronouns. Use at most 40 words.",
+  "blind_long": "Database:\n{db}\n\nAnother agent will be asked a question about the database above. It will not see the database, and you do not know the question.\n\nWrite a message that gives this agent the facts it needs. The message must be understandable on its own: write complete sentences, use the full name of every person, place, organisation and work, and do not use pronouns. Keep as many facts as possible. Use at most 350 words.",
+  "aware_short": "Database:\n{db}\n\nAnother agent will answer the question below, but it will not see the database. Do not answer the question yourself.\n\nQuestion: {q}\n\nWrite a message that gives this agent the facts it needs. The message must be understandable on its own: write complete sentences, use the full name of every person, place, organisation and work, and do not use pronouns. Use at most 40 words.",
+  "aware_long": "Database:\n{db}\n\nAnother agent will answer the question below, but it will not see the database. Do not answer the question yourself.\n\nQuestion: {q}\n\nWrite a message that gives this agent the facts it needs. The message must be understandable on its own: write complete sentences, use the full name of every person, place, organisation and work, and do not use pronouns. Keep as many facts as possible. Use at most 350 words."
+ }
+}
