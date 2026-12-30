@@ -1,0 +1,20 @@
+{
+ "started": "2026-12-30T16:14:15",
+ "args": {
+  "part": "e0",
+  "model": "4b",
+  "n": null
+ },
+ "already_done": 0,
+ "pid": 12452,
+ "torch": "2.5.1+cu121",
+ "attention": "sdpa",
+ "gpu": "NVIDIA GeForce GTX 1650, 610.62",
+ "sha256": {
+  "COST_PREREG_VI.md": "fdf338716c5b9e03b39803221f700c8a1a43f535eb73d57dc5b467c8f6732bcd",
+  "cost_run.py": "ff40732c8c8b00ce77df97ae51986fdd51d56892420da105a80c2425e4914572",
+  "loc_run.py": "dad069cf664dc43460bbf8a2eca4e9541cf6bc7ba3209b9ec686a33f8f314ae6",
+  "data/wide_test.jsonl": "12e7ec9252229b562988c4f1dfaaee709c9998c7c5dc3b6fc6454223bd5d8042",
+  "runs/wide/test/records.jsonl": "b8e51b8eaf4719e7cef72ab3bbb27aa0eebb910b75ef0ce8b8c26c31fb281e3c"
+ }
+}
