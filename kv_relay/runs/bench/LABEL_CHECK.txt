@@ -1,0 +1,21 @@
+Hot shares with B: 16 of 20 heads
+
+budget 10%  HotpotQA supporting sentences kept: E1 58.4
+  A    63.8  minus E1 +5.4 [+1.1, +9.8]  19:7  p=0.0190
+  B    65.0  minus E1 +6.6 [+2.8, +10.4]  20:4  p=0.0011
+  Hot  63.9  minus E1 +5.5 [+1.2, +9.9]  20:7  p=0.0155
+
+budget 10%  MuSiQue supporting paragraphs reached: E1 61.5
+  A    56.2  minus E1 -5.3 [-9.3, -1.3]  9:21  p=0.0116
+  B    59.2  minus E1 -2.3 [-5.9, +1.2]  10:14  p=0.2214
+  Hot  58.6  minus E1 -2.9 [-6.7, +0.9]  11:16  p=0.1442
+
+budget 25%  HotpotQA supporting sentences kept: E1 85.2
+  A    88.6  minus E1 +3.3 [-0.3, +7.2]  13:5  p=0.0905
+  B    89.9  minus E1 +4.7 [+1.2, +8.2]  14:3  p=0.0112
+  Hot  87.8  minus E1 +2.5 [-1.3, +6.3]  12:6  p=0.2269
+
+budget 25%  MuSiQue supporting paragraphs reached: E1 80.6
+  A    81.7  minus E1 +1.1 [-2.2, +4.4]  13:12  p=0.5712
+  B    83.3  minus E1 +2.8 [-0.3, +5.9]  14:7  p=0.1045
+  Hot  83.0  minus E1 +2.4 [-0.9, +5.9]  14:8  p=0.1939

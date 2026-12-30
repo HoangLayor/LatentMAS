@@ -1,0 +1,5 @@
+[03:19:57] model ready, reserved 3.50 -> 2.69 GiB
+[03:20:09] 1/4 12.1s peak=3.37GiB left=1min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[03:20:22] 2/4 13.0s peak=3.38GiB left=0min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[03:20:39] 3/4 16.8s peak=3.38GiB left=0min none=0 full=1 E1@10=1 E1@25=1 A@10=1 A@25=1 B@10=0 B@25=1 C@10=1 C@25=1 ALL@10=1 ALL@25=1 gold=1
+[03:20:53] DONE

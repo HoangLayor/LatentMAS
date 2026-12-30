@@ -1,0 +1,35 @@
+[03:22:34] model ready, reserved 3.50 -> 2.69 GiB
+[03:22:39] 1/300 4.7s peak=3.37GiB left=24min 
+[03:22:44] 2/300 5.5s peak=3.37GiB left=26min 
+[03:22:49] 3/300 4.5s peak=3.37GiB left=25min 
+[03:23:20] 10/300 6.3s peak=3.37GiB left=22min 
+[03:24:01] 20/300 2.9s peak=3.37GiB left=20min 
+[03:24:41] 30/300 4.5s peak=3.41GiB left=19min 
+[03:25:22] 40/300 4.5s peak=3.41GiB left=18min 
+[03:26:00] 50/300 3.1s peak=3.41GiB left=17min 
+[03:26:51] 60/300 5.9s peak=3.41GiB left=17min 
+[03:27:30] 70/300 3.8s peak=3.41GiB left=16min 
+[03:28:10] 80/300 3.8s peak=3.41GiB left=15min 
+[03:28:55] 90/300 3.5s peak=3.50GiB left=15min 
+[03:29:37] 100/300 4.5s peak=3.50GiB left=14min 
+[03:30:17] 110/300 4.5s peak=3.50GiB left=13min 
+[03:31:03] 120/300 5.6s peak=3.50GiB left=13min 
+[03:31:41] 130/300 3.1s peak=3.50GiB left=12min 
+[03:32:26] 140/300 4.9s peak=3.50GiB left=11min 
+[03:33:16] 150/300 8.6s peak=3.67GiB left=11min 
+[03:33:59] 160/300 6.3s peak=3.67GiB left=10min 
+[03:34:43] 170/300 4.5s peak=3.67GiB left=9min 
+[03:35:22] 180/300 2.9s peak=3.67GiB left=9min 
+[03:36:10] 190/300 5.2s peak=3.67GiB left=8min 
+[03:36:56] 200/300 3.8s peak=3.67GiB left=7min 
+[03:37:38] 210/300 5.2s peak=3.67GiB left=6min 
+[03:38:18] 220/300 4.9s peak=3.67GiB left=6min 
+[03:38:58] 230/300 4.5s peak=3.67GiB left=5min 
+[03:39:42] 240/300 4.9s peak=3.67GiB left=4min 
+[03:40:29] 250/300 3.2s peak=3.67GiB left=4min 
+[03:41:13] 260/300 3.5s peak=3.67GiB left=3min 
+[03:42:02] 270/300 4.8s peak=3.67GiB left=2min 
+[03:42:44] 280/300 4.5s peak=3.67GiB left=1min 
+[03:43:28] 290/300 4.5s peak=3.67GiB left=1min 
+[03:44:09] 300/300 4.9s peak=3.67GiB left=0min 
+[03:44:09] DONE

@@ -1,0 +1,22 @@
+{
+ "started": "2026-12-30T03:22:34",
+ "args": {
+  "split": "find",
+  "heads": "D:\\Projects\\a2i2\\LatentMAS\\kv_relay\\runs\\bench\\heads.json",
+  "n": null,
+  "model": "Qwen/Qwen3-4B",
+  "quant": "4bit"
+ },
+ "torch": "2.5.1+cu121",
+ "already_done": 0,
+ "heads": null,
+ "sha256": {
+  "BENCH_PREREG_VI.md": "a281357000458e5f8a4367024dee4d9a0cee47a4ae104eec85279925bdd3a84b",
+  "bench_run.py": "2c4f929ea7dfbe895ae115146fd352b95d1b8d7250ecf40d542d6c5d9e7062a1",
+  "bench_stats.py": "b5425ec68dd9578aaacda2b77d4906a6edb96092ddac4a8d83e19343edeb978b",
+  "bench_labels.py": "7ac694083404c6fb7ea2c704619b917dda4ee893fdcb0c65704d9b7d03a7e923",
+  "loc_run.py": "dad069cf664dc43460bbf8a2eca4e9541cf6bc7ba3209b9ec686a33f8f314ae6",
+  "loc_stats.py": "93f410784ae5fef26810c9666295e0cb7c04545dc646cf4dd40aec7b76000245",
+  "data/bench_find.jsonl": "d2548ca5dced2e17c42238c0554452030f6ec3a836dbdcfaf7f30f148ceb99a9"
+ }
+}

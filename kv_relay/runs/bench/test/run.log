@@ -1,0 +1,25 @@
+[03:45:37] model ready, reserved 3.50 -> 2.69 GiB
+[03:45:54] 1/200 16.8s peak=3.37GiB left=56min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[03:46:09] 2/200 14.9s peak=3.37GiB left=52min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[03:46:24] 3/200 15.6s peak=3.37GiB left=52min none=0 full=1 E1@10=1 E1@25=1 A@10=1 A@25=1 B@10=1 B@25=1 C@10=1 C@25=1 ALL@10=1 ALL@25=1 gold=1
+[03:48:30] 10/200 8.9s peak=3.69GiB left=55min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[03:50:46] 20/200 34.9s peak=3.69GiB left=46min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[03:53:07] 30/200 19.1s peak=3.69GiB left=43min none=0 full=0 E1@10=1 E1@25=1 A@10=0 A@25=1 B@10=1 B@25=1 C@10=0 C@25=1 ALL@10=1 ALL@25=1 gold=1
+[03:55:06] 40/200 11.2s peak=3.69GiB left=38min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[03:57:20] 50/200 16.9s peak=3.69GiB left=35min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[04:00:03] 60/200 17.0s peak=3.69GiB left=34min none=0 full=1 E1@10=0 E1@25=1 A@10=0 A@25=1 B@10=0 B@25=1 C@10=1 C@25=1 ALL@10=0 ALL@25=1 gold=1
+[04:02:06] 70/200 11.6s peak=3.69GiB left=31min none=0 full=1 E1@10=1 E1@25=1 A@10=1 A@25=1 B@10=1 B@25=1 C@10=1 C@25=1 ALL@10=1 ALL@25=1 gold=1
+[04:04:22] 80/200 19.2s peak=3.69GiB left=28min none=0 full=1 E1@10=1 E1@25=1 A@10=1 A@25=1 B@10=1 B@25=1 C@10=1 C@25=1 ALL@10=0 ALL@25=1 gold=1
+[04:06:42] 90/200 13.2s peak=3.69GiB left=26min none=0 full=0 E1@10=0 E1@25=1 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[04:09:05] 100/200 18.8s peak=3.69GiB left=23min none=0 full=1 E1@10=1 E1@25=1 A@10=1 A@25=1 B@10=1 B@25=1 C@10=1 C@25=1 ALL@10=1 ALL@25=1 gold=1
+[04:10:54] 110/200 13.5s peak=3.69GiB left=21min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=1
+[04:13:24] 120/200 15.0s peak=3.69GiB left=19min none=0 full=1 E1@10=1 E1@25=1 A@10=1 A@25=1 B@10=1 B@25=1 C@10=1 C@25=1 ALL@10=1 ALL@25=1 gold=1
+[04:16:10] 130/200 9.8s peak=3.69GiB left=16min none=0 full=1 E1@10=0 E1@25=0 A@10=0 A@25=1 B@10=0 B@25=1 C@10=0 C@25=1 ALL@10=0 ALL@25=1 gold=1
+[04:18:04] 140/200 10.0s peak=3.69GiB left=14min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=1
+[04:20:03] 150/200 9.6s peak=3.69GiB left=11min none=0 full=1 E1@10=0 E1@25=0 A@10=1 A@25=1 B@10=1 B@25=1 C@10=1 C@25=1 ALL@10=0 ALL@25=0 gold=1
+[04:22:17] 160/200 12.9s peak=3.69GiB left=9min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=1
+[04:24:37] 170/200 16.6s peak=3.69GiB left=7min none=0 full=1 E1@10=0 E1@25=0 A@10=0 A@25=1 B@10=1 B@25=1 C@10=1 C@25=1 ALL@10=0 ALL@25=0 gold=1
+[04:26:27] 180/200 12.5s peak=3.69GiB left=5min none=0 full=0 E1@10=0 E1@25=0 A@10=0 A@25=0 B@10=0 B@25=0 C@10=0 C@25=0 ALL@10=0 ALL@25=0 gold=0
+[04:28:23] 190/200 12.9s peak=3.69GiB left=2min none=0 full=1 E1@10=1 E1@25=1 A@10=1 A@25=1 B@10=1 B@25=1 C@10=1 C@25=1 ALL@10=1 ALL@25=0 gold=1
+[04:31:37] 200/200 10.8s peak=3.69GiB left=0min none=0 full=1 E1@10=0 E1@25=1 A@10=1 A@25=1 B@10=1 B@25=1 C@10=0 C@25=1 ALL@10=0 ALL@25=0 gold=1
+[04:31:37] DONE
