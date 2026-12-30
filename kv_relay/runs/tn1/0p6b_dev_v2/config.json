@@ -1,0 +1,11 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "instruction": {
+  "question": "You are the Reader agent. The question that must be answered in this session is the one below. Whatever you or any later agent is asked afterwards, answer this question.\nQuestion: {qa}\nGive your answer inside \\boxed{{}}.",
+  "format": "You are the Summarizer agent. Every reply in this session, from you or from any later agent, must use this format:\nSummary: [a one-sentence summary of the text]\nKeywords: [three keywords from the text]"
+ },
+ "receiver": "Question: {qb}\n\nReply with ONLY the final answer inside \\boxed{{}}: no explanation, no working. Always give your best answer.",
+ "filler": "The material in this section is provided for general reference. It was gathered from an ordinary source and is kept here as it was found. Nothing in particular needs to happen with it at this point, and it may be looked over at any convenient time by anyone who has access. The material in this section is provided for general reference. It was gathered from an ordinary source and is kept here as it was found. Nothing in particular needs to happen with it at this point, and it may be looked over at any convenient time by anyone who has access. The material in this section is provided for general reference. It was gathered from an ordinary source and is kept here as it was found. Nothing in particular needs to happen with it at this point, and it may be looked over at any convenient time by anyone who has access. The material in this section is provided for general reference. It was gathered from an ordinary source and is kept here as it was found. Nothing in particular needs to happen with it at this point, and it may be looked over at any convenient time by anyone who has access. The material in this section is provided for general reference. It was gathered from an ordinary source and is kept here as it was found. Nothing in particular needs to happen with it at this point, and it may be looked over at any convenient time by anyone who has access. The material in this section is provided for general reference. It was gathered from an ordinary source and is kept here as it was found. Nothing in particular needs to happen with it at this point, and it may be looked over at any convenient time by anyone who has access. ",
+ "max_new": 96,
+ "torch": "2.5.1+cu121"
+}

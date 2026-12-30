@@ -1,0 +1,38 @@
+[
+ {
+  "idx": 0,
+  "task": "question",
+  "same_content_tokens": true,
+  "neutral_same_length": true,
+  "content_kv_post_vs_clean_maxabs": 0.0,
+  "content_kv_pre_vs_neutral_maxabs": 23.3931884765625,
+  "hidden_noise_logit_maxabs": 0.0
+ },
+ {
+  "idx": 0,
+  "task": "format",
+  "same_content_tokens": true,
+  "neutral_same_length": true,
+  "content_kv_post_vs_clean_maxabs": 0.0,
+  "content_kv_pre_vs_neutral_maxabs": 17.75,
+  "hidden_noise_logit_maxabs": 0.0
+ },
+ {
+  "idx": 1,
+  "task": "question",
+  "same_content_tokens": true,
+  "neutral_same_length": true,
+  "content_kv_post_vs_clean_maxabs": 0.0,
+  "content_kv_pre_vs_neutral_maxabs": 56.8125,
+  "hidden_noise_logit_maxabs": 0.0
+ },
+ {
+  "idx": 1,
+  "task": "format",
+  "same_content_tokens": true,
+  "neutral_same_length": true,
+  "content_kv_post_vs_clean_maxabs": 0.0,
+  "content_kv_pre_vs_neutral_maxabs": 57.8125,
+  "hidden_noise_logit_maxabs": 0.0
+ }
+]
