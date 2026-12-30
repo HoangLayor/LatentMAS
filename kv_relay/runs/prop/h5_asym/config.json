@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "quant": "4bit",
+  "datasets": "squad_n512,hotpot_n512",
+  "max_new": 160,
+  "seed": 0
+}

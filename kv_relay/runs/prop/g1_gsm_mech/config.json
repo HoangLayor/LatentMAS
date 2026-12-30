@@ -1,0 +1,7 @@
+{
+  "model": "Qwen/Qwen3-4B",
+  "quant": "nf4",
+  "m": 40,
+  "resp_len": 40,
+  "seed": 0
+}

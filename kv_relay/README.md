@@ -30,6 +30,19 @@ python followup_analysis.py nhan out.md runs/mine/records.jsonl --group-by all -
 ```
 Các file `*.sh` và `*.ps1` là script đã dùng trên máy tác giả (GTX 1650 4 GB) và chứa đường dẫn cục bộ; chỉ để tham khảo.
 
+
+## Kiểm chứng proposed method (prune latent KV theo role/câu hỏi)
+Tiền đăng ký (giả thuyết, ngưỡng, quy tắc quyết định): `PROPOSAL_PREREG_VI.md`. Hàng đợi chạy local (Qwen3-4B nf4, GTX 1650): `bash run_proposal.sh [G1_N G2_N G3_N E5_N H5_N]`, resume được; thống kê và kết luận: `python prop_stats.py` -> `runs/prop/PROPOSAL_RESULTS_VI.md`.
+
+| Script | Trả lời |
+|---|---|
+| `prop_gsm_mech.py` (G1) | H0 (cắt Z_S, P_S, cả hai, ngẫu nhiên theo từng cạnh), H1 (Δ_j leave-one-out, đường cong giữ top-k), attention, swap V, độ giống K/V |
+| `prop_gsm_h2.py` (G2) | H2 (cùng cache, năm prompt receiver), H3 (R² của prior, chuyển mask giữa role/câu) |
+| `prop_gsm_e2e.py` (G3) | M: accuracy Judger khi giữ 25% latent theo từng luật, so với full / m0 / solo |
+| `prop_e5_probe.py` | H4: probe ridge đọc a, b, x, tên hàm, đáp án từ K/V theo bước latent |
+| `prop_h5_asym.py` | H5a (giữ top-p% token database), H5c (hoán database) trên SQuAD, HotpotQA |
+| `prop_common.py`, `prop_stats.py` | Công cụ thống kê chỉ dùng numpy (bootstrap, McNemar, hoán vị, Holm, ridge CV) và báo cáo |
+
 ## Lưu ý
 Mọi số liệu để quan sát log: n=30 đến 100, một seed, Qwen3-0.6B bf16 và Qwen3-4B nf4, khớp mềm chưa phải giám khảo LLM.
 
