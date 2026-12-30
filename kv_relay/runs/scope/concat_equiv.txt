@@ -1,0 +1,2 @@
+2026-12-27, Qwen3-0.6B bf16, GSM8K test idx 1000-1004, latent_steps=0:
+chained KV relay vs one forward over the concatenated prompts -> max |dK| 0.000, KL 0.0e+00, same argmax (5/5).

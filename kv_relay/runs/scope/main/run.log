@@ -1,0 +1,111 @@
+Using the latest cached version of the dataset since gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at D:\Projects\a2i2\.latentmas_test\hf\datasets\gsm8k\main\0.0.0\740312add88f781978c0658806c59bc2815b9866 (last modified on Sun Dec 13 13:13:30 2026).
+`torch_dtype` is deprecated! Use `dtype` instead!
+idx 0 done in 122.6s | new tokens [937, 423, 616, 460, 586, 362, 284, 352]
+idx 1 done in 45.7s | new tokens [252, 252, 205, 205, 241, 308, 233, 234]
+idx 2 done in 1652.9s | new tokens [527, 623, 2048, 2048, 1224, 2048, 1600, 732]
+idx 3 done in 51.4s | new tokens [274, 297, 257, 187, 279, 241, 318, 277]
+idx 4 done in 1197.3s | new tokens [2048, 1842, 2048, 446, 1023, 445, 907, 402]
+idx 5 done in 5283.2s | new tokens [2048, 2048, 2048, 2048, 1674, 1883, 2040, 508]
+idx 6 done in 129.3s | new tokens [522, 498, 493, 434, 505, 417, 420, 360]
+idx 7 done in 2401.9s | new tokens [1615, 1756, 1467, 879, 1170, 727, 1956, 1058]
+idx 8 done in 6412.8s | new tokens [2048, 1792, 2048, 1645, 2048, 2048, 2048, 1525]
+idx 9 done in 99.0s | new tokens [477, 406, 369, 674, 434, 363, 470, 367]
+idx 10 done in 85.1s | new tokens [448, 337, 434, 429, 419, 399, 437, 414]
+idx 11 done in 127.2s | new tokens [781, 521, 408, 551, 511, 579, 594, 580]
+idx 12 done in 452.7s | new tokens [899, 445, 1045, 2048, 1404, 1037, 649, 2048]
+idx 13 done in 1104.5s | new tokens [776, 1000, 1230, 1295, 849, 895, 960, 612]
+idx 14 done in 133.7s | new tokens [611, 574, 508, 619, 649, 506, 365, 477]
+idx 15 done in 386.7s | new tokens [2048, 1013, 683, 481, 492, 360, 2048, 794]
+idx 16 done in 402.1s | new tokens [552, 714, 863, 574, 535, 532, 737, 507]
+idx 17 done in 140.3s | new tokens [746, 570, 485, 792, 888, 338, 356, 497]
+idx 18 done in 126.8s | new tokens [399, 334, 370, 485, 361, 470, 347, 402]
+idx 19 done in 258.3s | new tokens [2048, 518, 657, 857, 511, 461, 499, 764]
+idx 20 done in 6909.8s | new tokens [1493, 2048, 2048, 1545, 1186, 1009, 1727, 999]
+idx 21 done in 609.2s | new tokens [983, 734, 2048, 683, 672, 488, 398, 427]
+idx 22 done in 70.4s | new tokens [322, 379, 184, 188, 344, 237, 321, 299]
+idx 23 done in 61.2s | new tokens [295, 275, 303, 294, 366, 248, 318, 353]
+idx 24 done in 158.0s | new tokens [956, 473, 450, 349, 478, 528, 369, 430]
+idx 25 done in 153.2s | new tokens [623, 402, 385, 1067, 482, 731, 626, 466]
+idx 26 done in 120.6s | new tokens [611, 495, 438, 468, 594, 524, 624, 531]
+idx 27 done in 78.8s | new tokens [423, 384, 318, 269, 417, 363, 421, 363]
+--- 2026-12-26 10:29:35 resumed at idx 28: PreallocLayer, groups of 4 (CHANGES.md)
+Using the latest cached version of the dataset since gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at D:\Projects\a2i2\.latentmas_test\hf\datasets\gsm8k\main\0.0.0\740312add88f781978c0658806c59bc2815b9866 (last modified on Sun Dec 13 13:13:30 2026).
+`torch_dtype` is deprecated! Use `dtype` instead!
+idx 28 done in 307.5s | new tokens [965, 675, 356, 343, 494, 839, 2048, 1124] | peak reserved 3.30 GiB
+idx 29 done in 321.4s | new tokens [322, 1726, 807, 503, 2048, 470, 265, 311] | peak reserved 2.86 GiB
+idx 30 done in 139.5s | new tokens [413, 515, 433, 660, 556, 439, 461, 546] | peak reserved 3.18 GiB
+idx 31 done in 163.3s | new tokens [551, 466, 570, 485, 743, 410, 472, 639] | peak reserved 3.09 GiB
+idx 32 done in 84.1s | new tokens [343, 305, 303, 333, 299, 341, 350, 289] | peak reserved 2.93 GiB
+idx 33 done in 102.2s | new tokens [437, 381, 386, 348, 428, 423, 351, 406] | peak reserved 3.04 GiB
+idx 34 done in 108.7s | new tokens [430, 364, 456, 462, 380, 338, 286, 473] | peak reserved 3.02 GiB
+idx 35 done in 134.7s | new tokens [361, 345, 300, 782, 353, 337, 254, 348] | peak reserved 2.90 GiB
+idx 36 done in 153.8s | new tokens [425, 419, 398, 430, 408, 423, 381, 1094] | peak reserved 3.13 GiB
+=== resume 2026-12-28 00:25, idx 37-99 ===
+Using the latest cached version of the dataset since gsm8k couldn't be found on the Hugging Face Hub (offline mode is enabled).
+Found the latest cached dataset configuration 'main' at D:\Projects\a2i2\.latentmas_test\hf\datasets\gsm8k\main\0.0.0\740312add88f781978c0658806c59bc2815b9866 (last modified on Sun Dec 13 13:13:30 2026).
+`torch_dtype` is deprecated! Use `dtype` instead!
+idx 37 done in 4006.2s | new tokens [2048, 2048, 2048, 2048, 2048, 1694, 1934, 2048] | peak reserved 7.78 GiB
+idx 38 done in 234.3s | new tokens [435, 1417, 464, 357, 385, 1895, 376, 503] | peak reserved 3.13 GiB
+idx 39 done in 173.8s | new tokens [529, 667, 652, 475, 604, 645, 482, 779] | peak reserved 3.11 GiB
+idx 40 done in 96.4s | new tokens [375, 285, 394, 495, 384, 303, 280, 362] | peak reserved 2.94 GiB
+idx 41 done in 244.8s | new tokens [713, 739, 913, 1176, 656, 750, 524, 519] | peak reserved 3.17 GiB
+idx 42 done in 67.9s | new tokens [268, 279, 155, 256, 210, 279, 247, 194] | peak reserved 3.01 GiB
+idx 43 done in 282.4s | new tokens [1917, 527, 1115, 399, 735, 417, 773, 935] | peak reserved 3.04 GiB
+idx 44 done in 200.9s | new tokens [608, 748, 352, 387, 483, 949, 563, 968] | peak reserved 3.10 GiB
+idx 45 done in 191.9s | new tokens [706, 509, 815, 651, 525, 526, 410, 929] | peak reserved 3.05 GiB
+idx 46 done in 240.1s | new tokens [674, 433, 530, 830, 602, 481, 1720, 622] | peak reserved 3.05 GiB
+idx 47 done in 184.0s | new tokens [604, 546, 813, 999, 532, 495, 611, 579] | peak reserved 3.30 GiB
+idx 48 done in 75.7s | new tokens [299, 321, 311, 319, 279, 302, 291, 329] | peak reserved 2.98 GiB
+idx 49 done in 98.8s | new tokens [422, 357, 355, 366, 319, 417, 397, 434] | peak reserved 3.04 GiB
+idx 50 done in 190.6s | new tokens [877, 352, 323, 1347, 632, 464, 526, 408] | peak reserved 3.18 GiB
+idx 51 done in 1393.9s | new tokens [609, 1005, 748, 2048, 1909, 999, 1632, 1698] | peak reserved 4.55 GiB
+idx 52 done in 127.1s | new tokens [533, 473, 517, 399, 483, 471, 439, 478] | peak reserved 3.15 GiB
+idx 53 done in 128.6s | new tokens [413, 719, 328, 426, 382, 394, 409, 429] | peak reserved 3.06 GiB
+idx 54 done in 458.7s | new tokens [2048, 1248, 1148, 393, 1127, 1569, 704, 2048] | peak reserved 3.54 GiB
+idx 55 done in 58.6s | new tokens [271, 216, 155, 180, 212, 221, 252, 235] | peak reserved 2.80 GiB
+idx 56 done in 76.9s | new tokens [296, 321, 276, 251, 334, 302, 331, 280] | peak reserved 2.95 GiB
+idx 57 done in 222.8s | new tokens [1266, 563, 599, 613, 557, 424, 1063, 624] | peak reserved 3.16 GiB
+idx 58 done in 321.3s | new tokens [970, 757, 497, 283, 286, 2048, 1377, 855] | peak reserved 3.01 GiB
+idx 59 done in 87.6s | new tokens [319, 347, 303, 357, 315, 439, 345, 339] | peak reserved 3.05 GiB
+idx 60 done in 119.2s | new tokens [400, 453, 460, 263, 358, 664, 402, 467] | peak reserved 3.08 GiB
+idx 61 done in 131.6s | new tokens [746, 482, 335, 305, 508, 421, 430, 419] | peak reserved 3.04 GiB
+idx 62 done in 490.0s | new tokens [2048, 2048, 757, 808, 825, 699, 1335, 2048] | peak reserved 3.64 GiB
+idx 63 done in 166.5s | new tokens [640, 461, 616, 562, 508, 593, 427, 795] | peak reserved 3.07 GiB
+idx 64 done in 138.0s | new tokens [450, 553, 390, 310, 524, 536, 608, 342] | peak reserved 3.05 GiB
+idx 65 done in 313.4s | new tokens [2048, 431, 737, 539, 1462, 517, 623, 1084] | peak reserved 3.28 GiB
+idx 66 done in 315.6s | new tokens [1976, 923, 694, 1488, 627, 401, 646, 905] | peak reserved 3.53 GiB
+idx 67 done in 134.0s | new tokens [542, 494, 472, 618, 392, 502, 503, 456] | peak reserved 3.12 GiB
+idx 68 done in 147.7s | new tokens [919, 432, 537, 555, 411, 550, 421, 456] | peak reserved 3.17 GiB
+idx 69 done in 86.3s | new tokens [364, 300, 268, 256, 368, 392, 342, 298] | peak reserved 2.98 GiB
+idx 70 done in 209.4s | new tokens [639, 528, 629, 1332, 519, 657, 819, 513] | peak reserved 3.22 GiB
+idx 71 done in 61.5s | new tokens [296, 195, 234, 267, 225, 263, 108, 215] | peak reserved 2.77 GiB
+idx 72 done in 101.7s | new tokens [426, 441, 249, 368, 343, 398, 416, 418] | peak reserved 2.97 GiB
+idx 73 done in 196.6s | new tokens [543, 551, 438, 923, 822, 508, 655, 981] | peak reserved 3.35 GiB
+idx 74 done in 358.2s | new tokens [1057, 965, 973, 579, 2048, 567, 641, 1147] | peak reserved 3.16 GiB
+idx 75 done in 276.4s | new tokens [768, 514, 1277, 1685, 663, 718, 707, 499] | peak reserved 3.21 GiB
+idx 76 done in 369.3s | new tokens [1027, 1052, 690, 2048, 1194, 425, 572, 1488] | peak reserved 3.46 GiB
+idx 77 done in 104.0s | new tokens [358, 358, 446, 442, 426, 431, 330, 368] | peak reserved 3.04 GiB
+idx 78 done in 111.5s | new tokens [490, 386, 379, 328, 474, 434, 408, 498] | peak reserved 3.11 GiB
+idx 79 done in 74.8s | new tokens [356, 250, 249, 255, 233, 268, 328, 293] | peak reserved 2.89 GiB
+idx 80 done in 100.4s | new tokens [466, 365, 379, 341, 441, 386, 358, 398] | peak reserved 3.08 GiB
+idx 81 done in 84.6s | new tokens [270, 278, 280, 176, 337, 293, 491, 318] | peak reserved 2.83 GiB
+idx 82 done in 106.7s | new tokens [514, 365, 373, 355, 464, 461, 423, 371] | peak reserved 3.13 GiB
+idx 83 done in 93.6s | new tokens [369, 410, 388, 394, 376, 371, 385, 353] | peak reserved 3.14 GiB
+idx 84 done in 108.1s | new tokens [422, 571, 319, 447, 410, 333, 445, 396] | peak reserved 3.09 GiB
+idx 85 done in 250.3s | new tokens [2048, 425, 508, 291, 1112, 474, 360, 410] | peak reserved 3.01 GiB
+idx 86 done in 342.2s | new tokens [2048, 940, 1315, 835, 818, 408, 397, 1145] | peak reserved 3.66 GiB
+idx 87 done in 523.3s | new tokens [2048, 845, 1410, 1365, 1197, 718, 1444, 1000] | peak reserved 3.87 GiB
+idx 88 done in 99.9s | new tokens [468, 356, 385, 376, 448, 381, 289, 346] | peak reserved 3.02 GiB
+idx 89 done in 367.4s | new tokens [2048, 2048, 356, 818, 453, 399, 358, 1381] | peak reserved 3.59 GiB
+idx 90 done in 95.5s | new tokens [322, 291, 319, 388, 351, 341, 370, 371] | peak reserved 3.02 GiB
+idx 91 done in 83.2s | new tokens [337, 390, 267, 393, 308, 326, 296, 300] | peak reserved 2.98 GiB
+idx 92 done in 147.5s | new tokens [642, 529, 513, 407, 487, 647, 559, 531] | peak reserved 3.30 GiB
+idx 93 done in 826.4s | new tokens [2048, 549, 425, 2020, 907, 1412, 2048, 2048] | peak reserved 4.00 GiB
+idx 94 done in 233.0s | new tokens [1054, 536, 468, 1375, 554, 485, 851, 623] | peak reserved 3.30 GiB
+idx 95 done in 173.0s | new tokens [575, 452, 474, 460, 825, 440, 725, 977] | peak reserved 3.12 GiB
+idx 96 done in 72.5s | new tokens [321, 257, 285, 265, 271, 314, 322, 269] | peak reserved 2.96 GiB
+idx 97 done in 218.6s | new tokens [1092, 496, 659, 795, 767, 559, 861, 723] | peak reserved 3.35 GiB
+idx 98 done in 1901.4s | new tokens [2048, 2048, 1115, 1878, 897, 1751, 1592, 1452] | peak reserved 4.58 GiB
+idx 99 done in 100.8s | new tokens [368, 378, 343, 316, 435, 387, 270, 380] | peak reserved 3.01 GiB

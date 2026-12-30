@@ -1,0 +1,20 @@
+{
+ "model": "Qwen/Qwen3-0.6B",
+ "seed": 1,
+ "conditions": [
+  "solo",
+  "full",
+  "hide_instr",
+  "hide_instr_read",
+  "hide_tail",
+  "hide_q",
+  "hide_rand",
+  "dummy"
+ ],
+ "dummy_answer": "I have completed my task.<|im_end|>\n",
+ "temperature": 0.6,
+ "top_k": 20,
+ "top_p": 0.95,
+ "max_new_tokens": 2048,
+ "torch": "2.5.1+cu121"
+}

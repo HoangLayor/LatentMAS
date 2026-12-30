@@ -1,0 +1,54 @@
+{
+ "1000": {
+  "cache_vs_repo_maxabs": 0.0,
+  "batched_vs_single_kl_max": 1.882320687571543e-16,
+  "batched_vs_single_argmax_same": "8/8",
+  "hidden_noise_logit_maxabs": 0.0,
+  "n_hidden": 263,
+  "regions": {
+   "planner.sys": 21,
+   "planner.hdr": 3,
+   "planner.pre": 26,
+   "planner.q": 83,
+   "planner.post": 34,
+   "planner.tail": 5,
+   "critic.sys": 21,
+   "critic.hdr": 3,
+   "critic.q": 83,
+   "critic.post": 101,
+   "critic.tail": 5,
+   "refiner.sys": 21,
+   "refiner.hdr": 3,
+   "refiner.q": 83,
+   "refiner.post": 87,
+   "refiner.tail": 5
+  },
+  "hide_rand_count_ok": true
+ },
+ "1001": {
+  "cache_vs_repo_maxabs": 0.0,
+  "batched_vs_single_kl_max": 3.843404388104752e-17,
+  "batched_vs_single_argmax_same": "8/8",
+  "hidden_noise_logit_maxabs": 0.0,
+  "n_hidden": 263,
+  "regions": {
+   "planner.sys": 21,
+   "planner.hdr": 3,
+   "planner.pre": 26,
+   "planner.q": 108,
+   "planner.post": 34,
+   "planner.tail": 5,
+   "critic.sys": 21,
+   "critic.hdr": 3,
+   "critic.q": 108,
+   "critic.post": 101,
+   "critic.tail": 5,
+   "refiner.sys": 21,
+   "refiner.hdr": 3,
+   "refiner.q": 108,
+   "refiner.post": 87,
+   "refiner.tail": 5
+  },
+  "hide_rand_count_ok": true
+ }
+}
