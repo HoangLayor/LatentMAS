@@ -1,0 +1,65 @@
+375 questions {'SQuAD': 125, 'HotpotQA': 125, 'MuSiQue': 125}, 364 with an answer sentence
+
+EM (%) and KV sent (%, 24-token system prefix included)
+                     SQuAD          HotpotQA           MuSiQue               all
+none           9.6 |  15.7      12.8 |   5.0       0.8 |   4.3       7.7 |   8.4
+E1@10         62.4 |  40.8      38.4 |  18.9      20.0 |  17.6      40.3 |  25.8
+X@10          61.6 |  40.7      44.8 |  18.9      26.4 |  17.9      44.3 |  25.8
+X@15          61.6 |  42.1      48.8 |  23.4      32.8 |  23.5      47.7 |  29.7
+E1@25         62.4 |  50.4      52.0 |  32.8      32.0 |  32.7      48.8 |  38.7
+X@25          63.2 |  50.9      53.6 |  32.9      39.2 |  33.1      52.0 |  39.0
+X@40          67.2 |  62.9      54.4 |  47.2      41.6 |  47.6      54.4 |  52.6
+full          65.6 | 100.0      57.6 | 100.0      42.4 | 100.0      55.2 | 100.0
+ans           67.7 |  43.1      53.4 |  17.4      52.5 |  16.3      58.0 |  25.8   (questions with an answer sentence only)
+
+H1  answer sentence kept at 10%, X against E1
+    all        62.1 ->  69.5    +7.4 points, 31:4, p=0.0000
+    SQuAD      91.9 ->  91.1    -0.8 points, 1:2, p=1.0000
+    HotpotQA   52.5 ->  64.4   +11.9 points, 15:1, p=0.0005
+    MuSiQue    41.0 ->  52.5   +11.5 points, 15:1, p=0.0005
+H2  EM at 10%, X against E1
+    all        40.3 ->  44.3    +4.0 points, 21:6, p=0.0059
+    SQuAD      62.4 ->  61.6    -0.8 points, 2:3, p=1.0000
+    HotpotQA   38.4 ->  44.8    +6.4 points, 9:1, p=0.0215
+    MuSiQue    20.0 ->  26.4    +6.4 points, 10:2, p=0.0386
+H1: Holm p=0.0000 -> SUPPORTED
+H2: Holm p=0.0059 -> SUPPORTED
+
+H3  per-question budget: EM 47.7 at 31.3% KV; fixed budget with the same KV: 48.5; difference -0.8 points [-3.3, +1.8] -> not supported
+    thresholds of the five folds [0.65, 0.55, 0.65, 0.65, 0.3]; stops at {'X@10': 306, 'X@15': 30, 'X@25': 11, 'X@40': 7, 'full': 21}
+    SQuAD     64.8 at 48.0% KV, fixed 62.7, +2.1 [-1.6, +6.3]
+    HotpotQA  46.4 at 21.7% KV, fixed 47.3, -0.9 [-4.9, +2.4]
+    MuSiQue   32.0 at 24.3% KV, fixed 33.3, -1.3 [-5.8, +3.4]
+
+reported only, no hypothesis
+  threshold sweep (all data): tau, KV %, EM, EM of the fixed budget with the same KV
+    0.100   25.8   44.3   44.3   -0.0
+    0.300   26.6   45.6   45.0   +0.6
+    0.500   28.7   46.7   46.8   -0.2
+    0.600   31.9   48.3   48.8   -0.5
+    0.700   35.0   49.9   50.2   -0.3
+    0.800   41.2   50.9   52.4   -1.5
+    0.900   48.9   51.5   53.8   -2.3
+    0.950   55.9   53.3   54.5   -1.1
+    0.975   64.4   54.1   54.6   -0.5
+    0.990   75.8   54.4   54.8   -0.4
+    0.999   93.1   54.9   55.1   -0.1
+  stopping rule that sees the right answer: EM 59.7 at 29.9% KV (fixed budget with the same KV: 47.8)
+  can the lowest token probability tell ...                X@10    X@15    X@25    X@40    full
+     a right answer from a wrong one?   AUC               0.65    0.61    0.61    0.60    0.62
+     whether the answer sentence was sent?  AUC           0.67    0.64    0.63    0.61
+  EM when the answer sentence was sent / was not sent:
+     E1@10  all: 60% of 226 / 8% of 138   SQuAD: 65% of 114 / 40% of 10   HotpotQA: 61% of 62 / 9% of 56   MuSiQue: 46% of 50 / 3% of 72
+     X@10   all: 60% of 253 / 8% of 111   SQuAD: 65% of 113 / 27% of 11   HotpotQA: 61% of 76 / 12% of 42   MuSiQue: 50% of 64 / 2% of 58
+     X@25   all: 58% of 319 / 4% of 45   SQuAD: 64% of 120 / 25% of 4   HotpotQA: 59% of 105 / 0% of 13   MuSiQue: 50% of 94 / 4% of 28
+     X@40   all: 57% of 338 / 8% of 26   SQuAD: 67% of 122 / 50% of 2   HotpotQA: 57% of 111 / 0% of 7   MuSiQue: 47% of 105 / 6% of 17
+  paired EM against full KV (points, wins:losses, p):
+     X@10   -10.9, 13:54, p=0.000
+     X@15    -7.5, 12:40, p=0.000
+     E1@25   -6.4, 12:36, p=0.001
+     X@25    -3.2, 13:25, p=0.073
+     X@40    -0.8, 9:12, p=0.664
+     X@25 against E1@25: +3.2, 21:9, p=0.043
+  H1 without passages that also occur in dev (7 questions removed): +7.8, 31:3, p=0.0000
+  only X right at 10%: HotpotQA 394, MuSiQue 188, HotpotQA 400, MuSiQue 198, MuSiQue 205, HotpotQA 415, MuSiQue 224, HotpotQA 445, MuSiQue 242, MuSiQue 245, MuSiQue 251, SQuAD 408, MuSiQue 255, SQuAD 411, HotpotQA 479, MuSiQue 273, MuSiQue 279, HotpotQA 488, HotpotQA 490, HotpotQA 496, HotpotQA 501
+  only E1 right at 10%: SQuAD 334, SQuAD 339, HotpotQA 412, MuSiQue 209, SQuAD 432, MuSiQue 292

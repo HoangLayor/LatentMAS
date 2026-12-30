@@ -1,0 +1,27 @@
+{
+ "started": "2026-12-29T21:46:23",
+ "args": {
+  "model": "Qwen/Qwen3-4B",
+  "quant": "4bit",
+  "split": "dev",
+  "n": 80,
+  "n_answers": 40,
+  "selfcheck": false,
+  "out": "D:\\Projects\\a2i2\\LatentMAS\\kv_relay\\runs\\loc\\dev"
+ },
+ "python": "3.11.16",
+ "torch": "2.5.1+cu121",
+ "transformers": "4.57.1",
+ "gpu": "NVIDIA GeForce GTX 1650",
+ "already_done": 0,
+ "sha256": {
+  "loc_run.py": "02947cb15a7720d1021261dcc406f9cc3165ed8825fc1c12aa4b8d6331bd1c20",
+  "e1_select.py": "ea6e8559a2a687fae35e3dd602645c90f678d79a61b681168c036f624ff5e35c",
+  "run_asym.py": "c4abcd9e7df10eb79962ab333c090e93aa9778cf1539bacfae6c44b4c78438ff",
+  "prop_h5_asym.py": "04b4c1431b543f68bdfecb7a73def66e84073c71825022d220fea3d0bf560d07",
+  "data/squad_n512.jsonl": "2cbdab7d409efda25313d651d825f3c4d421f9b21638d58f6d964caea6ea747c",
+  "data/hotpot_n512.jsonl": "afa6e1ec92f84e2d6a31ccc21b72ea8790c78f30e8e945c95fab1eb7abf1c102",
+  "data/musique_n512.jsonl": "985bd6566fb7c16e3a8dda04a3ea63e8d6d0e77d8406742950e327baa517450a",
+  "LOC_PREREG_VI.md": "b0d39a629b324d88cefb233c4355ea3219ddd783d61db7a449cc4148deba9f57"
+ }
+}

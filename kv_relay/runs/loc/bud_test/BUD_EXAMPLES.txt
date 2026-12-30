@@ -1,0 +1,79 @@
+answer sentences alone (labels) against full KV, same questions
+   all n=364 full 54.7 ans 58.0 +3.3 28:16 p=0.0961  KV 25.8%
+   SQuAD n=124 full 65.3 ans 67.7 +2.4 6:3 p=0.5078  KV 43.1%
+   HotpotQA n=118 full 56.8 ans 53.4 -3.4 4:8 p=0.3877  KV 17.4%
+   MuSiQue n=122 full 41.8 ans 52.5 +10.7 18:5 p=0.0106  KV 16.3%
+X@15 against E1@25 (np.float64(-1.0666666666666658), 15, 19, 0.6075913612730801)
+X@10 against E1@25 (np.float64(-4.533333333333333), 12, 29, 0.011507789735333063)
+E1@10 right with full KV, wrong now: 62 | answer sentence missing in 53
+X@10 right with full KV, wrong now: 51 | answer sentence missing in 39
+X@25 right with full KV, wrong now: 24 | answer sentence missing in 14
+X@10, answer sentence not sent and wrong: 102 | receiver still >=0.65 sure: 61 | >=0.9: 29
+X@10 right: 166 | >=0.65 sure: 143 | >=0.9: 105
+
+## hotpot_n512 394 Who is a guest in the final two episodes of season eighteen of South Park? | gold ['PewDiePie'] | tokens 559
+   E1@10 61 tok -> Eliot em 0.0 min p 0.1319 ['The episode is part one of the two-part season finale.', 'Kelley debuted on Fox on October 23, 2000.', '[HappyHolograms] "#HappyHolograms" is the tenth and final episode in the eighteenth season of the American animated television series "South Park".']
+   X@10 62 tok -> PewDiePie em 1.0 min p 0.8352 ['YouTube celebrity PewDiePie plays himself in this episode.', '[HappyHolograms] "#HappyHolograms" is the tenth and final episode in the eighteenth season of the American animated television series "South Park".', 'YouTube celebrity PewDiePie appeared as himself, continuing his story line from the previous episode.']
+   full 559 tok -> PewDiePie em 1.0 min p 0.9617 
+
+## musique_n512 188 When does the winter season begin in the place where fuser and alberto meet the indigenous couple who were traveling for work? | gold ['June', 'Jun'] | tokens 466
+   E1@10 54 tok -> December em 0.0 min p 0.905 ['In Chile, for instance, they encounter a penniless and persecuted couple forced onto the road because of their communist beliefs.', 'In a fire - lit scene, Guevara and Granado ashamedly admit to the couple that they are not out looking for work as well.']
+   X@10 59 tok -> June em 1.0 min p 0.9918 ['There are four seasons in most of the country: summer (December to February), autumn (March to May), winter (June to August), and spring (September to', 'In Chile, for instance, they encounter a penniless and persecuted couple forced onto the road because of their communist beliefs.']
+   full 466 tok -> June em 1.0 min p 0.9938 
+
+## hotpot_n512 400 The band who released the debut album "Tinted Windows" had their first performance in what city? | gold ['Tulsa'] | tokens 556
+   E1@10 56 tok -> Birmingham em 0.0 min p 0.979 ['Their first performance of the debut album "Declaration" sold out at WorkPlay Theater in Birmingham in 2008.', '[Tinted Windows (album)] Tinted Windows is the eponymous debut album of the American supergroup, Tinted Windows.', 'Carlos.']
+   X@10 65 tok -> Tulsa em 1.0 min p 0.9972 ["The first performance by the band was on March 18, 2009 at Cain's Ballroom in Tulsa, Oklahoma in a small show at the side-stage.", '[Tinted Windows (album)] Tinted Windows is the eponymous debut album of the American supergroup, Tinted Windows.']
+   full 556 tok -> Tulsa em 1.0 min p 0.9992 
+
+## musique_n512 198 Country A has an embassy from the country that produces the show Krystala. Who was a prominent figure in the radio division of the network that created a version of the Biggest Loser for country A? | gold ['Walter Sabo'] | tokens 794
+   E1@10 125 tok -> Randy C. Rodriguez em 0.0 min p 0.0834 ['[Krystala] Krystala is a daily fantasy/sci-fi/adventure/soap opera serial (superserye/fantaserye) from the Philippines, where it was produced by and a', '[The Biggest Loser Brunei: Lose It All] The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the']
+   X@10 88 tok -> Walter Sabo em 1.0 min p 0.9922 ['Walter Sabo and his team at NBC brought in major personalities from the AM Band to the FM Band taking the format from a background to a foreground lis', '[The Biggest Loser Brunei: Lose It All] The Biggest Loser Brunei (season 3): Lose It All is the third season of The Biggest Loser Brunei, which is the']
+   full 794 tok -> Walter Sabo em 1.0 min p 0.9935 
+
+## musique_n512 205 Who won the indy car race in the most populated city of the state where the performer of East Coasting is from? | gold ['Mario Andretti'] | tokens 692
+   E1@10 92 tok -> Ryan Howard em 0.0 min p 0.324 ['[Desert Diamond West Valley Phoenix Grand Prix] After a hiatus of eleven years, the race was revived by the Verizon IndyCar Series in 2016.', '[East Coasting] East Coasting is an album by Charles Mingus, recorded and released in 1957.', 'Roughly 150 Tucson companies are involved in the design and manufacture of optics and optoelectronics systems, earning Tucson the nickname Optics Vall']
+   X@10 84 tok -> Mario Andretti em 1.0 min p 0.5868 ['[Desert Diamond West Valley Phoenix Grand Prix] After a hiatus of eleven years, the race was revived by the Verizon IndyCar Series in 2016.', 'Long considered a popular Indy car track, Phoenix has a rich history of open wheel races, including a spectacular crash involving Johnny Rutherford (1']
+   full 692 tok -> Mario Andretti em 1.0 min p 0.6677 
+
+## hotpot_n512 415 What is the name of the genocidal mass slaughter of Tutsi Rwanda, in which Cyprian and Daphrose Rugamba were assassinated? | gold ['Rwandan genocide'] | tokens 563
+   E1@10 72 tok -> Rwanda Genocide em 0.0 min p 0.8176 ['[Cyprian and Daphrose Rugamba] Cyprian (ca.', '1944–1994) are a married couple from Rwanda, who introduced the Catholic Charismatic Renewal and the Emmanuel Community to their country in 1990, and ']
+   X@10 98 tok -> Rwandan genocide em 1.0 min p 0.9959 ['[Rwandan genocide] The Rwandan genocide, also known as the genocide against the Tutsi, was a genocidal mass slaughter of Tutsi in Rwanda by members of', '1944–1994) are a married couple from Rwanda, who introduced the Catholic Charismatic Renewal and the Emmanuel Community to their country in 1990, and ']
+   full 563 tok -> Rwandan genocide em 1.0 min p 0.982 
+
+## musique_n512 224 Who is the federal leader of the political party Ken Epp belongs to? | gold ['Andrew Scheer'] | tokens 548
+   E1@10 65 tok -> Stephen Harper em 0.0 min p 0.7992 ['[Ken Epp] Epp was a member of the Conservative Party of Canada in the House of Commons of Canada, representing the riding of Edmonton—Sherwood Park si', 'He was previously the MP for Elk Island from 1993 to 2004.']
+   X@10 85 tok -> Andrew Scheer em 1.0 min p 0.5622 ['[Ken Epp] Epp was a member of the Conservative Party of Canada in the House of Commons of Canada, representing the riding of Edmonton—Sherwood Park si', 'Party members chose Andrew Scheer as leader, replacing Stephen Harper, who led the Conservative Party of Canada as its leader from 2004 following the ']
+   full 548 tok -> Stephen Harper em 0.0 min p 0.9476 
+
+## hotpot_n512 445 The CNN-News18 Indian of the Year award was created by Sagarika Ghose and a news anchor born in what year? | gold ['1965'] | tokens 556
+   E1@10 85 tok -> 1975 em 0.0 min p 0.4722 ['[CNN-IBN Indian of the Year] The CNN-News18 Indian of the Year (originally CNN-IBN Indian of the Year) is an award presented annually to various India', 'It is the brainchild of world-renowned journalists Padmashri Rajdeep Sardesai and Sagarika Ghose.']
+   X@10 61 tok -> 1965 em 1.0 min p 0.9838 ['It is the brainchild of world-renowned journalists Padmashri Rajdeep Sardesai and Sagarika Ghose.', '[Rajdeep Sardesai] Rajdeep Sardesai (born 24 May 1965) is an Indian news anchor and author.']
+   full 556 tok -> 1965 em 1.0 min p 0.9995 
+
+## musique_n512 242 What was the version of the language where the last name Sylvester originates, used in the era of the king that united the tribes in the 9th century, later called? | gold ['Medieval Latin'] | tokens 867
+   E1@10 88 tok -> Latin em 0.0 min p 0.7286 ['By the 9th century, the large tribes which lived on the territory of modern Germany had been united under the rule of the Frankish king Charlemagne, k', 'Literacy increased, as did development in the arts, architecture and jurisprudence, as well as liturgical and scriptural studies.', 'Classical Latin spells this with i.', 'After the Classical period y came to be pronounced as i.']
+   X@10 104 tok -> Medieval Latin em 1.0 min p 0.5136 ['By the 9th century, the large tribes which lived on the territory of modern Germany had been united under the rule of the Frankish king Charlemagne, k', 'By the reign of Charlemagne, the language had so diverged from the classical that it was later called Medieval Latin.', 'Classical Latin spells this with i.', 'After the Classical period y came to be pronounced as i.', 'Spellings with Sylv - in place of Silv - date from after the Classical period.']
+   full 867 tok -> Medieval Latin em 1.0 min p 0.9781 
+
+==== confident and wrong
+
+## hotpot_n512 410 The 2017–18 Wigan Athletic F.C. season will be a year in which the team competes in the league cup known as what for sponsorship reasons? | gold ['Carabao Cup'] | tokens 425
+   X@10 64 tok -> EFL Cup em 0.0 min p 0.9995 ["season] The 2017–18 season is Wigan Athletic's 86th year in existence and their first back in League One, after being relegated the previous season.", 'Along with competing in the league, the club will also participate in the FA Cup, EFL Cup and EFL Trophy.']
+   full 425 tok -> Carabao Cup em 1.0 min p 0.9977 
+
+## musique_n512 256 How many campuses are there in the institution that Desert Studies Center is a part of? | gold ['12'] | tokens 597
+   X@10 69 tok -> 7 em 0.0 min p 0.9985 ['The Houston Community College and Lone Star College systems are within the 10 largest institutions of higher learning in the United States.', 'It is officially operated by the California Desert Studies Consortium, a consortium of 7 CSU campuses: Dominguez Hills, Fullerton, Long Beach, Los Ang']
+   full 597 tok -> 7 em 0.0 min p 0.9936 
+
+## musique_n512 299 Where is the place where Rudolph the red-nosed reindeer lives on the world map? | gold ['latitude 90 ° North'] | tokens 691
+   X@10 86 tok -> North Pole em 0.0 min p 0.998 ['[North Pole] The North Pole is the northernmost point on the Earth, lying diametrically opposite the South Pole.', '[Rudolph the Red-Nosed Reindeer] A now older Rudolph, still unable to find a place in the world, returns home to the North Pole, only to find that his']
+   full 691 tok -> North Pole em 0.0 min p 0.9997 
+
+## hotpot_n512 413 The actress who played Clementine Churchill in "The Crown"  joined the board of advisors for a theatre company began by who? | gold ["Paula D'Alessandris"] | tokens 589
+   X@10 105 tok -> Dame Helen Mirren em 0.0 min p 0.9972 ['On television she starred opposite John Lithgow as Clementine Churchill in "The Crown" (2016), Natalie Chandler in the ITV drama series "" (2009–14), ', 'In 2001, Dame Helen Mirren and Dame Judi Dench joined MTG’s Board of Advisors.', 'In 2013 Dame Harriet Walter joined the board.']
+   full 589 tok -> Paula D'Alessandris em 1.0 min p 0.9992 
+
+## musique_n512 221 Who is the brother of the Melissa and Joey Theme Song singer? | gold ['Matthew Lawrence'] | tokens 538
+   X@10 75 tok -> Joey Lawrence em 0.0 min p 0.9932 ['[Melissa & Joey] Melissa & Joey Genre Sitcom Created by David Kendall Bob Young Starring Melissa Joan Hart Joey Lawrence Taylor Spreitler Nick Robinso']
+   full 538 tok -> Joey Lawrence em 0.0 min p 0.6173 

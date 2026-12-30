@@ -1,0 +1,38 @@
+240 questions, 222 with an answer sentence: {'SQuAD': 75, 'HotpotQA': 72, 'MuSiQue': 75}
+
+best head settings (5-fold CV, pooled recall@10%, MRR):
+    74.3  0.709  query tokens=question, contrast=True, heads=20, z
+    73.9  0.701  query tokens=all, contrast=False, heads=20, raw
+    73.4  0.712  query tokens=all, contrast=True, heads=10, z
+    73.4  0.710  query tokens=question, contrast=True, heads=5, z
+    73.4  0.698  query tokens=all, contrast=False, heads=10, raw
+    73.4  0.696  query tokens=all, contrast=False, heads=10, z
+    62.2  0.643  query tokens=last, contrast=False, heads=50, z
+    59.5  0.629  query tokens=last, contrast=False, heads=100, z
+
+recall@10%: is the answer sentence inside the first 10% of the passage tokens that are sent?
+                               SQuAD  HotpotQA   MuSiQue     all   | recall@15 @25 @40 (all) | MRR   | tokens until answer: median, 75%, 90%
+E1                              92.0      51.4      50.7    64.9   |   75.7  86.9  93.2      | 0.650 | 20% 31% 48%
+iter                            92.0      44.4      42.7    59.9   |   69.8  78.4  84.7      | 0.623 | 21% 41% 79%
+lex                             80.0      47.2      33.3    53.6   |   63.1  72.1  81.1      | 0.611 | 25% 46% 73%
+attention (no contrast)         60.0      40.3      33.3    44.6   |   51.4  68.0  85.6      | 0.489 | 26% 43% 65%
+heads                           96.0      69.4      57.3    74.3   |   79.7  87.8  93.2      | 0.709 | 18% 30% 50%
+heads + iter                    94.7      62.5      54.7    70.7   |   78.4  86.5  92.3      | 0.673 | 19% 31% 50%
+
+same, on the 108 questions that also have the one-sentence test
+                               SQuAD  HotpotQA   MuSiQue     all   | recall@15 @25 @40 (all) | MRR   | tokens until answer: median, 75%, 90%
+E1                              91.9      44.4      60.0    65.7   |   75.9  87.0  94.4      | 0.662 | 20% 30% 46%
+iter                            91.9      41.7      48.6    61.1   |   67.6  76.9  83.3      | 0.631 | 21% 39% 86%
+lex                             78.4      47.2      37.1    54.6   |   60.2  71.3  78.7      | 0.592 | 28% 50% 75%
+attention (no contrast)         70.3      38.9      40.0    50.0   |   55.6  69.4  86.1      | 0.532 | 25% 40% 65%
+heads                           97.3      66.7      62.9    75.9   |   80.6  91.7  94.4      | 0.720 | 18% 29% 47%
+heads + iter                    91.9      61.1      60.0    71.3   |   78.7  90.7  92.6      | 0.688 | 19% 30% 52%
+surprise                        75.7      75.0      65.7    72.2   |   77.8  92.6  96.3      | 0.737 | 18% 30% 47%
+self                            91.9      83.3      71.4    82.4   |   82.4  87.0  88.0      | 0.819 | 15% 30% 73%
+
+paired with E1 at 10%:
+   iter                        -5.0 points, 4:15, p=0.0192   SQuAD +0.0  HotpotQA -6.9  MuSiQue -8.0
+   lex                        -11.3 points, 18:43, p=0.0019   SQuAD -12.0  HotpotQA -4.2  MuSiQue -17.3
+   attention (no contrast)    -20.3 points, 12:57, p=0.0000   SQuAD -32.0  HotpotQA -11.1  MuSiQue -17.3
+   heads                       +9.5 points, 27:6, p=0.0003   SQuAD +4.0  HotpotQA +18.1  MuSiQue +6.7
+   heads + iter                +5.9 points, 19:6, p=0.0146   SQuAD +2.7  HotpotQA +11.1  MuSiQue +4.0
