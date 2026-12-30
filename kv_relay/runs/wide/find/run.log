@@ -1,0 +1,33 @@
+[11:07:25] model ready, reserved 3.50 -> 2.69 GiB
+[11:07:41] 1/700 15.7s peak=3.37GiB left=183min
+[11:07:45] 2/700 4.1s peak=3.37GiB left=116min
+[11:07:49] 3/700 4.1s peak=3.37GiB left=94min
+[11:09:19] 25/700 3.1s peak=3.37GiB left=51min
+[11:11:06] 50/700 4.4s peak=3.37GiB left=48min
+[11:12:56] 75/700 3.2s peak=3.51GiB left=46min
+[11:14:42] 100/700 4.9s peak=3.51GiB left=44min
+[11:16:34] 125/700 3.5s peak=3.51GiB left=42min
+[11:18:21] 150/700 2.9s peak=3.51GiB left=40min
+[11:20:05] 175/700 4.2s peak=3.51GiB left=38min
+[11:21:52] 200/700 4.8s peak=3.51GiB left=36min
+[11:23:39] 225/700 2.9s peak=3.51GiB left=34min
+[11:25:23] 250/700 5.2s peak=3.51GiB left=32min
+[11:27:09] 275/700 2.9s peak=3.51GiB left=30min
+[11:28:54] 300/700 4.5s peak=3.51GiB left=29min
+[11:30:39] 325/700 4.5s peak=3.51GiB left=27min
+[11:32:21] 350/700 4.9s peak=3.51GiB left=25min
+[11:34:13] 375/700 4.1s peak=3.51GiB left=23min
+[11:36:04] 400/700 4.5s peak=3.56GiB left=21min
+[11:37:53] 425/700 3.8s peak=3.56GiB left=20min
+[11:39:43] 450/700 5.2s peak=3.56GiB left=18min
+[11:41:25] 475/700 4.1s peak=3.56GiB left=16min
+[11:43:09] 500/700 3.5s peak=3.56GiB left=14min
+[11:44:53] 525/700 4.5s peak=3.56GiB left=12min
+[11:46:45] 550/700 4.8s peak=3.56GiB left=11min
+[11:48:24] 575/700 3.8s peak=3.56GiB left=9min
+[11:50:09] 600/700 5.5s peak=3.56GiB left=7min
+[11:51:44] 625/700 3.8s peak=3.56GiB left=5min
+[11:53:27] 650/700 3.5s peak=3.56GiB left=4min
+[11:55:12] 675/700 4.5s peak=3.56GiB left=2min
+[11:57:08] 700/700 5.9s peak=3.56GiB left=0min
+[11:57:08] DONE
